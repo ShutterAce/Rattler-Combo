@@ -1,0 +1,32 @@
+SCR_AIGroup : "{CB535EFD515F9447}Prefabs/Groups/Patriot/Group_Patriot_Base.et" {
+ ID "0000000000000001"
+ components {
+  SCR_AIGroupSettingsComponent "{6260EB4E8D5C6608}" {
+   m_aDefaultSettings {
+    SCR_AIGroupCombatModeSetting "{69CB4ACB86451916}" {
+    }
+   }
+  }
+  SCR_EditableGroupComponent "{50D291F6C83FA532}" {
+   m_UIInfo SCR_EditableGroupUIInfo "{5298E609432D192D}" {
+    m_Image "{0056C101A380FBC4}UI/Textures/EditorPreviews/Group_Patriot_Sniper.edds"
+    m_aAuthoredLabels + {
+     ROLE_SHARPSHOOTER
+    }
+    m_MilitarySymbol SCR_MilitarySymbol "{563682D06ED5ACD9}" {
+     m_Icons 16641
+    }
+   }
+  }
+  SCR_GroupIdentityComponent "{56366C5C50AD3CF2}" {
+   m_MilitarySymbol SCR_MilitarySymbol "{56366C5C4E32A359}" {
+    m_Identity ASSUMED_INDFOR
+   }
+  }
+ }
+ m_faction "Patriot"
+ m_aUnitPrefabSlots {
+  "{F35F8B4023665C0F}Prefabs/Characters/Factions/Patriot/Character_Patriot_Sharpshooter_Randomized.et" "{07576B838C08CCD3}Prefabs/Characters/Factions/Patriot/Character_Patriot_Rifleman_Randomized.et"
+ }
+ m_fMemberSpawnDelay 1
+}

@@ -1,0 +1,32 @@
+SCR_ChimeraCharacter : "{20C14007C0D01563}Prefabs/Characters/Factions/Patriot/Character_Patriot_Medic_Base.et" {
+ ID "520EC961A090B1EE"
+ components {
+  SCR_EditableCharacterComponent "{520EA1D2F659C85C}" {
+   m_UIInfo SCR_EditableEntityUIInfo "{5298E609432D192D}" {
+    Name "#AR-Role_Medic"
+    m_Image "{673B9243B064280F}UI/Textures/EditorPreviews/Character_Patriot_Medic_2_BCR.edds"
+    m_aAuthoredLabels +{
+    }
+    m_aAutoLabels +{
+    }
+   }
+  }
+  BaseLoadoutManagerComponent "{520EA1D2DB11821E}" {
+   Slots {
+    LoadoutSlotInfo Hat {
+     Prefab "{6D225E61B31D513A}Prefabs/Characters/HeadGear/Hat_ZmijovkaCap_01/Hat_ZmijovkaCap_01_green.et"
+    }
+    LoadoutSlotInfo Jacket {
+     Prefab "{810C95A02A459359}Prefabs/Characters/Uniforms/Shirt_CottonShirt_01/Shirt_CottonShirt_01_V5_Dirty.et"
+    }
+   }
+  }
+  SCR_InventoryStorageManagerComponent "{520EA1D2DB118DE5}" {
+   InitialInventoryItems {
+    ItemsInitConfigurationItem "{69F75C60667E6DFD}" {
+     TargetStorage "Jacket/Shirt_CottonShirt_01_V5_Dirty.et"
+    }
+   }
+  }
+ }
+}

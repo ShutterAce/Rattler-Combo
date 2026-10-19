@@ -1,0 +1,38 @@
+SCR_ChimeraCharacter : "{5BA72CEA82B4A46B}Prefabs/Characters/Factions/Patriot/Character_Patriot_Grenadier_Base.et" {
+ ID "520EC961A090B1EE"
+ components {
+  SCR_EditableCharacterComponent "{520EA1D2F659C85C}" {
+   m_UIInfo SCR_EditableEntityUIInfo "{5298E609432D192D}" {
+    Name "#AR-Role_Grenadier"
+    m_Image "{0CEB77A8568EDD6C}UI/Textures/EditorPreviews/Character_Patriot_Grenadier_6_BCR.edds"
+    m_aAuthoredLabels +{
+    }
+    m_aAutoLabels +{
+    }
+   }
+  }
+  BaseLoadoutManagerComponent "{520EA1D2DB11821E}" {
+   Slots {
+    LoadoutSlotInfo Hat {
+     Prefab "{8D75122D5BF561FB}Prefabs/Characters/HeadGear/Hat_Boonie_US_01/Hat_Boonie_US_olive.et"
+    }
+    LoadoutSlotInfo Jacket {
+     Prefab "{BBA08EC4EC40FA94}Prefabs/Characters/Uniforms/Jacket_M70.et"
+    }
+    LoadoutSlotInfo Pants {
+     Prefab "{86BB79B9A2233780}Prefabs/Characters/Uniforms/Pants_US_M65.et"
+    }
+   }
+  }
+  SCR_InventoryStorageManagerComponent "{520EA1D2DB118DE5}" {
+   InitialInventoryItems {
+    ItemsInitConfigurationItem "{69F75C60667E6DFD}" {
+     TargetStorage "Jacket/Jacket_M70.et"
+    }
+    ItemsInitConfigurationItem "{69F75C6066B0BF4D}" {
+     TargetStorage "Pants/Pants_US_M65.et"
+    }
+   }
+  }
+ }
+}

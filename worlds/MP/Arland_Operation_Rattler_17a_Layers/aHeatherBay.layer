@@ -1,0 +1,109 @@
+GenericEntity HeatherBay_A0 : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Components/Area.et" {
+ components {
+  SCR_ScenarioFrameworkArea "{59E8CDC50969206E}" {
+   m_bDynamicDespawn 1
+   m_iDynamicDespawnRange 1050
+  }
+ }
+ coords 1211.623 36.856 3434.96
+ {
+  $grp GenericEntity : "{5F9FFF4BF027B3A3}Prefabs/Systems/ScenarioFramework/Components/Layer.et" {
+   people_L0 {
+    components {
+     SCR_ScenarioFrameworkLayerBase "{5A2283EA2A0B4B14}" {
+      m_bDynamicDespawn 1
+     }
+    }
+    coords 0 0 0
+    {
+     $grp GenericEntity : "{AA01691FDC4E9167}Prefabs/Systems/ScenarioFramework/Components/Slot.et" {
+      Slot17 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_sFactionKey "USSR"
+         m_bShowDebugShapesInWorkbench 0
+         m_bDynamicDespawn 1
+         m_iDynamicDespawnRange 500
+         m_bRandomizePerFaction 1
+         m_eEntityCatalogType GROUP
+         m_aIncludedEditableEntityLabels {
+         }
+        }
+       }
+       coords -58.812 -35.7 -122.725
+      }
+      Slot18 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_bShowDebugShapesInWorkbench 0
+         m_bDynamicDespawn 1
+         m_sObjectToSpawn "{CB58D90EA14430AD}Prefabs/Groups/OPFOR/Group_USSR_SentryTeam.et"
+        }
+       }
+       coords 0 0.001 0
+       angles 0 128.425 0
+      }
+      Slot20 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_bShowDebugShapesInWorkbench 0
+         m_bDynamicDespawn 1
+         m_sObjectToSpawn "{CB58D90EA14430AD}Prefabs/Groups/OPFOR/Group_USSR_SentryTeam.et"
+        }
+       }
+       coords -270.65 -28.172 86.618
+       angles 0 128.425 0
+      }
+     }
+    }
+   }
+   vehicles_L0 {
+    coords 0 0 0
+    {
+     $grp GenericEntity : "{AA01691FDC4E9167}Prefabs/Systems/ScenarioFramework/Components/Slot.et" {
+      Slot19 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_sFactionKey "USSR"
+         m_bShowDebugShapesInWorkbench 0
+         m_bDynamicDespawn 1
+         m_bRandomizePerFaction 1
+         m_eEntityCatalogType VEHICLE
+        }
+       }
+       coords -54.208 -35.701 -129.713
+       angles 0 37.547 0
+      }
+      Slot22 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         Enabled 0
+         m_sFactionKey "USSR"
+         m_bShowDebugShapesInWorkbench 0
+         m_bDynamicDespawn 1
+         m_bRandomizePerFaction 1
+         m_eEntityCatalogType VEHICLE
+        }
+       }
+       coords 7.028 -35.94 -166.773
+       angles 0 37.547 0
+      }
+      Slot23 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_sFactionKey "USSR"
+         m_bShowDebugShapesInWorkbench 0
+         m_bDynamicDespawn 1
+         m_bRandomizePerFaction 1
+         m_eEntityCatalogType VEHICLE
+        }
+       }
+       coords -77.549 -35.7 -80.908
+       angles 0 37.547 0
+      }
+     }
+    }
+   }
+  }
+ }
+}

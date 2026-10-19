@@ -1,0 +1,239 @@
+$grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Components/Area.et" {
+ Area9 {
+  coords 2505.307 148.041 2264.487
+  {
+   $grp GenericEntity : "{5F9FFF4BF027B3A3}Prefabs/Systems/ScenarioFramework/Components/Layer.et" {
+    Layer14 {
+     coords 0 0 0
+     {
+      $grp GenericEntity : "{AA01691FDC4E9167}Prefabs/Systems/ScenarioFramework/Components/Slot.et" {
+       Slot51 {
+        components {
+         SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+          m_bShowDebugShapesInWorkbench 0
+          m_sObjectToSpawn "{E6AEC014D162D686}Prefabs/Vehicles/Wheeled/Ural4320/Ural4320_FIA_command.et"
+         }
+        }
+        coords -6.142 -0.647 10.915
+       }
+       Slot52 {
+        components {
+         SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+          m_sFactionKey "FIA"
+          m_bRandomizePerFaction 1
+          m_eEntityCatalogType VEHICLE
+          m_aIncludedEditableEntityLabels {
+           VEHICLE_CAR
+          }
+         }
+        }
+        coords 35.193 -4.433 3.889
+        angles 0.893 0.042 2.684
+       }
+      }
+     }
+    }
+    Layer15 {
+     components {
+      SCR_ScenarioFrameworkLayerBase "{5A2283EA2A0B4B14}" {
+       m_bShowDebugShapesInWorkbench 1
+       m_eActivationType ON_INIT
+      }
+     }
+     coords 0 -0.006 0
+     {
+      $grp GenericEntity : "{E123BAC59A9B3D5F}Prefabs/Systems/ScenarioFramework/Components/SlotDefend.et" {
+       SlotDefend8 {
+        components {
+         SCR_ScenarioFrameworkSlotAI "{5C52E161597D867A}" {
+          m_sFactionKey "FIA"
+          m_bRandomizePerFaction 1
+          m_eEntityCatalogType GROUP
+          m_bExcludeFromDynamicDespawnOnVehicleEntered 0
+         }
+        }
+        coords 0 -0.494 32.922
+       }
+       SlotDefend9 {
+        components {
+         SCR_ScenarioFrameworkSlotAI "{5C52E161597D867A}" {
+          m_sFactionKey "FIA"
+          m_bRandomizePerFaction 1
+          m_eEntityCatalogType GROUP
+          m_bExcludeFromDynamicDespawnOnVehicleEntered 0
+         }
+        }
+        coords -39.446 -8.52 -28.034
+        angles 0 -135.736 0
+       }
+       SlotDefend40 {
+        components {
+         SCR_ScenarioFrameworkSlotAI "{5C52E161597D867A}" {
+          m_sFactionKey "FIA"
+          m_bRandomizePerFaction 1
+          m_eEntityCatalogType GROUP
+          m_bExcludeFromDynamicDespawnOnVehicleEntered 0
+         }
+        }
+        coords -54.485 -16.32 -119.418
+        angles 0 -135.736 0
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+ Area10 {
+  coords 2599.362 110.77 2518.001
+  {
+   $grp GenericEntity : "{5F9FFF4BF027B3A3}Prefabs/Systems/ScenarioFramework/Components/Layer.et" {
+    people_L2 {
+     coords 0 0 0
+     {
+      GenericEntity SlotDefend7 : "{E123BAC59A9B3D5F}Prefabs/Systems/ScenarioFramework/Components/SlotDefend.et" {
+       components {
+        SCR_ScenarioFrameworkSlotAI "{5C52E161597D867A}" {
+         m_sFactionKey "FIA"
+         m_bShowDebugShapesInWorkbench 0
+         m_sObjectToSpawn "{22F33D3EC8F281AB}Prefabs/Groups/INDFOR/Group_FIA_MachineGunTeam.et"
+         m_eEntityCatalogType GROUP
+         m_bExcludeFromDynamicDespawnOnVehicleEntered 0
+        }
+       }
+       coords -5.913 0.467 -22.77
+       angles 0 67.251 0
+      }
+     }
+    }
+    vehicles_L2 {
+     coords 0 0 0
+     {
+      GenericEntity Vehicles_S0 : "{AA01691FDC4E9167}Prefabs/Systems/ScenarioFramework/Components/Slot.et" {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_sFactionKey "USSR"
+         m_bShowDebugShapesInWorkbench 0
+         m_bRandomizePerFaction 1
+         m_eEntityCatalogType VEHICLE
+         m_aIncludedEditableEntityLabels {
+          VEHICLE_CAR
+         }
+        }
+       }
+       coords -0.465 0.051 -2.338
+       angles 0 174.063 0
+      }
+     }
+    }
+   }
+  }
+ }
+ Area12 {
+  coords 2607.38 97.032 2043.786
+  {
+   GenericEntity Layer13 : "{5F9FFF4BF027B3A3}Prefabs/Systems/ScenarioFramework/Components/Layer.et" {
+    coords -6.583 -2.007 -6.591
+    {
+     GenericEntity SlotAI5 : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
+      components {
+       SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+        m_sFactionKey "FIA"
+        m_bShowDebugShapesInWorkbench 0
+        m_bRandomizePerFaction 1
+        m_eEntityCatalogType GROUP
+        m_bExcludeFromDynamicDespawnOnVehicleEntered 0
+       }
+      }
+      coords 2.092 -4.584 -21.895
+      angles 0 131.278 0
+     }
+    }
+   }
+  }
+ }
+ Area13 {
+  coords 2506.982 147.607 2274.904
+  {
+   GenericEntity exludes_L0 : "{5F9FFF4BF027B3A3}Prefabs/Systems/ScenarioFramework/Components/Layer.et" {
+    coords 2.651 0.066 -0.381
+    {
+     $grp GenericEntity : "{AA01691FDC4E9167}Prefabs/Systems/ScenarioFramework/Components/Slot.et" {
+      Slot45 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_bShowDebugShapesInWorkbench 0
+         m_bExcludeFromDynamicDespawn 1
+         m_sObjectToSpawn "{64C9C1D1C2C1B38D}Prefabs/Props/Infrastructure/Roadblocks/RoadBlock_01.et"
+        }
+       }
+       coords 173.725 -54.143 318.093
+       angles 0 -37.988 0
+      }
+      Fixtures_S0 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_bShowDebugShapesInWorkbench 0
+         m_bExcludeFromDynamicDespawn 1
+         m_sObjectToSpawn "{0511E95F422061BB}Prefabs/Props/Recreation/Camp/TentSmall_02/TentSmall_02_blue.et"
+        }
+       }
+       coords 107.068 -37.057 226.409
+       angles 0 -11.309 0
+      }
+      Slot47 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_bShowDebugShapesInWorkbench 0
+         m_sObjectToSpawn "{2BF6748C6440D818}Prefabs/Props/Recreation/Camp/TentSmall_02/TentSmall_02_red.et"
+        }
+       }
+       coords 102.175 -37.489 244.09
+       angles 0 170.014 0
+      }
+      Slot48 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_sFactionKey "FIA"
+         m_bShowDebugShapesInWorkbench 0
+         m_bRandomizePerFaction 1
+         m_eEntityCatalogType VEHICLE
+        }
+       }
+       coords 97.135 -36.674 218.062
+       angles 0 -42.617 0
+      }
+      Slot49 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_bShowDebugShapesInWorkbench 0
+         m_bExcludeFromDynamicDespawn 1
+         m_sObjectToSpawn "{7A40BF128BB47EFD}Prefabs/Compositions/Slotted/SlotFlatSmall/MachineGunNest_S_USSR_01.et"
+        }
+       }
+       coords 108.986 -60.199 -263.572
+       angles 0 170.788 0
+      }
+      Slot53 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_sFactionKey "CIV"
+         m_iRandomPercent 50
+         m_bShowDebugShapesInWorkbench 0
+         m_bExcludeFromDynamicDespawn 1
+         m_bRandomizePerFaction 1
+         m_eEntityCatalogType VEHICLE
+         m_aIncludedEditableEntityLabels {
+          VEHICLE_HELICOPTER
+         }
+        }
+       }
+       coords -10.082 -1.218 -29.253
+       angles 4.293 -95.64 -19.384
+      }
+     }
+    }
+   }
+  }
+ }
+}

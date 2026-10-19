@@ -1,0 +1,38 @@
+SCR_ChimeraCharacter : "{A913C43724870A41}Prefabs/Characters/Factions/Patriot/Character_Patriot_Sharpshooter_Base.et" {
+ ID "520EC961A090B1EE"
+ components {
+  SCR_EditableCharacterComponent "{520EA1D2F659C85C}" {
+   m_UIInfo SCR_EditableEntityUIInfo "{5298E609432D192D}" {
+    Name "#AR-Role_Sharpshooter"
+    m_Image "{FC0D54C6824BBB32}UI/Textures/EditorPreviews/Character_Patriot_Sharpshooter_2_BCR.edds"
+    m_aAuthoredLabels +{
+    }
+    m_aAutoLabels +{
+    }
+   }
+  }
+  BaseLoadoutManagerComponent "{520EA1D2DB11821E}" {
+   Slots {
+    LoadoutSlotInfo Hat {
+     Prefab "{B9687B8829272E14}Prefabs/Characters/HeadGear/Hat_Knitted_01/Hat_Knitted_01_brown.et"
+    }
+    LoadoutSlotInfo Jacket {
+     Prefab "{7F0CD5E5DF17FF15}Prefabs/Characters/Uniforms/Shirt_CottonShirt_01/Shirt_CottonShirt_01_V4_Dirty.et"
+    }
+    LoadoutSlotInfo Pants {
+     Prefab "{06BC3F18B47799AE}Prefabs/Characters/Uniforms/Pants_M70.et"
+    }
+   }
+  }
+  SCR_InventoryStorageManagerComponent "{520EA1D2DB118DE5}" {
+   InitialInventoryItems {
+    ItemsInitConfigurationItem "{69F75C60667E6DFD}" {
+     TargetStorage "Pants/Pants_M70.et"
+    }
+    ItemsInitConfigurationItem "{69F75C6066B0BF4D}" {
+     TargetStorage "Jacket/Shirt_CottonShirt_01_V4_Dirty.et"
+    }
+   }
+  }
+ }
+}

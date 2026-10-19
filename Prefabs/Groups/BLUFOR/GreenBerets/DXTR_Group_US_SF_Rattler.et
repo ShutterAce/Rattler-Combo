@@ -1,0 +1,89 @@
+SCR_AIGroup : "{EACD97CF4A702FAE}Prefabs/Groups/BLUFOR/Group_US_Base.et" {
+ ID "0000000000000001"
+ components {
+  SCR_AIGroupSettingsComponent "{6260EB4E8D5C6608}" {
+   m_aDefaultSettings {
+    SCR_AIGroupFormationSetting "{6A5B6D1C0BEEB5A5}" {
+     m_eFormation StaggeredColumn
+    }
+   }
+  }
+  SCR_EditableGroupComponent "{50D291F6C83FA532}" {
+   m_UIInfo SCR_EditableGroupUIInfo "{5298E609432D192D}" {
+    Name "ODB Rattler"
+    m_MilitarySymbol SCR_MilitarySymbol "{563682D06ED5ACD9}" {
+     m_Identity BLUFOR
+    }
+   }
+  }
+  SCR_GroupIdentityComponent "{56366C5C50AD3CF2}" {
+   m_MilitarySymbol SCR_MilitarySymbol "{56366C5C4E32A359}" {
+    m_Icons 257
+    m_Amplifier TEAM
+   }
+  }
+  SCR_PreviewEntityComponent "{6A49019A15C52C02}" {
+   m_bRuntime 0
+   m_aEntries {
+    SCR_BasePreviewEntry "{6A49019A15C52C0D}" {
+     m_iParentID 0
+     m_Mesh "{7B2420C8BC72373A}Prefabs/Characters/Core/Character_Base_Preview.et"
+     m_Flags 0
+     m_Shape PREFAB
+     m_iPivotID ""
+     m_vScale 1 1 1
+     m_vPosition 3 0 -3
+     m_vAngles 0 0 0
+    }
+    SCR_BasePreviewEntry "{6A49019A15C52C0C}" {
+     m_iParentID 0
+     m_Mesh "{7B2420C8BC72373A}Prefabs/Characters/Core/Character_Base_Preview.et"
+     m_Flags 0
+     m_Shape PREFAB
+     m_iPivotID ""
+     m_vScale 1 1 1
+     m_vPosition -3 0 -3
+     m_vAngles 0 0 0
+    }
+    SCR_BasePreviewEntry "{6A49019A15C52C0B}" {
+     m_iParentID 0
+     m_Mesh "{7B2420C8BC72373A}Prefabs/Characters/Core/Character_Base_Preview.et"
+     m_Flags 0
+     m_Shape PREFAB
+     m_iPivotID ""
+     m_vScale 1 1 1
+     m_vPosition 6 0 -6
+     m_vAngles 0 0 0
+    }
+    SCR_BasePreviewEntry "{6A49019A15C52C0A}" {
+     m_iParentID 0
+     m_Mesh "{7B2420C8BC72373A}Prefabs/Characters/Core/Character_Base_Preview.et"
+     m_Flags 0
+     m_Shape PREFAB
+     m_iPivotID ""
+     m_vScale 1 1 1
+     m_vPosition -6 0 -6
+     m_vAngles 0 0 0
+    }
+    SCR_BasePreviewEntry "{6A49019A15C52C09}" {
+     m_iParentID 0
+     m_Mesh "{7B2420C8BC72373A}Prefabs/Characters/Core/Character_Base_Preview.et"
+     m_Flags 0
+     m_Shape PREFAB
+     m_iPivotID ""
+     m_vScale 1 1 1
+     m_vPosition 9 0 -9
+     m_vAngles 0 0 0
+    }
+   }
+  }
+ }
+ m_aUnitPrefabSlots {
+  "{6A6C52553F3019F6}Prefabs/Characters/Factions/BLUFOR/US_Army/GreenBerets/Suppressed/DXTR_Character_US_SF_S.et" "{070D11B7F37A0601}Prefabs/Characters/Factions/BLUFOR/US_Army/GreenBerets/Suppressed/DXTR_Character_US_SF_Sharpshooter_S.et" "{7D94DF4E1139929D}Prefabs/Characters/Factions/BLUFOR/US_Army/GreenBerets/Suppressed/DXTR_Character_US_SF_Sapper_S.et" "{20A56133277A27D2}Prefabs/Characters/Factions/BLUFOR/US_Army/GreenBerets/Suppressed/DXTR_Character_US_SF_RTO_S.et" "{61926EEB3A63C09A}Prefabs/Characters/Factions/BLUFOR/US_Army/GreenBerets/Suppressed/DXTR_Character_US_SF_Medic_S.et"
+ }
+ m_bSpawnImmediately 0
+ m_iGroupRadioFrequency 38100
+ m_iMaxMembers 6
+ m_bPlayable 1
+ m_bDeleteIfNoPlayer 0
+}

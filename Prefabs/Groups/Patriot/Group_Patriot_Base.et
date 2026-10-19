@@ -1,0 +1,36 @@
+SCR_AIGroup : "{000CD338713F2B5A}Prefabs/AI/Groups/Group_Base.et" {
+ ID "0000000000000001"
+ components {
+  AIFormationComponent "{507E9DC12F541FE6}" {
+   DefaultFormation "Line"
+  }
+  DXTR_SentryFlareLogicComponent "{6A6E45BE59CF242B}" {
+   m_sTargetFactions "USSR"
+   m_sFlarePrefab "{A090D9A11955DF54}Prefabs/Weapons/Ammo/FlareEffect_30mm_RSP30_White.et"
+   m_fFlareHeight 70
+   m_bDebugMode 0
+  }
+  SCR_EditableGroupComponent "{50D291F6C83FA532}" {
+   m_UIInfo SCR_EditableGroupUIInfo "{5298E609432D192D}" {
+    Name ""
+    m_sFaction "Patriot"
+    m_aAuthoredLabels + {
+     FACTION_Patriot GROUPTYPE_INFANTRY
+    }
+    m_MilitarySymbol SCR_MilitarySymbol "{563682D06ED5ACD9}" {
+     m_Identity INDFOR
+     m_Icons INFANTRY
+     m_Amplifier TEAM
+    }
+   }
+  }
+  SCR_GroupIdentityComponent "{56366C5C50AD3CF2}" {
+   m_MilitarySymbol SCR_MilitarySymbol "{56366C5C4E32A359}" {
+    m_Identity INDFOR
+    m_Icons INFANTRY
+    m_Amplifier TEAM
+   }
+  }
+ }
+ m_faction "Patriot"
+}

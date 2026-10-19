@@ -1,0 +1,13 @@
+Turret : "{37A3FC838EB9044E}Prefabs/Vehicles/Wheeled/LAV25/VehParts/Turret/DXTR_LAV25_turret_base.et" {
+ ID "51ACD0965653D003"
+ components {
+  MeshObject "{51ACD09C4E0B7D16}" {
+   Materials {
+    MaterialAssignClass "{6A64173570CE45C9}" {
+     SourceMaterial "LAV25_body_exterior"
+     AssignedMaterial "{7CCD0AA9892F1F80}Assets/Vehicles/Wheeled/LAV25/Data/LAV25_body_exterior_BarnFind.emat"
+    }
+   }
+  }
+ }
+}

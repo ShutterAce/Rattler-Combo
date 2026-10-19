@@ -1,0 +1,2066 @@
+Vehicle : "{CBD8C2393BE87581}Prefabs/Vehicles/Core/Helicopter_Base.et" {
+ ID "57DA6675519A417B"
+ components {
+  SCR_HelicopterSoundComponent "{5A7CE769E7A9C43E}" {
+   Filenames {
+    "{C7288EFF73B4080E}Sounds/Vehicles/Helicopters/UH1H/Vehicles_UH1H_Rotor_Turbine.acp" "{E5B7F94F44F36F00}Sounds/Vehicles/Helicopters/UH1H/Vehicles_UH1H_Animations.acp" "{5D4DDB6D802EFD9C}Sounds/Vehicles/_SharedData/Crashes/Helicopters/Vehicles_Crashes_Helicopters.acp" "{2F7A88127617CD05}Sounds/Vehicles/Helicopters/UH1H/Vehicles_UH1H_Rain.acp" "{BA8A5BD290F5FB34}Sounds/Vehicles/_SharedData/Destruction/Vehicles_Destruction.acp" "{4EB882CF87723536}Sounds/Vehicles/Helicopters/UH1H/Vehicles_UH1H_Dampers.acp" "{17189463513F5EA6}Sounds/Vehicles/Helicopters/UH1H/Vehicles_UH1H_Warnings.acp" "{F41C3D53A2B69D85}Sounds/Vehicles/_SharedData/Destruction/Vehicles_Destruction_Fires.acp" "{9DD9C6279F4489B4}Sounds/SupportStations/SupportStations_Vehicles.acp" "{F1030E91E4B33E24}Sounds/Vehicles/_SharedData/WaterInteractions/Vehicles_WaterInteractions.acp"
+   }
+   SoundPoints {
+    SoundPointInfo Rain_Window_Front {
+     Offset 0 2 5.5
+    }
+    SoundPointInfo Engine {
+     Offset 0 2.5 -1.8
+     Angles 0 180 0
+    }
+    SoundPointInfo Warning_Speaker {
+     Offset 0 1.3 3
+    }
+    SoundPointInfo FuelTank {
+     Offset 0 1.5 -0.9
+    }
+    SoundPointInfo Supplies {
+     Offset 0 1.2 0.8
+    }
+   }
+   m_aHitZoneStateSignalData {
+    SCR_HitZoneStateSignalData "{69CB0D51AF41D54A}" {
+     m_sSignalName "Engine_01DamageState"
+     m_aHitZoneNames {
+      "Engine_01"
+     }
+    }
+    SCR_HitZoneStateSignalData "{69CB0D51AF41D576}" {
+     m_sSignalName "GearboxDamageState"
+     m_aHitZoneNames {
+      "Gearbox_01"
+     }
+    }
+    SCR_HitZoneStateSignalData "{69CB0D51AF41D578}" {
+     m_sSignalName "RotorTailDamageState"
+     m_aHitZoneNames {
+      "RotorTail"
+     }
+    }
+   }
+  }
+  BaseLightManagerComponent "{51F88B1C7D1C1F11}" {
+   LightSlots {
+    SCR_LightSlot "{5E32ACA107A21791}" : "{80DD0A223FC72BAB}Prefabs/Vehicles/Core/Lights/Light_Landing.conf" {
+     LightPositionInfo EntitySlotInfo "5DD6BB25F0B075F2" {
+      Offset -0.2132 0.5399 1.4385
+      Angles -85 0 0
+     }
+     LightPrefab "{945F22CF4848BF59}Prefabs/Vehicles/Helicopters/UH1H/Lights/VehicleLight_UH1H_Landing.et"
+     ParentSurface "Landing_Light_02"
+    }
+    SCR_LightSlot "{5E32ACA104651DD1}" : "{BC5990B6EFDADBAF}Prefabs/Vehicles/Core/Lights/Light_Searchlight.conf" {
+     LightPositionInfo EntitySlotInfo "5DD6BB25F0B075F2" {
+      Offset 0 0.6488 3.1896
+      Angles -60 0 0
+     }
+     LightPrefab "{7418AE5F5326670D}Prefabs/Vehicles/Helicopters/UH1H/Lights/VehicleLight_UH1H_Searchlight.et"
+     ParentSurface "Landing_Light_01"
+    }
+    SCR_LightSlot "{5E3EDDEBCBCE7D76}" : "{389C5BE58A8301AF}Prefabs/Vehicles/Helicopters/UH1H/Lights/SCR_LightSlot_UH1H_AntiCollision.conf" {
+     LightPositionInfo EntitySlotInfo d {
+      PivotID "v_body"
+      Offset 0 2.1931 2.3571
+     }
+     ParentSurface "Anticollision_01"
+    }
+    SCR_LightSlot "{5E3EDDEBC8F86F29}" : "{389C5BE58A8301AF}Prefabs/Vehicles/Helicopters/UH1H/Lights/SCR_LightSlot_UH1H_AntiCollision.conf" {
+     LightPositionInfo EntitySlotInfo d {
+      PivotID "v_body"
+      Offset -0.2052 -1.4468 0
+     }
+     ParentSurface "Landing_Light_02"
+    }
+    SCR_LightSlot "{5E427CC494B40FA6}" : "{3785FB404D750B29}Prefabs/Vehicles/Helicopters/UH1H/Lights/SCR_LightSlot_UH1H_Navigation_Red.conf" {
+     LightPositionInfo EntitySlotInfo s {
+      Offset -0.0034 2.5163 -8.3149
+     }
+     ParentSurface "Pos_Light_Tail_01"
+    }
+    SCR_LightSlot "{5E427CC4927A300B}" : "{3785FB404D750B29}Prefabs/Vehicles/Helicopters/UH1H/Lights/SCR_LightSlot_UH1H_Navigation_Red.conf" {
+     LightPositionInfo EntitySlotInfo s {
+      PivotID "v_body"
+      Offset -1.1464 -1.8579 0.2941
+     }
+     ParentSurface "Pos_Light_L01"
+    }
+    SCR_LightSlot "{5E427CC1E135743C}" : "{3785FB404D750B29}Prefabs/Vehicles/Helicopters/UH1H/Lights/SCR_LightSlot_UH1H_Navigation_Red.conf" {
+     LightPositionInfo EntitySlotInfo s {
+      PivotID "v_body"
+      Offset -1.1815 -0.6641 1.8416
+     }
+     ParentSurface "Pos_Light_L02"
+    }
+    SCR_LightSlot "{5E427CC4912718AE}" : "{B45871A92F0FEFB5}Prefabs/Vehicles/Helicopters/UH1H/Lights/SCR_LightSlot_UH1H_Navigation_Green.conf" {
+     LightPositionInfo EntitySlotInfo s {
+      PivotID "v_body"
+      Offset 1.1659 -1.863 0.2941
+     }
+     ParentSurface "Pos_Light_R01"
+    }
+    SCR_LightSlot "{5E427CC420178A0E}" : "{B45871A92F0FEFB5}Prefabs/Vehicles/Helicopters/UH1H/Lights/SCR_LightSlot_UH1H_Navigation_Green.conf" {
+     LightPositionInfo EntitySlotInfo s {
+      PivotID "v_body"
+      Offset 1.1812 -0.6738 1.8443
+     }
+     ParentSurface "Pos_Light_R02"
+    }
+    SCR_LightSlot "{5E427CC405410FE0}" : "{DF2AF286E222F6AE}Prefabs/Vehicles/Helicopters/UH1H/Lights/SCR_LightSlot_UH1H_Dome.conf" {
+     LightPositionInfo EntitySlotInfo s {
+      Offset 0 2.3682 1.3252
+      Angles -90 0 0
+     }
+     LightPrefab "{D4336F45DDE3C2E0}Prefabs/Vehicles/Helicopters/UH1H/Lights/VehicleLight_UH1H_Dome.et"
+    }
+    SCR_LightSlot "{5E42CDD9CA9E758F}" : "{DF2AF286E222F6AE}Prefabs/Vehicles/Helicopters/UH1H/Lights/SCR_LightSlot_UH1H_Dome.conf" {
+     LightPositionInfo EntitySlotInfo s {
+      Offset 0 2.3682 1.8171
+     }
+    }
+    SCR_LightSlot "{5E42D7318622F1A4}" : "{DF2AF286E222F6AE}Prefabs/Vehicles/Helicopters/UH1H/Lights/SCR_LightSlot_UH1H_Dome.conf" {
+     LightPositionInfo EntitySlotInfo s {
+      Offset -0.3749 2.3108 2.1345
+      Angles -30 0 0
+     }
+     LightPrefab "{F6A5618BFC3C02DE}Prefabs/Vehicles/Helicopters/UH1H/Lights/VehicleLight_UH1H_Cockpit_Bright.et"
+    }
+    SCR_LightSlot "{5E42D7318524ABF4}" : "{DF2AF286E222F6AE}Prefabs/Vehicles/Helicopters/UH1H/Lights/SCR_LightSlot_UH1H_Dome.conf" {
+     LightPositionInfo EntitySlotInfo s {
+      Offset 0.3749 2.3108 2.1345
+      Angles -30 0 0
+     }
+     LightPrefab "{F6A5618BFC3C02DE}Prefabs/Vehicles/Helicopters/UH1H/Lights/VehicleLight_UH1H_Cockpit_Bright.et"
+    }
+   }
+   EmissiveSurfaceSlots {
+    SCR_EmissiveLightSurfaceSlot Anticollision_01 {
+     Prefab "{E0D3BE81FFE18371}Prefabs/Vehicles/Helicopters/UH1H/VehParts/Lights/UH1H_ES_anticollision_01.et"
+     RegisterDamage 1
+     LightType 0x100 0
+     ConfigurationsOverride {
+      SurfaceLightConfigItem "{69CB0D51AF41D56E}" {
+      }
+     }
+    }
+    SCR_EmissiveLightSurfaceSlot Landing_Light_01 {
+     Prefab "{E387ABE9CDA2615B}Prefabs/Vehicles/Helicopters/UH1H/VehParts/Lights/UH1H_ES_landinglight_01.et"
+     RegisterDamage 1
+     LightType 0x200 0
+     ConfigurationsOverride {
+      SurfaceLightConfigItem "{69CB0D51AF41D590}" {
+      }
+     }
+    }
+    SCR_EmissiveLightSurfaceSlot Landing_Light_02 {
+     Prefab "{8FD39F097166EE75}Prefabs/Vehicles/Helicopters/UH1H/VehParts/Lights/UH1H_ES_landinglight_02.et"
+     RegisterDamage 1
+     LightType 0x200 0
+     ConfigurationsOverride {
+      SurfaceLightConfigItem "{69CB0D51AF41D593}" {
+      }
+     }
+    }
+    SCR_EmissiveLightSurfaceSlot Pos_Light_L01 {
+     Prefab "{9E17D9BDB140BD9F}Prefabs/Vehicles/Helicopters/UH1H/VehParts/Lights/UH1H_ES_positionlight_L01.et"
+     RegisterDamage 1
+     LightType 0x10 0
+     ConfigurationsOverride {
+      SurfaceLightConfigItem "{69CB0D51AF41D595}" {
+      }
+     }
+    }
+    SCR_EmissiveLightSurfaceSlot Pos_Light_L02 {
+     Prefab "{F243ED5D0D8432B1}Prefabs/Vehicles/Helicopters/UH1H/VehParts/Lights/UH1H_ES_positionlight_L02.et"
+     RegisterDamage 1
+     LightType 0x10 0
+     ConfigurationsOverride {
+      SurfaceLightConfigItem "{69CB0D51AF41D597}" {
+      }
+     }
+    }
+    SCR_EmissiveLightSurfaceSlot Pos_Light_R01 {
+     Prefab "{516702F061E3BCDF}Prefabs/Vehicles/Helicopters/UH1H/VehParts/Lights/UH1H_ES_positionlight_R01.et"
+     RegisterDamage 1
+     LightType 0x10 0
+     ConfigurationsOverride {
+      SurfaceLightConfigItem "{69CB0D51AF41D596}" {
+      }
+     }
+    }
+    SCR_EmissiveLightSurfaceSlot Pos_Light_R02 {
+     Prefab "{3D333610DD2733F1}Prefabs/Vehicles/Helicopters/UH1H/VehParts/Lights/UH1H_ES_positionlight_R02.et"
+     RegisterDamage 1
+     LightType 0x10 0
+     ConfigurationsOverride {
+      SurfaceLightConfigItem "{69CB0D51AF41D598}" {
+      }
+     }
+    }
+    SCR_EmissiveLightSurfaceSlot Pos_Light_Tail_01 {
+     Prefab "{3E2B10CE8B341E19}Prefabs/Vehicles/Helicopters/UH1H/VehParts/Lights/UH1H_ES_positionlight_tail_01.et"
+     RegisterDamage 1
+     LightType 0x10 0
+     ConfigurationsOverride {
+      SurfaceLightConfigItem "{69CB0D51AF41D59B}" {
+      }
+     }
+    }
+   }
+   LightAction {
+    LightUserAction "{5E5957753AEBD29F}" : "{4A2BDE750FCC7B8D}Prefabs/Vehicles/Core/Configs/Lights/Helicopters/LightUserAction_AntiCollisionLights.conf" {
+     ParentContextList {
+      "light_navigation"
+     }
+     VisibilityRange 1.5
+     CanAggregate 1
+     "Sort Priority" 1
+    }
+    LightUserAction "{5E595775CFF9760B}" : "{0486F7DDDF9F5AC3}Prefabs/Vehicles/Core/Configs/Lights/Helicopters/LightUserAction_LandingLights.conf" {
+     ParentContextList +{
+     }
+     VisibilityRange 1.5
+     CanAggregate 1
+    }
+    LightUserAction "{5E5957759E16241B}" : "{CDB33B57EC80E509}Prefabs/Vehicles/Core/Configs/Lights/Helicopters/LightUserAction_DomeLights_bright.conf" {
+     UIInfo SCR_ActionUIInfo "{5E59577602F9EA6C}" {
+      Name "#AR-UserAction_DomeLights"
+      m_sIconName "veh_beam_light"
+     }
+     CanAggregate 1
+    }
+    LightUserAction "{5E59577551D99BE6}" : "{7C7FFC226B2CC189}Prefabs/Vehicles/Core/Configs/Lights/Helicopters/LightUserAction_NavigationLights.conf" {
+     VisibilityRange 1.5
+     CanAggregate 1
+    }
+    LightUserAction "{5E595776D77A51E0}" : "{04935EFD3769A51F}Prefabs/Vehicles/Core/Configs/Lights/Helicopters/LightUserAction_SearchLight.conf" {
+     ParentContextList +{
+     }
+     VisibilityRange 1.5
+     CanAggregate 1
+    }
+   }
+  }
+  MeshObject "{51DAA09FEFBFC0E7}" {
+   Object "{7FF449DB9ED11DB4}Assets/Vehicles/Helicopters/UH1H/UH1H_base.xob"
+  }
+  RigidBody "{51DAA09FECF52BBF}" {
+   Active Active
+   Mass 2365
+  }
+  SCR_BaseCompartmentManagerComponent "{20FB66C5DCB8DF72}" {
+   DoorInfoList {
+    CompartmentDoorInfo "{69CB0D51AF41D589}" {
+     ContextName "door_r01"
+     OpenDoorAction SCR_OpenVehicleDoorUserAction "{69CB0D51AF41D58A}" {
+      ParentContextList {
+       "door_r01" "door_r01_int"
+      }
+      UIInfo SCR_ActionUIInfo "{6168A3B6319ED4CF}" : "{6404F19156C91DC4}Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/ActionUIInfo_Open.conf" {
+      }
+      VisibilityRange 1.6
+      "Sort Priority" 13
+     }
+     CloseDoorAction SCR_CloseVehicleDoorUserAction "{69CB0D51AF41D5BA}" {
+      ParentContextList {
+       "door_r01" "door_r01_int"
+      }
+      UIInfo SCR_ActionUIInfo "{6168A3B633F9DE9C}" : "{9D90716578926759}Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/ActionUIInfo_Close.conf" {
+      }
+      VisibilityRange 1.6
+      "Sort Priority" 11
+     }
+     EntryPositionInfo PointInfo "{69CB0D51AF41D5BC}" {
+      PivotID "stepIn_pilot"
+     }
+     ExitPositionInfo PointInfo "{69CB0D51AF41D5BE}" {
+      PivotID "pilot_idle"
+     }
+     ExitTeleportPositionInfo PointInfo "{69CB0D51AF41D5A0}" {
+      PivotID "stepIn_pilot"
+      Offset 0.35 0.4 0
+      Angles 0 90 0
+     }
+     AccessibilitySettings CompartmentAccessibilityContext "{64CEA35D66D434FC}" : "{13E6DE55D143A5B1}Prefabs/Vehicles/Helicopters/UH1H/AccessibilitySettings_UH1H.conf" {
+     }
+    }
+    CompartmentDoorInfo "{69CB0D51AF41D5A5}" {
+     AnimDoorIndex 1
+     ContextName "door_l01"
+     OpenDoorAction SCR_OpenVehicleDoorUserAction "{69CB0D51AF41D5A4}" {
+      ParentContextList {
+       "door_l01" "door_l01_int"
+      }
+      UIInfo SCR_ActionUIInfo "{6168A3B63A53E001}" : "{6404F19156C91DC4}Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/ActionUIInfo_Open.conf" {
+      }
+      VisibilityRange 1.6
+      "Sort Priority" 13
+     }
+     CloseDoorAction SCR_CloseVehicleDoorUserAction "{69CB0D51AF41D5A6}" {
+      ParentContextList {
+       "door_l01" "door_l01_int"
+      }
+      UIInfo SCR_ActionUIInfo "{6168A3B63C588B01}" : "{9D90716578926759}Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/ActionUIInfo_Close.conf" {
+      }
+      VisibilityRange 1.6
+      "Sort Priority" 11
+     }
+     EntryPositionInfo PointInfo "{69CB0D51AF41D5A8}" {
+      PivotID "stepIn_copilot"
+     }
+     ExitPositionInfo PointInfo "{69CB0D51AF41D5AB}" {
+      PivotID "copilot_idle"
+     }
+     ExitTeleportPositionInfo PointInfo "{69CB0D51AF41D5AD}" {
+      PivotID "stepIn_copilot"
+      Offset -0.35 0.4 0
+      Angles 0 -90 0
+     }
+     AccessibilitySettings CompartmentAccessibilityContext "{64CEA35D9ACAA0A2}" : "{13E6DE55D143A5B1}Prefabs/Vehicles/Helicopters/UH1H/AccessibilitySettings_UH1H.conf" {
+     }
+    }
+    CompartmentDoorInfo "{69CB0D51AF41D5AC}" {
+     AnimDoorIndex 2
+     ContextName "door_l03"
+     OpenDoorAction SCR_OpenVehicleDoorUserAction "{69CB0D51AF41D5AE}" {
+      ParentContextList {
+       "door_l03_handle" "door_l03_int"
+      }
+      UIInfo SCR_ActionUIInfo "{6168A3B62525CB8A}" : "{6404F19156C91DC4}Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/ActionUIInfo_Open.conf" {
+      }
+      VisibilityRange 1.6
+      "Sort Priority" 13
+     }
+     CloseDoorAction SCR_CloseVehicleDoorUserAction "{69CB0D51AF41D5D1}" {
+      ParentContextList {
+       "door_l03_handle" "door_l03_int"
+      }
+      UIInfo SCR_ActionUIInfo "{6168A3B623FD697A}" : "{9D90716578926759}Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/ActionUIInfo_Close.conf" {
+      }
+      VisibilityRange 1.6
+      "Sort Priority" 11
+     }
+     EntryPositionInfo PointInfo "{69CB0D51AF41D5D0}" {
+      PivotID "stepIn_passanger_L01"
+     }
+     ExitPositionInfo PointInfo "{69CB0D51AF41D5D3}" {
+      PivotID "stepOut_passanger_L01"
+     }
+     ExitTeleportPositionInfo PointInfo "{69CB0D51AF41D5D5}" {
+      PivotID "stepIn_passanger_L01"
+      Offset 0 0.4 0
+      Angles 0 180 0
+     }
+     AlignDuringGetOut 1
+     GetInAligningTeleport 1
+     GetOutAligningTeleport 1
+     GetInSeatAligningOnEvent 1
+     GetOutAligningOnEvent 1
+     AccessibilitySettings CompartmentAccessibilityContext "{64CEA35D6E28EECF}" : "{13E6DE55D143A5B1}Prefabs/Vehicles/Helicopters/UH1H/AccessibilitySettings_UH1H.conf" {
+     }
+    }
+    CompartmentDoorInfo "{69CB0D51AF41D5D6}" {
+     AnimDoorIndex 3
+     ContextName "door_r03"
+     OpenDoorAction SCR_OpenVehicleDoorUserAction "{69CB0D51AF41D5C2}" {
+      ParentContextList {
+       "door_r03_handle" "door_r03_int"
+      }
+      UIInfo SCR_ActionUIInfo "{6168A3B62C5CC69E}" : "{6404F19156C91DC4}Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/ActionUIInfo_Open.conf" {
+      }
+      VisibilityRange 1.6
+      "Sort Priority" 13
+     }
+     CloseDoorAction SCR_CloseVehicleDoorUserAction "{69CB0D51AF41D5C5}" {
+      ParentContextList {
+       "door_r03_handle" "door_r03_int"
+      }
+      UIInfo SCR_ActionUIInfo "{6168A3B62E2AAA8B}" : "{9D90716578926759}Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/ActionUIInfo_Close.conf" {
+      }
+      "Sort Priority" 11
+     }
+     EntryPositionInfo PointInfo "{69CB0D51AF41D5C7}" {
+      PivotID "stepIn_passanger_R01"
+     }
+     ExitPositionInfo PointInfo "{69CB0D51AF41D5C9}" {
+      PivotID "stepOut_passanger_R01"
+     }
+     ExitTeleportPositionInfo PointInfo "{69CB0D51AF41D5C8}" {
+      PivotID "stepIn_passanger_R01"
+      Offset 0 0.4 0
+      Angles 0 180 0
+     }
+     AlignDuringGetOut 1
+     GetInAligningTeleport 1
+     GetOutAligningTeleport 1
+     GetInSeatAligningOnEvent 1
+     GetOutAligningOnEvent 1
+     AccessibilitySettings CompartmentAccessibilityContext "{64CEA35D8416D635}" : "{13E6DE55D143A5B1}Prefabs/Vehicles/Helicopters/UH1H/AccessibilitySettings_UH1H.conf" {
+     }
+    }
+   }
+   CompartmentSlots {
+    PilotCompartmentSlot PilotCompartment {
+     CompartmentAction SCR_GetInUserAction "{5086DB209BDE8253}" {
+      ParentContextList {
+       "door_r01" "pilot_openDoor"
+      }
+      UIInfo SCR_ActionUIInfo "{5086DB2098FEDCC4}" {
+       m_sIconName "veh_pilot"
+      }
+      "Sort Priority" 1
+     }
+     GetOutAction SCR_GetOutAction "{69CB0D51AF41D5F0}" {
+      ParentContextList {
+       "door_r01_int"
+      }
+      UIInfo SCR_ActionUIInfo "{69CB0D51AF41D5F3}" {
+       Name "#AR-UserAction_GetOut"
+       m_sIconName "getOutCommand"
+      }
+      "Sort Priority" 12
+     }
+     JumpOutAction SCR_JumpOutAction "{5D0B1D4516F8F592}" {
+      "Sort Priority" 12
+     }
+     SwitchSeatAction SCR_SwitchSeatAction "{509D56667885A8DC}" {
+      ParentContextList {
+       "pilot"
+      }
+      UIInfo SCR_ActionUIInfo "{509D56666CE81B88}" {
+       m_sIconName "veh_pilot"
+      }
+      "Sort Priority" 1
+     }
+     AdditionalActions {
+      SCR_RemoveCasualtyUserAction "{5D528254D8CE5491}" {
+       ParentContextList {
+        "pilot"
+       }
+       "Sort Priority" 0
+      }
+      SCR_RemoveCasualtyUserAction "{61089D5E93B44D65}" {
+       ParentContextList {
+        "door_r01" "pilot_openDoor"
+       }
+       "Sort Priority" 0
+      }
+     }
+     PassengerPositionInfo EntitySlotInfo "{A1CB25848A3D93A8}" {
+      PivotID "pilot_idle"
+     }
+     DoorInfoList {
+      0
+     }
+     BaseCoverage 0.35
+     m_DefaultOccupantData SCR_DefaultOccupantData "{69CB0D51AF41D5FC}" {
+      m_sDefaultOccupantPrefab "{42A502E3BB727CEB}Prefabs/Characters/Factions/BLUFOR/US_Army/Character_US_HeliPilot.et"
+     }
+    }
+    PilotCompartmentSlot CopilotCompartment : "{FA11A8598F401058}Prefabs/Vehicles/Core/Configs/PilotCompartment_Base.conf" {
+     CompartmentAction SCR_GetInUserAction "{5086DB209BDE8253}" {
+      ParentContextList {
+       "door_l01" "copilot_openDoor"
+      }
+      UIInfo SCR_ActionUIInfo "{5086DB2098FEDCC4}" {
+       m_sIconName "veh_co-pilot"
+      }
+      "Sort Priority" 3
+     }
+     GetOutAction SCR_GetOutAction "{509D56667AFC4BD5}" {
+      ParentContextList {
+       "door_l01_int"
+      }
+      "Sort Priority" 12
+     }
+     JumpOutAction SCR_JumpOutAction "{5D0B1D4516F8F592}" {
+      "Sort Priority" 12
+     }
+     SwitchSeatAction SCR_SwitchSeatAction "{509D56667885A8DC}" {
+      ParentContextList {
+       "copilot"
+      }
+      UIInfo SCR_ActionUIInfo "{509D56666CE81B88}" {
+       m_sIconName "veh_co-pilot"
+      }
+      "Sort Priority" 3
+     }
+     AdditionalActions {
+      SCR_RemoveCasualtyUserAction "{5D528254D8CE5491}" {
+       ParentContextList {
+        "copilot"
+       }
+       "Sort Priority" 2
+      }
+      SCR_RemoveCasualtyUserAction "{61089D5E93B44D65}" {
+       ParentContextList {
+        "door_l01" "copilot_openDoor"
+       }
+       "Sort Priority" 2
+      }
+     }
+     PassengerPositionInfo EntitySlotInfo "{A1CB25848A3D93A8}" {
+      PivotID "copilot_idle"
+     }
+     MouseSteering 1
+     SeatType 1
+     DoorInfoList {
+      1
+     }
+     UIInfo SCR_ActionUIInfo "{50870A1DC44BA836}" {
+      Name "#AR-VehiclePosition_Copilot"
+      m_sIconName "veh_co-pilot"
+     }
+     BaseCoverage 0.35
+     m_DefaultOccupantData SCR_DefaultOccupantData "{69CB0D51AF41D5E9}" {
+      m_sDefaultOccupantPrefab "{42A502E3BB727CEB}Prefabs/Characters/Factions/BLUFOR/US_Army/Character_US_HeliPilot.et"
+     }
+    }
+   }
+  }
+  SCR_BaseEffectManagerComponent "{69CB0D51AF41D5ED}" {
+   m_aEffectModules {
+    SCR_EffectModule "{69CB0D51AF41D5EF}" {
+     m_sParticle "{C27127CC778598F4}Particles/Vehicle/Helicopter/Helicopter_exhaust_normal_01.ptc"
+     m_effectPosition PointInfo "{69CB0D51AF41D5EE}" {
+      PivotID "v_exhaus"
+     }
+     m_bTickOnFrame 1
+     m_bShowEffectInWB 0
+     m_aEffectActions {
+      SCR_BaseEffectParticleHelicopterEventAction "{69CB0D51AF41D610}" {
+      }
+      SCR_BaseEffectParticleHelicopterEventAction "{69CB0D51AF41D613}" {
+       m_Parameter TURN_OFF
+       m_eEvent ON_ENGINE_STOP
+      }
+     }
+    }
+    SCR_EffectModule "{69CB0D51AF41D615}" {
+     m_sParticle "{A33F46074A089F44}Particles/Vehicle/Helicopter_Rotor_Wash_Emitter.ptc"
+     m_effectPosition PointInfo "{69CB0D51AF41D617}" {
+      PivotID "rotor_fx"
+      Angles -90 0 0
+     }
+     m_bTickOnFrame 1
+     m_aEffectActions {
+      SCR_BaseEffectParticleHelicopterRotorControlAction "{69CB0D51AF41D619}" {
+       m_ExhaustEndSpeedInM 100
+      }
+     }
+    }
+   }
+  }
+  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+    Name "#AR-Vehicle_UH1H_Name"
+    Icon "{BFBA42C85CB25019}UI/Textures/Editor/EditableEntities/Vehicles/EditableEntity_Vehicle_Helicopter.edds"
+    m_Image "{9E8266CB9D6BD4C1}UI/Textures/EditorPreviews/Vehicles/Helicopters/UH1H/UH1H.edds"
+    m_sFaction "FIA"
+    m_aAutoLabels {
+     FACTION_US SIZE_M
+    }
+    m_EntityBudgetCost {
+     SCR_EntityBudgetValue "{5EDC86E4AF8908B6}" {
+      m_Value 1250
+     }
+    }
+    m_bEditorPlaceAsOneGroup 0
+    m_aOccupantFillCompartmentTypes {
+     PILOT CARGO CARGO PILOT TURRET
+    }
+    m_aCrewEntityBudgetCost {
+     SCR_EntityBudgetValue "{69CB0D51AF41D600}" {
+      m_BudgetType AI
+      m_Value 2
+     }
+    }
+    m_aPassengerEntityBudgetCost {
+     SCR_EntityBudgetValue "{69CB0D51AF41D603}" {
+      m_BudgetType AI
+      m_Value 0
+     }
+    }
+   }
+  }
+  SCR_FuelConsumptionComponent "{69CB0D51AF41D604}" {
+  }
+  SCR_FuelManagerComponent "{5622A70CD78A9E2C}" {
+   FuelNodes {
+    SCR_FuelNode "{5622A70CD4036C5A}" {
+     MaxFuel 166
+     FuelCapPosition PointInfo "{69CB0D51AF41D609}" {
+      Offset -1.171 1.5455 -0.81
+      Angles -35.357 90 0
+     }
+     m_fInitialFuelTankState 124.5
+     m_MaxFlowCapacityIn 3500
+    }
+    SCR_FuelNode "{69CB0D51AF41D60B}" {
+     FuelType Kerosene
+     MaxFuel 166
+     m_fInitialFuelTankState 124.5
+     m_MaxFlowCapacityIn VEHICLE_HELICOPTER
+     m_iFuelTankID 2
+    }
+    SCR_FuelNode "{69CB0D51AF41D60D}" {
+     FuelType Kerosene
+     MaxFuel 166
+     m_fInitialFuelTankState 124.5
+     m_MaxFlowCapacityIn VEHICLE_HELICOPTER
+     m_iFuelTankID 3
+    }
+    SCR_FuelNode "{69CB0D51AF41D60C}" {
+     FuelType Kerosene
+     MaxFuel 166
+     m_fInitialFuelTankState 124.5
+     m_MaxFlowCapacityIn VEHICLE_HELICOPTER
+     m_iFuelTankID 4
+    }
+    SCR_FuelNode "{69CB0D51AF41D60F}" {
+     FuelType Kerosene
+     MaxFuel 166
+     m_fInitialFuelTankState 124.5
+     m_MaxFlowCapacityIn 3500
+     m_iFuelTankID 5
+    }
+   }
+  }
+  SCR_HelicopterDamageManagerComponent "{141326E9FD94FE40}" {
+   "Additional hit zones" {
+    SCR_FlammableHitZone Hull {
+     MaxHealth 3000
+     m_pDestructionHandler SCR_DestructionBaseHandler "{5584C42C773FDFBF}" {
+      m_sWreckModel "{97B6EE1A45A88A89}Assets/Vehicles/Helicopters/UH1H/UH1H_Wreck.xob"
+     }
+     m_vParticleOffset 0 1.5 -1.5
+     m_eHitZoneGroup HULL
+    }
+    SCR_EngineHitZone Engine_01 : "{FEACFC8A7E190BA4}Prefabs/Vehicles/Core/Configs/HitZones/Engine_Helicopter.conf" {
+     ColliderNames {
+      "UCS_FG_Engine_01"
+     }
+    }
+    SCR_GearboxHitZone Gearbox_01 : "{6963C8D4014E9BE3}Prefabs/Vehicles/Core/Configs/HitZones/Gearbox_Helicopter.conf" {
+     ColliderNames {
+      "UBX_FG_Gearbox"
+     }
+    }
+    SCR_RotorHitZone Driveshaft_01 : "{526514E226D16478}Prefabs/Vehicles/Core/Configs/HitZones/DriveShaft_Helicopter.conf" {
+     ColliderNames {
+      "UCS_FG_Driveshaft_01"
+     }
+     m_iRotorId 1
+    }
+    SCR_RotorHitZone Driveshaft_02 : "{526514E226D16478}Prefabs/Vehicles/Core/Configs/HitZones/DriveShaft_Helicopter.conf" {
+     ColliderNames {
+      "UCS_FG_Driveshaft_02"
+     }
+     m_iRotorId 1
+    }
+    SCR_FuelHitZone FuelTank_01 : "{C39DF773A54311E2}Prefabs/Vehicles/Core/Configs/HitZones/FuelTank_Helicopter.conf" {
+     ColliderNames {
+      "UBX_FG_Fueltank_01"
+     }
+     m_SecondaryExplosionPoint PointInfo "{5E70BAEDE2572E70}" {
+      Offset -0.9889 0.7358 -0.1619
+     }
+    }
+    SCR_FuelHitZone FuelTank_02 : "{C39DF773A54311E2}Prefabs/Vehicles/Core/Configs/HitZones/FuelTank_Helicopter.conf" {
+     ColliderNames {
+      "UBX_FG_Fueltank_02"
+     }
+     m_SecondaryExplosionPoint PointInfo "{5E70BAEDE2572E70}" {
+      Offset 0.9227 0.7231 0.0974
+     }
+     m_iFuelTankID 2
+    }
+    SCR_FuelHitZone FuelTank_03 : "{C39DF773A54311E2}Prefabs/Vehicles/Core/Configs/HitZones/FuelTank_Helicopter.conf" {
+     ColliderNames {
+      "UBX_FG_Fueltank_03"
+     }
+     m_SecondaryExplosionPoint PointInfo "{5E70BAEDE2572E70}" {
+      Offset 0 1.4694 -0.8488
+     }
+     m_iFuelTankID 3
+    }
+    SCR_FuelHitZone FuelTank_04 : "{C39DF773A54311E2}Prefabs/Vehicles/Core/Configs/HitZones/FuelTank_Helicopter.conf" {
+     ColliderNames {
+      "UBX_FG_Fueltank_04"
+     }
+     m_SecondaryExplosionPoint PointInfo "{5E70BAEDE2572E70}" {
+      Offset -0.7861 1.3933 -0.8639
+     }
+     m_iFuelTankID 4
+    }
+    SCR_FuelHitZone FuelTank_05 : "{C39DF773A54311E2}Prefabs/Vehicles/Core/Configs/HitZones/FuelTank_Helicopter.conf" {
+     ColliderNames {
+      "UBX_FG_Fueltank_05"
+     }
+     m_SecondaryExplosionPoint PointInfo "{5E70BAEDE2572E70}" {
+      Offset 0.7435 1.3465 -0.8688
+     }
+     m_iFuelTankID 5
+    }
+   }
+   m_vFrontalImpact 0 1.16 3.956
+   m_fVehicleDestroyDamage 16729
+  }
+  SCR_UniversalInventoryStorageComponent "{69CB0D51AF41D63C}" {
+   Attributes SCR_ItemAttributeCollection "{69CB0D51AF41D62D}" {
+    ItemDisplayName UIInfo "{69CB0D51AF41D62C}" {
+     Name "#AR-Inventory_Trunk"
+    }
+    CustomAttributes {
+     PreviewRenderAttributes "{69CB0D51AF41D62F}" {
+      CameraOrbitAngles -15 -35 0
+      CameraDistanceToItem 10
+      CameraOffset -1 -1 0
+      FOV 40
+     }
+    }
+    m_Size SLOT_3x3
+    m_bStackable 0
+    m_bRefundable 0
+   }
+   UseCapacityCoefficient 0
+   MaxCumulativeVolume 200000
+   MaxItemSize 200 200 200
+   MultiSlots {
+    MultiSlotConfiguration "{69CB0D51AF41D652}" {
+     SlotTemplate InventoryStorageSlot Bandages {
+      Prefab "{A81F501D3EF6F38E}Prefabs/Items/Medicine/FieldDressing_01/FieldDressing_US_01.et"
+     }
+     NumSlots 5
+    }
+   }
+   m_fMaxWeight 2000
+  }
+  SCR_VehicleBuoyancyComponent "{69CB0D51AF41D656}" {
+   Buoyancy 0.8
+   BuoyancyDepthOffset 68
+   HydrodynamicScaleLinear 1 1 0.15
+   HydrodynamicScaleAngular 3 3 5
+   BoundingBoxScale 0.8 0.7 1
+   BuoyancyLoss 0.126
+  }
+  SCR_VehicleCameraDataComponent "{216DA82C75CDD94B}" {
+   m_fDist_Max 14.5
+   m_fDist_Min 10.5
+   m_fDist_Desired 12
+   m_pPivot PointInfo "{6238F969181C2A2A}" {
+    Offset 0 3 0
+   }
+  }
+  SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
+   "faction affiliation" "FIA"
+  }
+  VehicleHelicopterSimulation "{51FAEE57F7DA270E}" {
+   Animation VehicleAnimation "{69CB0D51AF41D65E}" {
+    AnimGraph "{2E7DC909B8C4128F}Assets/Vehicles/Helicopters/UH1H/workspace/UH1A.agr"
+    AnimInstance "{C3179CD2A4CD4061}Assets/Vehicles/Helicopters/UH1H/workspace/UH1A.asi"
+    VehicleParts {
+     VehiclePartAnimation "{69CB0D51AF41D640}" {
+      PartType Internal
+      StartNode "eco_body_out"
+     }
+     VehiclePartAnimation "{69CB0D51AF41D643}" {
+      PartType Internal
+      StartNode "eco_suspension_out"
+     }
+     VehiclePartAnimation "{69CB0D51AF41D645}" {
+      PartType Rotor
+      SlotName "RotorMain"
+      StartNode "eco_mainRotor_out"
+     }
+     VehiclePartAnimation "{69CB0D51AF41D644}" {
+      PartType Rotor
+      SlotName "RotorTail"
+      StartNode "eco_tailRotor_out"
+     }
+     VehiclePartAnimation "{69CB0D51AF41D647}" {
+      SlotName "CockpitPanel_Main"
+      StartNode "eco_dashboard_out"
+     }
+    }
+    AnimVariables {
+     AnimationVariableInt "{69CB0D51AF41D649}" {
+      VariableName "IsInVehicle"
+      SignalName "IsOccupied"
+     }
+     AnimationVariableInt "{69CB0D51AF41D648}" {
+      VariableName "RotorState0"
+      SignalName "MainRotorState"
+     }
+     AnimationVariableInt "{69CB0D51AF41D64A}" {
+      VariableName "RotorState1"
+      SignalName "TailRotorState"
+     }
+     AnimationVariable "{69CB0D51AF41D64C}" {
+      VariableName "ROTOR_RPM_0"
+      SignalName "MainRotorRPM"
+     }
+     AnimationVariable "{69CB0D51AF41D64F}" {
+      VariableName "ROTOR_RPM_1"
+      SignalName "TailRotorRPM"
+     }
+     AnimationVariable "{69CB0D51AF41D64E}" {
+      VariableName "ENGINE_RPM_0"
+      SignalName "EngineRPM"
+     }
+     AnimationVariable "{69CB0D51AF41D671}" {
+      VariableName "angle_mainRotor"
+      SignalName "MainRotorAngle"
+     }
+     AnimationVariable "{69CB0D51AF41D670}" {
+      VariableName "angle_tailRotor"
+      SignalName "TailRotorAngle"
+     }
+     AnimationVariable "{69CB0D51AF41D673}" {
+      VariableName "Collective"
+      SignalName "MainRotorCollective"
+     }
+     AnimationVariable "{69CB0D51AF41D672}" {
+      VariableName "CyclicForward"
+      SignalName "MainRotorCyclicForward"
+     }
+     AnimationVariable "{69CB0D51AF41D675}" {
+      VariableName "CyclicAside"
+      SignalName "MainRotorCyclicAside"
+     }
+     AnimationVariable "{69CB0D51AF41D677}" {
+      VariableName "Pitch"
+      SignalName "TailRotorCollective"
+     }
+     AnimationVariable "{69CB0D51AF41386E}" {
+      VariableName "POWER_IO"
+      SignalName "DashboardPowerOn"
+     }
+     AnimationVariable "{69CB0D51AF413861}" {
+      VariableName "MAGNETIC_compass"
+      SignalName "YawAngle"
+     }
+     AnimationVariable "{69CB0D51AF413862}" {
+      VariableName "VERTICAL_SPEED"
+      SignalName "ClimbRate"
+     }
+     AnimationVariable "{69CB0D51AF4139A3}" {
+      VariableName "SPEED"
+      SignalName "AirSpeed"
+     }
+     AnimationVariable "{69CB0D51AF4139A5}" {
+      VariableName "ALTITUDE"
+      SignalName "Altitude"
+     }
+     AnimationVariable "{69CB0D51AF4139A4}" {
+      VariableName "PITCH"
+      SignalName "PitchAngle"
+     }
+     AnimationVariable "{69CB0D51AF41333C}" {
+      VariableName "BANK"
+      SignalName "RollAngle"
+     }
+     AnimationVariable "{69CB0D51AF41333F}" {
+      VariableName "DEVIATION_H"
+      SignalName "HoverLongitudinal"
+     }
+     AnimationVariable "{69CB0D51AF41333E}" {
+      VariableName "DEVIATION_V"
+      SignalName "HoverLateral"
+     }
+     AnimationVariable "{69CB0D51AF413321}" {
+      VariableName "TURN"
+      SignalName "TurnRate"
+     }
+     AnimationVariable "{69CB0D51AF413320}" {
+      VariableName "SLIP"
+      SignalName "SlipAngle"
+     }
+     AnimationVariable "{69CB0D51AF413322}" {
+      VariableName "SECONDS"
+      SignalName "TimeInSeconds"
+     }
+     AnimationVariable "{69CB0D51AF413325}" {
+      VariableName "SECOND_OFFSET"
+      SignalName "MissionOffsetInSec"
+     }
+     AnimationVariable "{69CB0D51AF413324}" {
+      VariableName "suspension_0"
+      SignalName "suspension0"
+     }
+     AnimationVariable "{69CB0D51AF413327}" {
+      VariableName "suspension_1"
+      SignalName "suspension1"
+     }
+     AnimationVariable "{69CB0D51AF413326}" {
+      VariableName "suspension_2"
+      SignalName "suspension2"
+     }
+     AnimationVariable "{69CB0D51AF413329}" {
+      VariableName "suspension_3"
+      SignalName "suspension3"
+     }
+     AnimationVariableMultiSignal "{69CB0D51AF413328}" {
+      VariableName "FUEL"
+      SignalNames {
+       "Fuel1" "Fuel2" "Fuel3" "Fuel4" "Fuel5"
+      }
+     }
+    }
+    WakeCommand AnimationCommand "{69CB0D51AF41332A}" {
+     CommandName "CMD_Wake"
+    }
+   }
+   Simulation Helicopter "{51FAED9EF37A2D29}" {
+    Engine HelicopterEngine "{51FAED9EF37A2D2B}" {
+     RPMMax 6600
+     RPMIdle 3000
+     StartUpTime 20
+     ShutdownTime 15
+    }
+    Hull HelicopterHull "{51FAED9EF37A2D2D}" {
+     TailStabilizationX -0.1 -0.1 0
+     TailStabilizationY -0.003 -0.05 0
+     TailStabilizationForceX 2000
+     TailStabilizationForceY 1500
+     TailStabilizationSpeedCoef 0 0 1
+     FrictionCoefsX 0.06 0.5 0.04
+     FrictionCoefsY 0.03 0.3 0.1
+     FrictionCoefsZ 0.001 0.05 0.002
+     FrictionForceX 1500
+     FrictionForceY 100
+     FrictionForceZ 200
+     AngularFrictionX 0.01 7.5 2
+     AngularFrictionY 0.01 3 0
+     AngularFrictionZ 0.01 6 0
+     AngularFrictionSpeedX 0.01 1.5 0
+     AngularFrictionSpeedY 0.01 2 0
+     AngularFrictionSpeedZ 1 0.2 0
+     AngularFrictionForceX 8000
+     AngularFrictionForceY 3000
+     AngularFrictionForceZ 7600
+     BankTurnForce 12000
+     BankSpeedEffect 2.5 1
+     OverrideInertia 1
+     Inertia 80000 11500 70000
+    }
+    Rotors {
+     HelicopterRotorMain "{51FAED9EF37A2D2F}" {
+      Pivot Pivot "{69CB0D51AF4133D2}" {
+       Bone "v_rotor"
+      }
+      Force 1000 41000
+      TargetRPM 324
+      RotorDiameter 17.46
+      Clockwise 0
+      ForceSpeedCoefs 3 -14.5
+      TorqueForce 10000 20000
+      AltNoForce 6500
+      LiftMaxSpeedMS 9.8
+      LiftSpeedForce 10000
+      CyclicForwardForce 100000
+      CyclicAsideForce 100000
+      CyclicTorqueMin 0.3
+      CyclicForwardSpeedCoef 0.1
+      CyclicAsideSpeedCoef 0.15
+      CollectiveSpeedCoef 0.6
+     }
+     HelicopterRotorTail "{69CB0D51AF4133D7}" {
+      Pivot Pivot "{69CB0D51AF4133D9}" {
+       Bone "v_tail_rotor"
+      }
+      Force -30000 15000
+      TargetRPM 1782
+      RotorDiameter 2.59
+      Clockwise 0
+      AntiTorqueSpeedCoef 0.2
+     }
+    }
+    LandingGear LandingGear "{69CB0D51AF4133CF}" {
+     Configuration {
+      LandingGearSkid "{69CB0D51AF4133F1}" {
+       Pivot Pivot "{69CB0D51AF4133F0}" {
+        Bone "v_ground_contact_L01"
+       }
+       Suspension Suspension "{69CB0D51AF4133F2}" {
+        SpringRate 50
+        CompressionDamper 10000
+        RelaxationDamper 10000
+        MaxTravelUp 0.2
+        MaxTravelDown 0
+        RayStartOffsetUp 0.5
+       }
+      }
+      LandingGearSkid "{69CB0D51AF4133F5}" {
+       Pivot Pivot "{69CB0D51AF4133F4}" {
+        Bone "v_ground_contact_R01"
+       }
+       Suspension Suspension "{69CB0D51AF4133F7}" {
+        SpringRate 50
+        CompressionDamper 10000
+        RelaxationDamper 10000
+        MaxTravelUp 0.2
+        MaxTravelDown 0
+        RayStartOffsetUp 0.5
+       }
+      }
+      LandingGearSkid "{69CB0D51AF4133F6}" {
+       Pivot Pivot "{69CB0D51AF4133F9}" {
+        Bone "v_ground_contact_L02"
+       }
+       Suspension Suspension "{69CB0D51AF4133F8}" {
+        SpringRate 100
+        CompressionDamper 10000
+        RelaxationDamper 10000
+        MaxTravelUp 0.2
+        MaxTravelDown 0
+        RayStartOffsetUp 0.5
+       }
+      }
+      LandingGearSkid "{69CB0D51AF4133FB}" {
+       Pivot Pivot "{69CB0D51AF40972E}" {
+        Bone "v_ground_contact_R02"
+       }
+       Suspension Suspension "{69CB0D51AF409728}" {
+        SpringRate 100
+        CompressionDamper 10000
+        RelaxationDamper 10000
+        MaxTravelUp 0.2
+        MaxTravelDown 0
+        RayStartOffsetUp 0.5
+       }
+      }
+     }
+    }
+    LandingGearLayer "VehicleCast"
+    TerrainDetectionMask 0x440002 0
+   }
+   RotorConfigs {
+    HelicopterRotorConfig "{69CB0D51AF40972B}" {
+     SimulationIndex 0
+     AnimationIndex 2
+     StaticModel "{FA5CCD02954EC96E}Assets/Vehicles/Helicopters/UH1H/VehParts/Rotor/UH1H_Rotor_Main.xob"
+     SpinningModel "{A0A132D44D76CA73}Assets/Vehicles/Helicopters/UH1H/VehParts/Rotor/UH1H_rotorblur.xob"
+     DestroyedModel "{02CC19B8725F8534}Assets/Vehicles/Helicopters/UH1H/Dst/UH1H_rotor_main_Dst.xob"
+    }
+    HelicopterRotorConfig "{69CB0D51AF409734}" {
+     SimulationIndex 1
+     AnimationIndex 3
+     StaticModel "{E77CB2BE13D3BF8A}Assets/Vehicles/Helicopters/UH1H/VehParts/Rotor/UH1H_Rotor_Tail.xob"
+     SpinningModel "{9349C654F01EF0EA}Assets/Vehicles/Helicopters/UH1H/VehParts/Rotor/UH1H_tail_rotorblur.xob"
+     DestroyedModel "{C754E7C7365EC687}Assets/Vehicles/Helicopters/UH1H/Dst/UH1H_TailRotor_dst.xob"
+    }
+   }
+  }
+  VehicleLightPortalComponent "{69CB0D51AF409737}" {
+   PortalInfoList {
+    VehicleLightPortal "{69CB0D51AF409731}" {
+     ContextName "Window_FL"
+     PortalPositionInfo PointInfo "{69CB0D51AF409732}" {
+      Offset -0.45 1.9 3
+     }
+    }
+    VehicleLightPortal "{69CB0D51AF409733}" {
+     ContextName "Window_FLB"
+     PortalPositionInfo PointInfo "{69CB0D51AF40973C}" {
+      Offset -0.75 0.9 3.6
+     }
+    }
+    VehicleLightPortal "{69CB0D51AF40973E}" {
+     ContextName "Window_FLT"
+     PortalPositionInfo PointInfo "{69CB0D51AF40973F}" {
+      Offset -0.5 2.4 2.35
+     }
+    }
+    VehicleLightPortal "{69CB0D51AF409738}" {
+     ContextName "Window_SL1"
+     PortalPositionInfo PointInfo "{69CB0D51AF409739}" {
+      Offset -1.15 1.7 1.5
+     }
+    }
+    AnimVehicleLightPortal "{69CB0D51AF40973B}" {
+     ContextName "Door_L01"
+     PortalPositionInfo PointInfo "{69CB0D51AF409744}" {
+      Offset -1.15 1.3 2.4
+     }
+     AnimDoorIndex 1
+    }
+    AnimVehicleLightPortal "{69CB0D51AF409745}" {
+     ContextName "Door_L02"
+     PortalPositionInfo PointInfo "{69CB0D51AF409746}" {
+      Offset -1.3 1.6 0.3
+     }
+     AnimDoorIndex 2
+    }
+    VehicleLightPortal "{69CB0D51AF409747}" {
+     ContextName "Window_FR"
+     PortalPositionInfo PointInfo "{69CB0D51AF409740}" {
+      Offset 0.45 1.9 3
+     }
+    }
+    VehicleLightPortal "{69CB0D51AF409741}" {
+     ContextName "Window_FRB"
+     PortalPositionInfo PointInfo "{69CB0D51AF409742}" {
+      Offset 0.75 0.9 3.6
+     }
+    }
+    VehicleLightPortal "{69CB0D51AF409743}" {
+     ContextName "Window_FRT"
+     PortalPositionInfo PointInfo "{69CB0D51AF40F3A3}" {
+      Offset 0.5 2.4 2.35
+     }
+    }
+    VehicleLightPortal "{69CB0D51AF40F3AD}" {
+     ContextName "Window_SR1"
+     PortalPositionInfo PointInfo "{69CB0D51AF405CE8}" {
+      Offset 1.15 1.7 1.5
+     }
+    }
+    AnimVehicleLightPortal "{69CB0D51AF405CEB}" {
+     ContextName "Door_R01"
+     PortalPositionInfo PointInfo "{69CB0D51AF405CEA}" {
+      Offset 1.15 1.3 2.4
+     }
+    }
+    AnimVehicleLightPortal "{69CB0D51AF405CED}" {
+     ContextName "Door_R02"
+     PortalPositionInfo PointInfo "{69CB0D51AF405CEC}" {
+      Offset 1.3 1.6 0.3
+     }
+     AnimDoorIndex 3
+    }
+   }
+  }
+  BaseFlattenGrassComponent "{55FCDD8048D3AE17}" {
+   ParametersCollection {
+    FlattenGrassParametersObject "{55FCDD804A371EA5}" {
+     SizeX 9
+     SizeZ 9
+    }
+   }
+  }
+  BaseVehicleNodeComponent "{57DA667544C3090A}" {
+   components {
+    BaseHUDComponent "{50F09A38B4352300}" {
+     InfoDisplays {
+      SCR_InfoDisplay "{5E16CDD43EBA9D74}" {
+       InfoDisplays {
+        SCR_AnalogGaugeMultiSignal "{5E12DE80EF903498}" {
+         m_fValueMax 830
+         m_fSectionEveryNthValue 415
+         m_iNrOfSignals 5
+        }
+       }
+      }
+      SCR_WeaponInfo_MultiWeaponTurret "{69CB0D51AF405CF8}" {
+       m_LayoutPath "{1FE821A29ACEA938}UI/layouts/HUD/WeaponInfo/WeaponInfo_MultiWeaponTurret.layout"
+       m_aHandlers {
+        SCR_InfoDisplaySlotHandler "{69CB0D51AF405CFB}" {
+         m_bCanUpdate 1
+         m_sSlotName "Slot_WeaponInfo"
+        }
+       }
+       m_sInterfaceSettingName "m_bShowWeaponInfo"
+       m_sTurretSlot "M260CarrierVirtual"
+       m_FiremodeIconsConfig GroupWeaponFiremode "{646EB6A1F694A008}" : "{4789C90C5591CBC7}Configs/VehicleHUD/VehicleWeaponInfo_GroupWeaponFiremodes.conf" {
+       }
+       m_AmmoTypeIcons SCR_AmmoTypeInfoConfig "{6452E547CD18A0F5}" : "{8D3E102893955B15}Configs/Inventory/ItemHints/MagazineAmmoType.conf" {
+        m_aAmmoTypes {
+         SCR_AmmoTypeInfoConfigEntry "{610A978DA4616BA9}" {
+         }
+         SCR_AmmoTypeInfoConfigEntry "{610A978D9DFB3120}" {
+         }
+         SCR_AmmoTypeInfoConfigEntry "{610A978D9969DCB4}" {
+         }
+         SCR_AmmoTypeInfoConfigEntry "{610A978D9B1FC401}" {
+         }
+         SCR_AmmoTypeInfoConfigEntry "{610A978D94D09548}" {
+         }
+         SCR_AmmoTypeInfoConfigEntry "{610A978D91E86CD6}" {
+         }
+         SCR_AmmoTypeInfoConfigEntry "{610A978D93A5C25F}" {
+         }
+         SCR_AmmoTypeInfoConfigEntry "{610A978D8C1E33B4}" {
+         }
+         SCR_AmmoTypeInfoConfigEntry "{610A978D8FF3EB23}" {
+         }
+         SCR_AmmoTypeInfoConfigEntry "{611EADF34F026BF6}" {
+         }
+         SCR_AmmoTypeInfoConfigEntry "{62268BFC853C78D6}" {
+         }
+         SCR_AmmoTypeInfoConfigEntry "{62268BFC9A60FBE9}" {
+         }
+         SCR_AmmoTypeInfoConfigEntry "{62268BFC9C69C512}" {
+         }
+        }
+       }
+      }
+     }
+    }
+    SCR_HelicopterControllerComponent "{5CB0B40B1BD943AB}" {
+     AirIntakes {
+      PointInfo "{69CB0D51AF405CC2}" {
+       Offset 0 2.5 -0.5
+      }
+     }
+    }
+   }
+  }
+  SCR_VehiclePerceivableComponent "{566CD04B8A6107DD}" {
+   "Additional aim points" {
+    AimPoint "{61B4A6811424564F}" : "{8FDC18C58ED37011}Prefabs/Vehicles/Core/Configs/AimPoints/AimPoint_Hull.conf" {
+     AimPointPosition AttachPoint "{5A44DB148C16BF03}" {
+      Offset 0 1.6278 0.4119
+     }
+    }
+   }
+  }
+  SlotManagerComponent "{55BCE45E438E4CFF}" {
+   Slots {
+    SCR_SalvageVehicleSlotInfo VehicleSalvageActionEntity {
+     Offset 0 1.2127 3.8917
+    }
+    EntitySlotInfo ShadowAO {
+     Offset 0 0.1 -0.8
+     Angles 87 0 0
+     Prefab "{7F0E1F7F3B28550E}Prefabs/Vehicles/Helicopters/UH1H/VehParts/UH1H_shadow.et"
+     DeactivatePhysicsOnAtaching 1
+    }
+    RegisteringComponentSlotInfo RotorMain {
+     MergePhysics 1
+     Prefab "{31CC44C2EDD743B7}Prefabs/Vehicles/Helicopters/UH1H/VehParts/Rotor/VehPart_UH1H_rotor_main.et"
+     RegisterDamage 1
+    }
+    RegisteringComponentSlotInfo RotorTail {
+     MergePhysics 1
+     Prefab "{2AE22E2B182784C6}Prefabs/Vehicles/Helicopters/UH1H/VehParts/Rotor/VehPart_UH1H_rotor_tail.et"
+     RegisterDamage 1
+    }
+    RegisteringComponentSlotInfo CockpitPanel_Top {
+     MergePhysics 1
+     Prefab "{1729445C401CE9ED}Prefabs/Vehicles/Helicopters/UH1H/VehParts/Cockpit/VehPart_UH1H_cockpitpanel_top.et"
+     RegisterDamage 1
+    }
+    RegisteringComponentSlotInfo CockpitPanel_Main {
+     MergePhysics 1
+     Prefab "{6647CF61BDFD223D}Prefabs/Vehicles/Helicopters/UH1H/VehParts/Cockpit/VehPart_UH1H_cockpitpanel_main.et"
+     RegisterDamage 1
+    }
+    RegisteringComponentSlotInfo CockpitPanel_Bottom {
+     MergePhysics 1
+     Prefab "{2C2478E4F8213149}Prefabs/Vehicles/Helicopters/UH1H/VehParts/Cockpit/VehPart_UH1H_cockpitpanel_bottom.et"
+     RegisterDamage 1
+    }
+    RegisteringComponentSlotInfo Seat_Gunners {
+     MergePhysics 1
+     RegisterActions 1
+     RegisterDamage 1
+     RegisterCompartments 1
+    }
+    RegisteringComponentSlotInfo Seat_Cargo {
+     MergePhysics 1
+     RegisterActions 1
+     RegisterDamage 1
+     RegisterCompartments 1
+    }
+    RegisteringComponentSlotInfo Glass_Windshield_Right {
+     Prefab "{63796BAD27D0DC63}Prefabs/Vehicles/Helicopters/UH1H/VehParts/Glass/UH1H_Glass_Windshield_Right.et"
+     DeactivatePhysicsOnAtaching 1
+     RegisterDamage 1
+    }
+    RegisteringComponentSlotInfo Glass_Windshield_Left {
+     Prefab "{042D11BE86F63715}Prefabs/Vehicles/Helicopters/UH1H/VehParts/Glass/UH1H_Glass_Windshield_Left.et"
+     DeactivatePhysicsOnAtaching 1
+     RegisterDamage 1
+    }
+    RegisteringComponentSlotInfo Glass_Skylight_Right {
+     Prefab "{6EA67579D61A84F9}Prefabs/Vehicles/Helicopters/UH1H/VehParts/Glass/UH1H_Glass_Skylight_Right.et"
+     DeactivatePhysicsOnAtaching 1
+     RegisterDamage 1
+    }
+    RegisteringComponentSlotInfo Glass_Skylight_Left {
+     Prefab "{473DDA807B17AF37}Prefabs/Vehicles/Helicopters/UH1H/VehParts/Glass/UH1H_Glass_Skylight_Left.et"
+     DeactivatePhysicsOnAtaching 1
+     RegisterDamage 1
+    }
+    RegisteringComponentSlotInfo Glass_PostWindow_Left {
+     PivotID "slot_Glass_PostWindow_Left"
+     Prefab "{194681F559D0672C}Prefabs/Vehicles/Helicopters/UH1H/VehParts/Glass/UH1H_Glass_PostWindow_Left.et"
+     DeactivatePhysicsOnAtaching 1
+     RegisterDamage 1
+    }
+    RegisteringComponentSlotInfo Glass_PostWindow_Right {
+     PivotID "slot_Glass_PostWindow_Right"
+     Prefab "{F77113A92A4C637E}Prefabs/Vehicles/Helicopters/UH1H/VehParts/Glass/UH1H_Glass_PostWindow_Right.et"
+     DeactivatePhysicsOnAtaching 1
+     RegisterDamage 1
+    }
+    RegisteringComponentSlotInfo Glass_CrewSlider_Left {
+     PivotID "slot_Glass_CrewSlider_Left"
+     Prefab "{EE073873C285EE66}Prefabs/Vehicles/Helicopters/UH1H/VehParts/Glass/UH1H_Glass_CrewSlider_Left.et"
+     DeactivatePhysicsOnAtaching 1
+     RegisterDamage 1
+    }
+    RegisteringComponentSlotInfo Glass_CrewSlider_Right {
+     PivotID "slot_Glass_CrewSlider_Right"
+     Prefab "{BE52BF9EADC545C7}Prefabs/Vehicles/Helicopters/UH1H/VehParts/Glass/UH1H_Glass_CrewSlider_Right.et"
+     DeactivatePhysicsOnAtaching 1
+     RegisterDamage 1
+    }
+    RegisteringComponentSlotInfo Glass_CrewForward_Left {
+     PivotID "slot_Glass_CrewForward_Left"
+     Prefab "{45AD0104312A8709}Prefabs/Vehicles/Helicopters/UH1H/VehParts/Glass/UH1H_Glass_CrewForward_Left.et"
+     DeactivatePhysicsOnAtaching 1
+     RegisterDamage 1
+    }
+    RegisteringComponentSlotInfo Glass_CrewForward_Right {
+     PivotID "slot_Glass_CrewForward_Right"
+     Prefab "{7B9C32E4B8E6D7DF}Prefabs/Vehicles/Helicopters/UH1H/VehParts/Glass/UH1H_Glass_CrewForward_Right.et"
+     DeactivatePhysicsOnAtaching 1
+     RegisterDamage 1
+    }
+    RegisteringComponentSlotInfo Glass_Crew_Left {
+     PivotID "slot_Glass_Crew_Left"
+     Prefab "{95569E86938F7623}Prefabs/Vehicles/Helicopters/UH1H/VehParts/Glass/UH1H_Glass_Crew_Left.et"
+     DeactivatePhysicsOnAtaching 1
+     RegisterDamage 1
+    }
+    RegisteringComponentSlotInfo Glass_Crew_Right {
+     PivotID "slot_Glass_Crew_Right"
+     Prefab "{CAC12F6C1AA82DD2}Prefabs/Vehicles/Helicopters/UH1H/VehParts/Glass/UH1H_Glass_Crew_Right.et"
+     DeactivatePhysicsOnAtaching 1
+     RegisterDamage 1
+    }
+    RegisteringComponentSlotInfo Glass_ChinBubble_Right {
+     Prefab "{E9BB181E10316487}Prefabs/Vehicles/Helicopters/UH1H/VehParts/Glass/UH1H_Glass_ChinBubble_Right.et"
+     DeactivatePhysicsOnAtaching 1
+     RegisterDamage 1
+    }
+    RegisteringComponentSlotInfo Glass_ChinBubble_Left {
+     Prefab "{1F94995B7CB78CAA}Prefabs/Vehicles/Helicopters/UH1H/VehParts/Glass/UH1H_Glass_ChinBubble_Left.et"
+     DeactivatePhysicsOnAtaching 1
+     RegisterDamage 1
+    }
+    RegisteringComponentSlotInfo Glass_CargoDoor_FrontLeft {
+     PivotID "slot_CargoDoor_FrontLeft"
+     Prefab "{FE52988F8B566913}Prefabs/Vehicles/Helicopters/UH1H/VehParts/Glass/UH1H_Glass_CargoDoor_FrontLeft.et"
+     DeactivatePhysicsOnAtaching 1
+     RegisterDamage 1
+    }
+    RegisteringComponentSlotInfo Glass_CargoDoor_FrontRight {
+     PivotID "slot_CargoDoor_FrontRight"
+     Prefab "{8DCF3B28EEA3B528}Prefabs/Vehicles/Helicopters/UH1H/VehParts/Glass/UH1H_Glass_CargoDoor_FrontRight.et"
+     DeactivatePhysicsOnAtaching 1
+     RegisterDamage 1
+    }
+    RegisteringComponentSlotInfo Glass_CargoDoor_RearLeft {
+     PivotID "slot_CargoDoor_RearLeft"
+     Prefab "{EE9BEEEF6959600F}Prefabs/Vehicles/Helicopters/UH1H/VehParts/Glass/UH1H_Glass_CargoDoor_RearLeft.et"
+     DeactivatePhysicsOnAtaching 1
+     RegisterDamage 1
+    }
+    RegisteringComponentSlotInfo Glass_CargoDoor_RearRight {
+     PivotID "slot_CargoDoor_RearRight"
+     Prefab "{22842335714B2CC7}Prefabs/Vehicles/Helicopters/UH1H/VehParts/Glass/UH1H_Glass_CargoDoor_RearRight.et"
+     DeactivatePhysicsOnAtaching 1
+     RegisterDamage 1
+    }
+    RegisteringComponentSlotInfo USArmyDecal {
+     DisablePhysicsInteraction 1
+     RegisterDamage 1
+    }
+    RegisteringComponentSlotInfo Interior_TieDownPoints {
+     Prefab "{9B0E1260B609265F}Prefabs/Vehicles/Helicopters/UH1H/VehParts/UH1H_Int_TieDownPoints.et"
+     DisablePhysicsInteraction 1
+     RegisterDamage 1
+    }
+   }
+  }
+  ActionsManagerComponent "{C97BE5489221AE18}" {
+   ActionContexts {
+    UserActionContext "{5E2EC4D3A76449F8}" {
+     Position PointInfo "{5E2EBCFA94ADB9FE}" {
+      Offset 0 1.2127 3.8917
+     }
+     Radius 0.5
+    }
+    UserActionContext "{5EA2942B0CA46BF0}" {
+     ContextName "rotor_assembly_l"
+     Position PointInfo "{5EA2942B09B778E1}" {
+      Offset -0.2016 3.3026 0.0398
+      Angles 0 -90 0
+     }
+     Radius 2
+     Omnidirectional 0
+    }
+    UserActionContext "{5EA2942B1446DDA6}" {
+     Position PointInfo "{5EA2942BE88E9CA8}" {
+      Offset -0.0344 3.6726 -8.4479
+     }
+     Radius 2
+    }
+    UserActionContext "{5EA294269F991DD9}" {
+     ContextName "engine_l"
+     Position PointInfo "{5EA294276782D7EE}" {
+      Offset -0.4149 2.4557 -1.8938
+      Angles 0 -90 0
+     }
+     Radius 1
+     Omnidirectional 0
+    }
+    UserActionContext "{69CB0D51AF405CDE}" {
+     UIInfo SCR_ActionContextUIInfo "{61107A55E037E595}" : "{7CD00B230573CAC6}Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/SCR_ActionContextUIInfo.conf" {
+     }
+     ContextName "rotor_assembly_r"
+     Position PointInfo "{69CB0D51AF405D21}" {
+      Offset 0.1754 3.3026 0.0757
+      Angles 0 90 0
+     }
+     Radius 2
+     Omnidirectional 0
+    }
+    UserActionContext "{69CB0D51AF405D20}" {
+     UIInfo SCR_ActionContextUIInfo "{61107A55FD1FEC3A}" : "{7CD00B230573CAC6}Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/SCR_ActionContextUIInfo.conf" {
+     }
+     ContextName "engine_r"
+     Position PointInfo "{69CB0D51AF405D23}" {
+      Offset 0.4149 2.4557 -1.8938
+      Angles 0 90 0
+     }
+     Radius 1
+     Omnidirectional 0
+    }
+    UserActionContext "{69CB0D51AF405D25}" {
+     UIInfo SCR_ActionContextUIInfo "{61107A55FB8C4B7F}" : "{7CD00B230573CAC6}Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/SCR_ActionContextUIInfo.conf" {
+     }
+     ContextName "pilot"
+     Position PointInfo "{69CB0D51AF405D24}" {
+      Offset 0.55 1.35 2.4
+     }
+    }
+    UserActionContext "{69CB0D51AF405D27}" {
+     UIInfo SCR_ActionContextUIInfo "{61107A55FB8C4B7F}" : "{7CD00B230573CAC6}Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/SCR_ActionContextUIInfo.conf" {
+     }
+     ContextName "pilot_openDoor"
+     Position PointInfo "{69CB0D51AF405D26}" {
+      Offset 0.8119 1.35 2.4
+     }
+     Radius 0.25
+     Height 0
+    }
+    UserActionContext "{69CB0D51AF405D29}" {
+     UIInfo SCR_ActionContextUIInfo "{61107A55F8D74B42}" : "{7CD00B230573CAC6}Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/SCR_ActionContextUIInfo.conf" {
+     }
+     ContextName "copilot"
+     Position PointInfo "{69CB0D51AF405D2B}" {
+      Offset -0.55 1.35 2.4
+     }
+    }
+    UserActionContext "{69CB0D51AF405D2A}" {
+     UIInfo SCR_ActionContextUIInfo "{61107A55F8D74B42}" : "{7CD00B230573CAC6}Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/SCR_ActionContextUIInfo.conf" {
+     }
+     ContextName "copilot_openDoor"
+     Position PointInfo "{69CB0D51AF405D2D}" {
+      Offset -0.8336 1.35 2.4
+     }
+     Radius 0.25
+     Height 0
+    }
+    UserActionContext "{69CB0D51AF405D2C}" {
+     UIInfo SCR_ActionContextUIInfo "{61107A55F5CDDAB9}" : "{7CD00B230573CAC6}Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/SCR_ActionContextUIInfo.conf" {
+      m_sIconName "veh_gunner"
+     }
+     ContextName "gunner_l"
+     Position PointInfo "{69CB0D51AF405D2E}" {
+      Offset -0.7 1.3 -0.23
+      Angles 0 -90 0
+     }
+    }
+    UserActionContext "{69CB0D51AF405D31}" {
+     UIInfo SCR_ActionContextUIInfo "{61107A55F141FB9A}" : "{7CD00B230573CAC6}Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/SCR_ActionContextUIInfo.conf" {
+      m_sIconName "veh_gunner"
+     }
+     ContextName "gunner_r"
+     Position PointInfo "{69CB0D51AF405D33}" {
+      Offset 0.7 1.3 -0.23
+      Angles 0 90 0
+     }
+    }
+    UserActionContext "{69CB0D51AF405D35}" {
+     UIInfo SCR_ActionContextUIInfo "{61107A55CE9D3386}" : "{7CD00B230573CAC6}Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/SCR_ActionContextUIInfo.conf" {
+     }
+     ContextName "passenger_l01"
+     Position PointInfo "{69CB0D51AF405D34}" {
+      Offset -0.5 1.3 1.48
+      Angles 0 -90 0
+     }
+    }
+    UserActionContext "{69CB0D51AF405D36}" {
+     UIInfo SCR_ActionContextUIInfo "{61107A55CA451DED}" : "{7CD00B230573CAC6}Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/SCR_ActionContextUIInfo.conf" {
+     }
+     ContextName "passenger_l02"
+     Position PointInfo "{69CB0D51AF405D39}" {
+      Offset -0.7 1.3 0.85
+      Angles 0 -90 0
+     }
+    }
+    UserActionContext "{69CB0D51AF405D3B}" {
+     UIInfo SCR_ActionContextUIInfo "{61107A55C7FEC46E}" : "{7CD00B230573CAC6}Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/SCR_ActionContextUIInfo.conf" {
+     }
+     ContextName "passenger_l03"
+     Position PointInfo "{69CB0D51AF405D3A}" {
+      Offset -0.7 1.3 0.37
+      Angles 0 -90 0
+     }
+    }
+    UserActionContext "{69CB0D51AF405D3C}" {
+     UIInfo SCR_ActionContextUIInfo "{61107A55C2E5676D}" : "{7CD00B230573CAC6}Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/SCR_ActionContextUIInfo.conf" {
+     }
+     ContextName "passenger_r01"
+     Position PointInfo "{69CB0D51AF405D3F}" {
+      Offset 0.5 1.3 1.48
+      Angles 0 90 0
+     }
+    }
+    UserActionContext "{69CB0D51AF405D3E}" {
+     UIInfo SCR_ActionContextUIInfo "{61107A55DE79D6EA}" : "{7CD00B230573CAC6}Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/SCR_ActionContextUIInfo.conf" {
+     }
+     ContextName "passenger_r02"
+     Position PointInfo "{69CB0D51AF405D01}" {
+      Offset 0.7 1.3 0.85
+      Angles 0 90 0
+     }
+    }
+    UserActionContext "{69CB0D51AF405D00}" {
+     UIInfo SCR_ActionContextUIInfo "{61107A55DC83C348}" : "{7CD00B230573CAC6}Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/SCR_ActionContextUIInfo.conf" {
+     }
+     ContextName "passenger_r03"
+     Position PointInfo "{69CB0D51AF405D03}" {
+      Offset 0.7 1.3 0.37
+      Angles 0 90 0
+     }
+    }
+    UserActionContext "{69CB0D51AF405D05}" {
+     UIInfo SCR_ActionContextUIInfo "{61107A55D80F1710}" : "{7CD00B230573CAC6}Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/SCR_ActionContextUIInfo.conf" {
+      m_sIconName "veh_door"
+     }
+     ContextName "door_l01"
+     Position PointInfo "{69CB0D51AF405D04}" {
+      PivotID "v_door_L01_handle"
+      Offset -0.4248 -0.0143 0
+      Angles 90 90 0
+     }
+     Radius 0.4
+     Omnidirectional 0
+     VisibilityAngle 100
+    }
+    UserActionContext "{69CB0D51AF405D06}" {
+     UIInfo SCR_ActionContextUIInfo "{61107A55D40AAF19}" : "{7CD00B230573CAC6}Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/SCR_ActionContextUIInfo.conf" {
+     }
+     ContextName "door_l01_int"
+     Position PointInfo "{69CB0D51AF405D09}" {
+      PivotID "v_door_L01_handle_interior"
+      Offset 0.327 -0.012 0.2999
+      Angles 90 -90 -180
+     }
+     Omnidirectional 0
+    }
+    UserActionContext "{69CB0D51AF405D0B}" {
+     UIInfo SCR_ActionContextUIInfo "{61107A55D1F0D47A}" : "{7CD00B230573CAC6}Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/SCR_ActionContextUIInfo.conf" {
+     }
+     ContextName "door_l02_int"
+     Position PointInfo "{69CB0D51AF405D0D}" {
+      PivotID "v_door_l02_handle_interior"
+      Angles 60 -90 180
+     }
+     Omnidirectional 0
+    }
+    UserActionContext "{69CB0D51AF405D0F}" {
+     UIInfo SCR_ActionContextUIInfo "{61107A552D3660C3}" : "{7CD00B230573CAC6}Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/SCR_ActionContextUIInfo.conf" {
+      m_sIconName "veh_door"
+     }
+     ContextName "door_l03"
+     Position PointInfo "{69CB0D51AF405D11}" {
+      Offset -1.2331 1.4325 0.3475
+     }
+     Radius 0.6
+    }
+    UserActionContext "{69CB0D51AF405D13}" {
+     UIInfo SCR_ActionContextUIInfo "{61107A552D3660C3}" : "{7CD00B230573CAC6}Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/SCR_ActionContextUIInfo.conf" {
+     }
+     ContextName "door_l03_handle"
+     Position PointInfo "{69CB0D51AF405D12}" {
+      PivotID "v_door_L03_handle"
+      Angles 90 90 0
+     }
+     Height 0
+     Omnidirectional 0
+    }
+    UserActionContext "{69CB0D51AF405D14}" {
+     UIInfo SCR_ActionContextUIInfo "{61107A552A954DDC}" : "{7CD00B230573CAC6}Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/SCR_ActionContextUIInfo.conf" {
+     }
+     ContextName "door_l03_int"
+     Position PointInfo "{69CB0D51AF405D17}" {
+      PivotID "v_door_L03_handle_interior_lock"
+      Angles 0 75 0
+     }
+     Omnidirectional 0
+     VisibilityAngle 75
+    }
+    UserActionContext "{69CB0D51AF405D16}" {
+     UIInfo SCR_ActionContextUIInfo "{61107A5527CCCA04}" : "{7CD00B230573CAC6}Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/SCR_ActionContextUIInfo.conf" {
+      m_sIconName "veh_door"
+     }
+     ContextName "door_r01"
+     Position PointInfo "{69CB0D51AF405D19}" {
+      PivotID "v_door_R01_handle"
+      Offset -0.4261 0.0125 0
+      Angles -90 90 0
+     }
+     Radius 0.4
+     Omnidirectional 0
+     VisibilityAngle 100
+    }
+    UserActionContext "{69CB0D51AF405D1B}" {
+     UIInfo SCR_ActionContextUIInfo "{61107A5524F09ACF}" : "{7CD00B230573CAC6}Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/SCR_ActionContextUIInfo.conf" {
+     }
+     ContextName "door_r01_int"
+     Position PointInfo "{69CB0D51AF405D1A}" {
+      PivotID "v_door_R01_handle_interior"
+      Offset 0.3266 0.0257 0.2962
+      Angles -90 -90 -180
+     }
+     Omnidirectional 0
+    }
+    UserActionContext "{69CB0D51AF405D1D}" {
+     UIInfo SCR_ActionContextUIInfo "{61107A5521DBE1A0}" : "{7CD00B230573CAC6}Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/SCR_ActionContextUIInfo.conf" {
+     }
+     ContextName "door_r02_int"
+     Position PointInfo "{69CB0D51AF405D1C}" {
+      PivotID "v_door_R02_handle_interior"
+      Angles -60 -90 0
+     }
+     Omnidirectional 0
+    }
+    UserActionContext "{69CB0D51AF405D61}" {
+     UIInfo SCR_ActionContextUIInfo "{61107A553ED7FEF0}" : "{7CD00B230573CAC6}Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/SCR_ActionContextUIInfo.conf" {
+      m_sIconName "veh_door"
+     }
+     ContextName "door_r03"
+     Position PointInfo "{69CB0D51AF405D60}" {
+      Offset 1.2331 1.4325 0.3475
+     }
+     Radius 0.6
+    }
+    UserActionContext "{69CB0D51AF405D62}" {
+     UIInfo SCR_ActionContextUIInfo "{61107A552D3660C3}" : "{7CD00B230573CAC6}Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/SCR_ActionContextUIInfo.conf" {
+     }
+     ContextName "door_r03_handle"
+     Position PointInfo "{69CB0D51AF405D65}" {
+      PivotID "v_door_R03_handle"
+      Angles -90 90 0
+     }
+     Height 0
+     Omnidirectional 0
+    }
+    UserActionContext "{69CB0D51AF405D67}" {
+     UIInfo SCR_ActionContextUIInfo "{61107A553BBED798}" : "{7CD00B230573CAC6}Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/SCR_ActionContextUIInfo.conf" {
+     }
+     ContextName "door_r03_int"
+     Position PointInfo "{69CB0D51AF405D48}" {
+      PivotID "v_door_R03_handle_interior_lock"
+      Angles 0 195 0
+     }
+     Omnidirectional 0
+     VisibilityAngle 75
+    }
+    UserActionContext "{69CB0D51AF405D4A}" {
+     UIInfo SCR_ActionContextUIInfo "{61107A5537BBB724}" : "{7CD00B230573CAC6}Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/SCR_ActionContextUIInfo.conf" {
+     }
+     ContextName "cyclic_control_l"
+     Position PointInfo "{69CB0D51AF405D4D}" {
+      PivotID "v_cyclic_control_L"
+     }
+     Omnidirectional 0
+    }
+    UserActionContext "{69CB0D51AF405D4F}" {
+     UIInfo SCR_ActionContextUIInfo "{61107A55095A65E7}" : "{7CD00B230573CAC6}Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/SCR_ActionContextUIInfo.conf" {
+     }
+     ContextName "collective_control_l"
+     Position PointInfo "{69CB0D51AF405D4E}" {
+      PivotID "v_collective_control_l"
+      Offset 0 0 0.575
+      Angles 45 90 0
+     }
+     Omnidirectional 0
+    }
+    UserActionContext "{69CB0D51AF405D51}" {
+     UIInfo SCR_ActionContextUIInfo "{61107A55069D84F3}" : "{7CD00B230573CAC6}Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/SCR_ActionContextUIInfo.conf" {
+     }
+     ContextName "throttle_l"
+     Position PointInfo "{69CB0D51AF405D50}" {
+      PivotID "v_throttle_l"
+      Angles 45 90 0
+     }
+     Omnidirectional 0
+    }
+    UserActionContext "{69CB0D51AF405D52}" {
+     UIInfo SCR_ActionContextUIInfo "{61107A55020F767A}" : "{7CD00B230573CAC6}Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/SCR_ActionContextUIInfo.conf" {
+     }
+     ContextName "rotor_brake_l"
+     Position PointInfo "{69CB0D51AF405D55}" {
+      PivotID "v_rotor_brake_l"
+      Offset 0 0.06 0
+      Angles 45 -90 0
+     }
+     Omnidirectional 0
+    }
+    UserActionContext "{69CB0D51AF405D54}" {
+     UIInfo SCR_ActionContextUIInfo "{61107A551F5B96C0}" : "{7CD00B230573CAC6}Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/SCR_ActionContextUIInfo.conf" {
+     }
+     ContextName "cyclic_control_r"
+     Position PointInfo "{69CB0D51AF405D57}" {
+      PivotID "v_cyclic_control_r"
+      Offset 0 0.75 -0.1
+      Angles 0 180 0
+     }
+     Omnidirectional 0
+    }
+    UserActionContext "{69CB0D51AF405D56}" {
+     UIInfo SCR_ActionContextUIInfo "{61107A551C7077E9}" : "{7CD00B230573CAC6}Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/SCR_ActionContextUIInfo.conf" {
+     }
+     ContextName "collective_control_r"
+     Position PointInfo "{69CB0D51AF405D58}" {
+      PivotID "v_collective_control_r"
+      Offset 0 0 0.575
+      Angles 45 90 0
+     }
+     Omnidirectional 0
+    }
+    UserActionContext "{69CB0D51AF405D5B}" {
+     UIInfo SCR_ActionContextUIInfo "{61107A551936B65F}" : "{7CD00B230573CAC6}Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/SCR_ActionContextUIInfo.conf" {
+     }
+     ContextName "throttle_r"
+     Position PointInfo "{69CB0D51AF405D5A}" {
+      PivotID "v_throttle_r"
+      Angles 45 90 0
+     }
+     Omnidirectional 0
+    }
+    UserActionContext "{69CB0D51AF405D5C}" {
+     UIInfo SCR_ActionContextUIInfo "{61107A5516E4C74F}" : "{7CD00B230573CAC6}Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/SCR_ActionContextUIInfo.conf" {
+     }
+     ContextName "rotor_brake_r"
+     Position PointInfo "{69CB0D51AF405D5F}" {
+      PivotID "v_rotor_brake_r"
+      Offset 0 0.05 0.045
+      Angles 45 90 0
+     }
+     Omnidirectional 0
+    }
+    UserActionContext "{69CB0D51AF405D5E}" {
+     UIInfo SCR_ActionContextUIInfo "{61107A5513BF5C33}" : "{7CD00B230573CAC6}Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/SCR_ActionContextUIInfo.conf" {
+     }
+     ContextName "power_inverter_switch"
+     Position PointInfo "{69CB0D51AF405DA1}" {
+      PivotID "v_body"
+      Offset 0.12 -2.5094 1.8405
+     }
+    }
+    UserActionContext "{69CB0D51AF405DA0}" {
+     UIInfo SCR_ActionContextUIInfo "{61107A556E4AEE9C}" : "{7CD00B230573CAC6}Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/SCR_ActionContextUIInfo.conf" {
+     }
+     ContextName "battery_on"
+     Position PointInfo "{69CB0D51AF405DA3}" {
+      PivotID "v_body"
+      Offset 0.0496 -2.6251 1.8376
+     }
+    }
+    UserActionContext "{69CB0D51AF405DA5}" {
+     UIInfo SCR_ActionContextUIInfo "{6110A293BF2E6E9B}" : "{7CD00B230573CAC6}Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/SCR_ActionContextUIInfo.conf" {
+     }
+     ContextName "hot_air_control_lever"
+     Position PointInfo "{69CB0D51AF405DA4}" {
+      PivotID "v_hot_air_control_leverer"
+      Offset 0 0.1 0
+      Angles 0 180 0
+     }
+     Omnidirectional 0
+    }
+    UserActionContext "{69CB0D51AF405DA7}" {
+     UIInfo SCR_ActionContextUIInfo "{6110A293BCA2CC0A}" : "{7CD00B230573CAC6}Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/SCR_ActionContextUIInfo.conf" {
+     }
+     ContextName "force_trim_switch"
+     Position PointInfo "{69CB0D51AF405DA6}" {
+      PivotID "v_force_trim_switch"
+      Angles 120 0 0
+     }
+     Omnidirectional 0
+    }
+    UserActionContext "{69CB0D51AF405DA9}" {
+     UIInfo SCR_ActionContextUIInfo "{6110A293B8082B98}" : "{7CD00B230573CAC6}Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/SCR_ActionContextUIInfo.conf" {
+     }
+     ContextName "hydraulic_switch"
+     Position PointInfo "{69CB0D51AF405DAB}" {
+      PivotID "v_hydraulic_switch"
+      Angles 120 0 0
+     }
+     Omnidirectional 0
+    }
+    UserActionContext "{69CB0D51AF405DAA}" {
+     UIInfo SCR_ActionContextUIInfo "{6110A2938737ABC7}" : "{7CD00B230573CAC6}Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/SCR_ActionContextUIInfo.conf" {
+     }
+     ContextName "fuel_pump_switch"
+     Position PointInfo "{69CB0D51AF405DAD}" {
+      PivotID "v_fuel_pump_switch"
+      Angles 90 0 0
+     }
+    }
+    UserActionContext "{69CB0D51AF405DAC}" {
+     UIInfo SCR_ActionContextUIInfo "{6110A2938340E130}" : "{7CD00B230573CAC6}Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/SCR_ActionContextUIInfo.conf" {
+     }
+     ContextName "fuel_cap_l"
+     Position PointInfo "{69CB0D51AF405DAF}" {
+      Offset -1.12 1.6 -0.81
+      Angles 0 -100 0
+     }
+     Radius 0.4
+     Omnidirectional 0
+    }
+    UserActionContext "{69CB0D51AF405DB1}" {
+     UIInfo SCR_ActionContextUIInfo "{6110A2939F8E8367}" : "{7CD00B230573CAC6}Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/SCR_ActionContextUIInfo.conf" {
+     }
+     ContextName "autopilot_r"
+     Position PointInfo "{69CB0D51AF405DB0}" {
+      PivotID "v_cyclic_control_R_autopilot_disengage_R"
+     }
+     Radius 0.11
+    }
+    UserActionContext "{69CB0D51AF405DB3}" {
+     UIInfo SCR_ActionContextUIInfo "{6110A2939CF44F90}" : "{7CD00B230573CAC6}Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/SCR_ActionContextUIInfo.conf" {
+     }
+     ContextName "light_navigation"
+     Position PointInfo "{69CB0D51AF405DB2}" {
+      PivotID "v_body"
+      Offset -0.1008 -2.4424 1.832
+     }
+    }
+    UserActionContext "{69CB0D51AF405DB5}" {
+     UIInfo SCR_ActionContextUIInfo "{6110A29398F538F7}" : "{7CD00B230573CAC6}Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/SCR_ActionContextUIInfo.conf" {
+     }
+     ContextName "light_anti-collision"
+     Position PointInfo "{69CB0D51AF405DB4}" {
+      PivotID "v_body"
+      Offset 0.1282 -2.4424 1.8344
+     }
+    }
+    UserActionContext "{69CB0D51AF405DB7}" {
+     UIInfo SCR_ActionContextUIInfo "{6110A29395AF4B57}" : "{7CD00B230573CAC6}Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/SCR_ActionContextUIInfo.conf" {
+     }
+     ContextName "light_landing"
+     Position PointInfo "{69CB0D51AF405DB6}" {
+      PivotID "v_body"
+      Offset 0.0463 -2.4167 1.8355
+     }
+    }
+    UserActionContext "{69CB0D51AF405DB8}" {
+     UIInfo SCR_ActionContextUIInfo "{6110A29392FD56AE}" : "{7CD00B230573CAC6}Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/SCR_ActionContextUIInfo.conf" {
+     }
+     ContextName "light_dome"
+     Position PointInfo "{69CB0D51AF405DBB}" {
+      PivotID "v_body"
+      Offset 0.1158 -2.4424 1.8464
+     }
+    }
+    UserActionContext "{69CB0D51AF405DBA}" {
+     UIInfo SCR_ActionContextUIInfo "{6110A293EFA84392}" : "{7CD00B230573CAC6}Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/SCR_ActionContextUIInfo.conf" {
+     }
+     ContextName "light_dashboard"
+     Position PointInfo "{69CB0D51AF40745D}" {
+      PivotID "v_body"
+      Offset -0.037 -2.4424 1.8364
+     }
+    }
+    UserActionContext "{69CB0D51AF40745B}" {
+     UIInfo SCR_ActionContextUIInfo "{6110A293EB363E81}" : "{7CD00B230573CAC6}Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/SCR_ActionContextUIInfo.conf" {
+     }
+     ContextName "take_controls_copilot"
+     Position PointInfo "{69CB0D51AF407458}" {
+      PivotID "v_cyclic_control_L_autopilot_disengage_R"
+      Offset 0.0023 -0.0048 -0.0309
+     }
+     Radius 0.11
+    }
+    UserActionContext "{69CB0D51AF407459}" {
+     UIInfo SCR_ActionContextUIInfo "{6110A293E7A46A74}" : "{7CD00B230573CAC6}Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/SCR_ActionContextUIInfo.conf" {
+     }
+     ContextName "take_controls_pilot"
+     Position PointInfo "{69CB0D51AF407466}" {
+      PivotID "v_cyclic_control_R_autopilot_disengage_R"
+      Offset 0.0023 -0.0048 -0.0309
+     }
+     Radius 0.11
+    }
+    UserActionContext "{69CB0D51AF407464}" {
+     UIInfo SCR_ActionContextUIInfo "{6110A293E28E7A8B}" : "{7CD00B230573CAC6}Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/SCR_ActionContextUIInfo.conf" {
+     }
+     ContextName "lock_controls_pilot"
+     Position PointInfo "{69CB0D51AF407465}" {
+      PivotID "v_cyclic_control_R_switch"
+     }
+     Radius 0.11
+    }
+    UserActionContext "{69CB0D51AF407462}" {
+     UIInfo SCR_ActionContextUIInfo "{6110A293FCAA55B9}" : "{7CD00B230573CAC6}Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/SCR_ActionContextUIInfo.conf" {
+     }
+     ContextName "lock_controls_copilot"
+     Position PointInfo "{69CB0D51AF407460}" {
+      PivotID "v_cyclic_control_L_switch"
+     }
+     Radius 0.11
+    }
+    UserActionContext "{69CB0D51AF407461}" {
+     UIInfo SCR_ActionContextUIInfo "{6110A293F8BD5D2C}" : "{7CD00B230573CAC6}Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/SCR_ActionContextUIInfo.conf" {
+     }
+     ContextName "autopilot_l"
+     Position PointInfo "{69CB0D51AF40746E}" {
+      PivotID "v_cyclic_control_L_autopilot_disengage_R"
+     }
+     Radius 0.11
+    }
+   }
+   additionalActions {
+    SCR_RefuelAtSupportStationAction "{5B02B547EDCF6F99}" : "{7891F1B10FA40962}Configs/Actions/SupportStationActions/Refuel/BaseRefuel.conf" {
+     ParentContextList {
+      "fuel_cap_l"
+     }
+    }
+    SCR_ResourceEntityRefundAction "{5D5EC6128E6342C0}" : "{5AFBAF53711899E9}Configs/Resources/Supplies/Actions/Supplies_Entity_Refund.conf" {
+     ParentContextList {
+      "heli_repair_point"
+     }
+    }
+    SCR_RepairAtSupportStationAction "{5B02B547E8F16AF2}" : "{1B886EAAAB373515}Configs/Actions/SupportStationActions/Repair/DriveTrain/Heli_Repair_DriveTrain.conf" {
+     ParentContextList {
+      "engine_l" "engine_r"
+     }
+    }
+    SCR_RepairAtSupportStationAction "{5E20D2E3B055B082}" : "{8C07FF07DC9C77AF}Configs/Actions/SupportStationActions/Repair/Hull/Heli_Repair_Hull.conf" {
+    }
+    SCR_RepairAtSupportStationAction "{5E1CB6DF63753AD9}" : "{34FDBD1B59844DAD}Configs/Actions/SupportStationActions/Repair/FuelTank/Repair_FuelTank.conf" {
+     ParentContextList {
+      "fuel_cap_l"
+     }
+    }
+    SCR_RepairAtSupportStationAction "{5E3ACC1CF6F95044}" : "{1FCD659BD00270A2}Configs/Actions/SupportStationActions/Repair/Engine/Heli_Repair_Engine.conf" {
+     ParentContextList {
+      "engine_l" "engine_r"
+     }
+    }
+    SCR_OpenVehicleStorageAction "{5D9EA44AE6EDC435}" : "{4758882BA3638A5D}Prefabs/Vehicles/Core/Configs/Actions/OpenVehicleStorageAction.conf" {
+     ParentContextList {
+      "door_l03" "door_r03"
+     }
+     "Sort Priority" 16
+    }
+    SCR_HelicopterHoverAction "{69CB0D51AF407476}" {
+     ParentContextList {
+      "autopilot_r" "autopilot_l"
+     }
+     UIInfo SCR_ActionUIInfo "{69CB0D51AF407474}" {
+      Name "#AR-UserAction_Autohover"
+      m_sIconName "veh_auto_hover"
+     }
+    }
+    SCR_VehicleTakeControlsAction "{69CB0D51AF407472}" {
+     ParentContextList {
+      "take_controls_copilot" "take_controls_pilot"
+     }
+     UIInfo SCR_ActionUIInfo "{69CB0D51AF407473}" {
+      Name "#AR-UserAction_TakeControls"
+      m_sIconName "veh_pilot"
+     }
+     m_bIsToggle 0
+     m_sActionStateOn ""
+     m_sActionStateOff ""
+     m_bPilotOnly 0
+     m_bInteriorOnly 1
+    }
+    SCR_VehicleLockControlsAction "{69CB0D51AF407471}" {
+     ParentContextList {
+      "lock_controls_pilot" "lock_controls_copilot"
+     }
+     UIInfo SCR_ActionUIInfo "{69CB0D51AF40747E}" {
+      Name "#AR-UserAction_LockControls"
+      m_sIconName "warning"
+     }
+     m_sActionStateOn "#AR-UserAction_Unlocked"
+     m_sActionStateOff "#AR-UserAction_Locked"
+     m_bInteriorOnly 1
+    }
+    SCR_RepairAtSupportStationAction "{5EA2942C357CE3D2}" : "{4F8FB97E4928B606}Configs/Actions/SupportStationActions/Repair/RotorAssembly/Repair_RotorAssembly.conf" {
+     ParentContextList {
+      "rotor_assembly_l" "rotor_assembly_r"
+     }
+    }
+    SCR_RepairAtSupportStationAction "{5EA2942C31858629}" : "{E70E6DA18F3E9D72}Configs/Actions/SupportStationActions/Repair/TailRotor/Repair_TailRotor.conf" {
+    }
+    SCR_EngineAction "{5F0EC97C50FB221C}" : "{FEEF05EC7DFE19F2}Prefabs/Vehicles/Core/Configs/Actions/EngineOnAction.conf" {
+     ParentContextList {
+      "battery_on"
+     }
+    }
+    SCR_EngineAction "{5F0EC97C4FC0879F}" : "{B67160046438840C}Prefabs/Vehicles/Core/Configs/Actions/EngineOffAction.conf" {
+     ParentContextList {
+      "battery_on"
+     }
+    }
+    SCR_ResourceContainerVehicleLoadAction "{647ACC80E66D2BEC}" : "{A0E53319BFA4E848}Configs/Resources/Supplies/Actions/Supplies_Vehicle_Load.conf" {
+     ParentContextList {
+      "door_l03"
+     }
+     "Sort Priority" 14
+    }
+    SCR_ResourceContainerVehicleUnloadAction "{647ACC80E55D7FD1}" : "{F10C4B3E2E87F15B}Configs/Resources/Supplies/Actions/Supplies_Vehicle_Unload.conf" {
+     ParentContextList {
+      "door_l03"
+     }
+     "Sort Priority" 15
+    }
+    SCR_ResourceContainerVehicleLoadAction "{647ACC80E4CB7EB4}" : "{A0E53319BFA4E848}Configs/Resources/Supplies/Actions/Supplies_Vehicle_Load.conf" {
+     ParentContextList {
+      "door_r03"
+     }
+     "Sort Priority" 14
+    }
+    SCR_ResourceContainerVehicleUnloadAction "{647ACC80FB80798A}" : "{F10C4B3E2E87F15B}Configs/Resources/Supplies/Actions/Supplies_Vehicle_Unload.conf" {
+     ParentContextList {
+      "door_r03"
+     }
+     "Sort Priority" 15
+    }
+   }
+  }
+  VehicleAnimationComponent "{50B80BCCBF0B33C8}" {
+   AnimGraph "{2E7DC909B8C4128F}Assets/Vehicles/Helicopters/UH1H/workspace/UH1A.agr"
+   AnimInstance "{C3179CD2A4CD4061}Assets/Vehicles/Helicopters/UH1H/workspace/UH1A.asi"
+   StartNode "MasterControlVehicle"
+   AnimInjection AnimationAttachmentInfo "{50B80BCCA6210E6D}" {
+    AnimGraph "{2E7DC909B8C4128F}Assets/Vehicles/Helicopters/UH1H/workspace/UH1A.agr"
+    AnimInstance "{E01854FEDB1BA7B0}Assets/Vehicles/Helicopters/UH1H/workspace/UH1A_player.asi"
+   }
+   AutoVariablesBind 1
+   DeactivationDelay 2.5
+  }
+ }
+ {
+  GameEnvironmentProbeEntity : "{FEC904FC1806A8DB}Prefabs/Vehicles/Helicopters/UH1H/Probes/UH1H_Probe.et" {
+   ID "69CB0D51AF41D52C"
+   coords 0 1.813 1.073
+  }
+ }
+}

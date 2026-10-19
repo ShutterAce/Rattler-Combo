@@ -1,0 +1,70 @@
+SizeLayoutWidgetClass {
+ Name "GameOver_Default_Layout"
+ Slot OverlayWidgetSlot "{5892C1323FD3A33B}" {
+ }
+ components {
+  SCR_GameOverScreenCombatControlPatrolUIComponent "{59ECAB720C16F0BB}" {
+  }
+ }
+ AllowMaxDesiredWidth 1
+ MaxDesiredWidth 800
+ {
+  VerticalLayoutWidgetClass "{69617D9EFD363D13}" {
+   Name "Layout"
+   Slot OverlayWidgetSlot "{57288BB3A90377FF}" {
+   }
+   {
+    RichTextWidgetClass "{69617D9EFD363D2D}" : "{9D643D214767D616}UI/layouts/WidgetLibrary/TextWidgets/Text_Heading2.layout" {
+     Name "GameOver_State"
+     Slot LayoutSlot "{57288BB6F7330ACF}" {
+      HorizontalAlign 1
+      VerticalAlign 1
+      Padding 0 0 0 12
+     }
+     Color 0.761 0.386 0.08 1
+     Text "!>>> ERROR NOT INITIALIZED <<<!"
+     "Horizontal Alignment" Center
+     Wrap 1
+     FontProperties FontProperties "{546AF489DFD25402}" {
+      Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+      ShadowSize 1
+      ShadowOffset 3 3
+     }
+    }
+    RichTextWidgetClass "{69617D9EFD3632DA}" : "{3132F64DB8B4CB44}UI/layouts/WidgetLibrary/TextWidgets/Text_Body.layout" {
+     Name "GameOver_Condition"
+     Slot LayoutSlot "{57288BB613502588}" {
+      Padding 0 20 0 20
+     }
+     Text "!>>> ERROR NOT INITIALIZED <<<!"
+     "Font Size" 22
+     "Min Font Size" 22
+     "Horizontal Alignment" Center
+    }
+    RichTextWidgetClass "{69617D9EFD3632D8}" : "{3132F64DB8B4CB44}UI/layouts/WidgetLibrary/TextWidgets/Text_Body.layout" {
+     Name "GameOver_Time"
+     Slot LayoutSlot "{57288BB613502588}" {
+      Padding 0 0 0 12
+     }
+     Text "Total operation time: 30 minutes"
+     "Font Size" 22
+     "Min Font Size" 22
+     "Horizontal Alignment" Center
+     FontProperties FontProperties "{546AF489DFD25402}" {
+      Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+     }
+    }
+    RichTextWidgetClass "{69617D9EFD37BCF5}" : "{3132F64DB8B4CB44}UI/layouts/WidgetLibrary/TextWidgets/Text_Body.layout" {
+     Name "GameOver_Tasks"
+     Slot LayoutSlot "{57288BB613502588}" {
+      Padding 0 0 0 12
+     }
+     Text "Completed tasks: Destroy, Clear area,  Eliminate target"
+     "Font Size" 22
+     "Min Font Size" 22
+     "Horizontal Alignment" Center
+    }
+   }
+  }
+ }
+}

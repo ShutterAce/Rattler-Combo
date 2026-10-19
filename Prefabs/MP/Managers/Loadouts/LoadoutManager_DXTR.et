@@ -1,0 +1,47 @@
+SCR_LoadoutManager {
+ ID "686F3B4BC74FCA5D"
+ components {
+  RplComponent "{686F3B4BC74FCBFA}" {
+   Streamable Disabled
+  }
+ }
+ Flags 0 0x3
+ m_aPlayerLoadouts {
+  SCR_FactionPlayerLoadout "{68823EDF5B5C0120}" {
+   m_sLoadoutName "US SF Squad Leader"
+   m_sLoadoutResource "{3C9641A77CB9445A}Prefabs/Characters/Factions/BLUFOR/US_Army/GreenBerets/Suppressed/DXTR_Character_US_SF_SL_S.et"
+   m_sLoadoutImage "{952DDF54B51349C3}UI/Textures/EditorPreviews/Characters/Factions/BLUFOR/US_Army/GreenBerets/Supressed/Character_US_SF_SL_S.edds"
+   m_sAffiliatedFaction "US"
+  }
+  SCR_FactionPlayerLoadout "{68B6F609362D7402}" {
+   m_sLoadoutName "US SF Rifleman"
+   m_sLoadoutResource "{6A6C52553F3019F6}Prefabs/Characters/Factions/BLUFOR/US_Army/GreenBerets/Suppressed/DXTR_Character_US_SF_S.et"
+   m_sLoadoutImage "{6EE70386E174CFD1}UI/Textures/EditorPreviews/Characters/Factions/BLUFOR/US_Army/GreenBerets/Supressed/Character_US_SF_S.edds"
+   m_sAffiliatedFaction "US"
+  }
+  SCR_FactionPlayerLoadout "{68831281FC055FB1}" {
+   m_sLoadoutName "US SF Marksman"
+   m_sLoadoutResource "{070D11B7F37A0601}Prefabs/Characters/Factions/BLUFOR/US_Army/GreenBerets/Suppressed/DXTR_Character_US_SF_Sharpshooter_S.et"
+   m_sLoadoutImage "{1F01D611EE8329E0}UI/Textures/EditorPreviews/Characters/Factions/BLUFOR/US_Army/GreenBerets/Supressed/Character_US_SF_Sharpshooter_S.edds"
+   m_sAffiliatedFaction "US"
+  }
+  SCR_FactionPlayerLoadout "{68B6F6093CD61162}" {
+   m_sLoadoutName "US SF Sapper"
+   m_sLoadoutResource "{7D94DF4E1139929D}Prefabs/Characters/Factions/BLUFOR/US_Army/GreenBerets/Suppressed/DXTR_Character_US_SF_Sapper_S.et"
+   m_sLoadoutImage "{73D6725AAB4D8213}UI/Textures/EditorPreviews/Characters/Factions/BLUFOR/US_Army/GreenBerets/Supressed/Character_US_SF_Sapper_S.edds"
+   m_sAffiliatedFaction "US"
+  }
+  SCR_FactionPlayerLoadout "{68831281F9A1794A}" {
+   m_sLoadoutName "US SF Medic"
+   m_sLoadoutResource "{61926EEB3A63C09A}Prefabs/Characters/Factions/BLUFOR/US_Army/GreenBerets/Suppressed/DXTR_Character_US_SF_Medic_S.et"
+   m_sLoadoutImage "{03A6B2D50E67D92F}UI/Textures/EditorPreviews/Characters/Factions/BLUFOR/US_Army/GreenBerets/Supressed/Character_US_SF_Medic_S.edds"
+   m_sAffiliatedFaction "US"
+  }
+  SCR_FactionPlayerLoadout "{68831281FEEE5C96}" {
+   m_sLoadoutName "US SF Radio Operator"
+   m_sLoadoutResource "{20A56133277A27D2}Prefabs/Characters/Factions/BLUFOR/US_Army/GreenBerets/Suppressed/DXTR_Character_US_SF_RTO_S.et"
+   m_sLoadoutImage "{2E6601170939B3A8}UI/Textures/EditorPreviews/Characters/Factions/BLUFOR/US_Army/GreenBerets/Supressed/Character_US_SF_RTO_S.edds"
+   m_sAffiliatedFaction "US"
+  }
+ }
+}

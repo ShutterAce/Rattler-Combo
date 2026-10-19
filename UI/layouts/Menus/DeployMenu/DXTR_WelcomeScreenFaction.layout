@@ -1,0 +1,99 @@
+HorizontalLayoutWidgetClass : "{68CCF1BD8F7AF86C}UI/layouts/Menus/DeployMenu/WelcomeScreenFaction.layout" {
+ {
+  VerticalLayoutWidgetClass "{5CE2BA730F5D608B}" {
+   Prefab "{5CE2BA730F5D608B}"
+   {
+    SizeLayoutWidgetClass "{64B0D048E6B10D6B}" {
+     Prefab "{64B0D048E6B10D6B}"
+     {
+      ScaleWidgetClass "{64B0D048126F7924}" {
+       Prefab "{64B0D048126F7924}"
+       {
+        ImageWidgetClass "{5CE2BA730F5D6088}" {
+         Prefab "{5CE2BA730F5D6088}"
+         Color 0.9387 0.753 0.2462 1
+         Texture "{5C945F0987C986F4}UI/DXTR_Images/PatriotsFlag2048x1024.edds"
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+  VerticalLayoutWidgetClass "{5CE2BA730F5D6609}" {
+   Prefab "{5CE2BA730F5D6609}"
+   {
+    SizeLayoutWidgetClass "{5EB466F923B55C62}" {
+     Prefab "{5EB466F923B55C62}"
+     {
+      RichTextWidgetClass "{5CE2BA730F5D660E}" {
+       Prefab "{5CE2BA730F5D660E}"
+       Text "Patriots"
+      }
+     }
+    }
+    SizeLayoutWidgetClass "{5EB466FC6584B4B7}" {
+     Prefab "{5EB466FC6584B4B7}"
+     {
+      OverlayWidgetClass "{60E6BCB499FB638C}" {
+       Prefab "{60E6BCB499FB638C}"
+       {
+        HorizontalLayoutWidgetClass "{5CE2BA730F5D747B}" {
+         Prefab "{5CE2BA730F5D747B}"
+         {
+          ImageWidgetClass "{5CE2BA730F5D7479}" {
+           Prefab "{5CE2BA730F5D7479}"
+           "Is Enabled" 0
+           "Is Visible" 0
+          }
+          RichTextWidgetClass "{5CE2BA730F5D7478}" {
+           Prefab "{5CE2BA730F5D7478}"
+           Color 0.9387 0.753 0.2462 1
+           Text "Non-playable faction"
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+    ScaleWidgetClass "{64CA6B5569F7425F}" {
+     Prefab "{64CA6B5569F7425F}"
+     {
+      ImageWidgetClass "{64CA6B51569FDF47}" {
+       Prefab "{64CA6B51569FDF47}"
+       Color 0.9387 0.753 0.2462 1
+       Texture "{C07D82625600BA21}UI/Textures/GroupManagement/FlagIcons/GroupFlagsIndfor-outline.imageset"
+      }
+     }
+    }
+    HorizontalLayoutWidgetClass "{5CE2BA730F5D7467}" {
+     Prefab "{5CE2BA730F5D7467}"
+     "Is Enabled" 0
+     "Is Visible" 0
+     {
+      SizeLayoutWidgetClass "{5CE2BA730F5D7466}" {
+       Prefab "{5CE2BA730F5D7466}"
+       {
+        OverlayWidgetClass "{5570DACE2F0FC6B4}" {
+         Prefab "{5570DACE2F0FC6B4}"
+         {
+          HorizontalLayoutWidgetClass "{5570DAC1CCE8D8B6}" {
+           Prefab "{5570DAC1CCE8D8B6}"
+           {
+            ImageWidgetClass "{5570DAC1CFA178BB}" {
+             Prefab "{5570DAC1CFA178BB}"
+             "Is Enabled" 0
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

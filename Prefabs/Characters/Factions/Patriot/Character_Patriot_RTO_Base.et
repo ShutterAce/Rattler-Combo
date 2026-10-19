@@ -1,0 +1,56 @@
+SCR_ChimeraCharacter : "{2F52BB93A73B9538}Prefabs/Characters/Factions/Patriot/Character_Patriot_baseLoadout.et" {
+ ID "520EC961A090B1EE"
+ components {
+  SCR_EditableCharacterComponent "{520EA1D2F659C85C}" {
+   m_UIInfo SCR_EditableEntityUIInfo "{5298E609432D192D}" {
+    Name "#AR-Role_Radiooperator"
+    m_Image "{C00009BE490F76BA}UI/Textures/EditorPreviews/Character_Patriot_RTO_BCR.edds"
+    m_aAuthoredLabels + {
+     ROLE_RADIOOPERATOR
+    }
+    m_aAutoLabels {
+    }
+   }
+   m_VariantData SCR_EditableEntityVariantData "{69F9337A3A5E6878}" {
+    m_bRandomizeDefaultVariant 1
+   }
+  }
+  CharacterWeaponSlotComponent "{520EA1D2F659CFAB}" {
+   WeaponTemplate "{9C948630078D154D}Prefabs/Weapons/Rifles/VZ58/Rifle_VZ58P.et"
+  }
+  CharacterIdentityComponent "{5584CBC63E092DBC}" {
+  }
+  BaseLoadoutManagerComponent "{520EA1D2DB11821E}" {
+   Slots {
+    LoadoutSlotInfo Back {
+     Prefab "{4181B1C8B5E56392}Prefabs/Items/Equipment/Radios/Radio_R107M_FIA.et"
+    }
+    LoadoutSlotInfo Vest {
+     Prefab "{FD2EF7E70C8C0441}Prefabs/Characters/Vests/Vest_SovietHarness/Variants/Vest_SovietHarness_rifleman_Black.et"
+    }
+   }
+  }
+  SCR_InventoryStorageManagerComponent "{520EA1D2DB118DE5}" {
+   InitialInventoryItems {
+    ItemsInitConfigurationItem "{69F75C6064C02934}" {
+     TargetStorage "Vest/Vest_SovietHarness_rifleman_Black.et/MagPouch_6Sh46/Pouch_Soviet_30rnd_AK74_Black.et"
+     PrefabsToSpawn {
+      "{48720FC416263FC1}Prefabs/Weapons/Magazines/Vz58/Magazine_762x39_Vz58_30rnd_Ball.et" "{48720FC416263FC1}Prefabs/Weapons/Magazines/Vz58/Magazine_762x39_Vz58_30rnd_Ball.et" "{48720FC416263FC1}Prefabs/Weapons/Magazines/Vz58/Magazine_762x39_Vz58_30rnd_Ball.et"
+     }
+    }
+    ItemsInitConfigurationItem "{69F933734C28C9DC}" {
+     TargetStorage "Vest/Vest_SovietHarness_rifleman_Black.et/GrenadePouch/Vest_SovietHarness_GrenadePouch_Black.et"
+     PrefabsToSpawn {
+      "{645C73791ECA1698}Prefabs/Weapons/Grenades/Grenade_RGD5.et" "{645C73791ECA1698}Prefabs/Weapons/Grenades/Grenade_RGD5.et" "{645C73791ECA1698}Prefabs/Weapons/Grenades/Grenade_RGD5.et"
+     }
+    }
+    ItemsInitConfigurationItem "{69F933729FDC2518}" {
+     TargetStorage "Vest/Vest_SovietHarness_rifleman_Black.et/Suspenders/Vest_SovietHarness_Suspenders_Black.et"
+     PrefabsToSpawn {
+      "{575EA58E67448C2A}Prefabs/Items/Equipment/Flashlights/Flashlight_Soviet_01/Flashlight_Soviet_01.et"
+     }
+    }
+   }
+  }
+ }
+}

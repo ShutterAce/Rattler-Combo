@@ -1,0 +1,51 @@
+SCR_ChimeraCharacter : "{2F52BB93A73B9538}Prefabs/Characters/Factions/Patriot/Character_Patriot_baseLoadout.et" {
+ ID "520EC961A090B1EE"
+ components {
+  SCR_EditableCharacterComponent "{520EA1D2F659C85C}" {
+   m_UIInfo SCR_EditableEntityUIInfo "{5298E609432D192D}" {
+    Name "#AR-Role_Grenadier"
+    m_Image "{385E44785732043F}UI/Textures/EditorPreviews/Character_Patriot_Grenadier_BCR.edds"
+    m_aAuthoredLabels + {
+     ROLE_GRENADIER
+    }
+    m_aAutoLabels {
+     SIZE_M
+    }
+   }
+   m_VariantData SCR_EditableEntityVariantData "{69F9337A3A5E6878}" {
+    m_aVariants {
+     SCR_EditableEntityVariant "{6A252DF3AE7271BA}" {
+      m_sVariantPrefab "{5BA72CEA82B4A46B}Prefabs/Characters/Factions/Patriot/Character_Patriot_Grenadier_Base.et"
+     }
+     SCR_EditableEntityVariant "{6A252DF3AE59EB26}" {
+      m_sVariantPrefab "{91C98D8BEE56E2D5}Prefabs/Characters/Factions/Patriot/Character_Patriot_Grenadier_1.et"
+     }
+     SCR_EditableEntityVariant "{6A252DF3AE012663}" {
+      m_sVariantPrefab "{FD9DB96B52926DFB}Prefabs/Characters/Factions/Patriot/Character_Patriot_Grenadier_2.et"
+     }
+     SCR_EditableEntityVariant "{6A252DF3AFE85876}" {
+      m_sVariantPrefab "{1801F5925E77FA90}Prefabs/Characters/Factions/Patriot/Character_Patriot_Grenadier_3.et"
+     }
+     SCR_EditableEntityVariant "{6A252DF3AFDD7AF6}" {
+      m_sVariantPrefab "{2535D0AA2B1B73A7}Prefabs/Characters/Factions/Patriot/Character_Patriot_Grenadier_4.et"
+     }
+     SCR_EditableEntityVariant "{6A252DF3AF6B519E}" {
+      m_sVariantPrefab "{C0A99C5327FEE4CC}Prefabs/Characters/Factions/Patriot/Character_Patriot_Grenadier_5.et"
+     }
+     SCR_EditableEntityVariant "{6A252DF3AA63CECB}" {
+      m_sVariantPrefab "{ACFDA8B39B3A6BE2}Prefabs/Characters/Factions/Patriot/Character_Patriot_Grenadier_6.et"
+     }
+    }
+   }
+  }
+  SCR_InventoryStorageManagerComponent "{520EA1D2DB118DE5}" {
+   InitialInventoryItems {
+    ItemsInitConfigurationItem "{69F75C6064C02934}" {
+     PrefabsToSpawn {
+      "{48720FC416263FC1}Prefabs/Weapons/Magazines/Vz58/Magazine_762x39_Vz58_30rnd_Ball.et" "{48720FC416263FC1}Prefabs/Weapons/Magazines/Vz58/Magazine_762x39_Vz58_30rnd_Ball.et" "{48720FC416263FC1}Prefabs/Weapons/Magazines/Vz58/Magazine_762x39_Vz58_30rnd_Ball.et" "{77EAE5E07DC4678A}Prefabs/Weapons/Grenades/Smoke_RDG2.et" "{77EAE5E07DC4678A}Prefabs/Weapons/Grenades/Smoke_RDG2.et" "{645C73791ECA1698}Prefabs/Weapons/Grenades/Grenade_RGD5.et" "{645C73791ECA1698}Prefabs/Weapons/Grenades/Grenade_RGD5.et" "{645C73791ECA1698}Prefabs/Weapons/Grenades/Grenade_RGD5.et" "{645C73791ECA1698}Prefabs/Weapons/Grenades/Grenade_RGD5.et" "{327103CB218E7CA1}Prefabs/Weapons/Flares/Flare_RSP30_white.et" "{327103CB218E7CA1}Prefabs/Weapons/Flares/Flare_RSP30_white.et"
+     }
+    }
+   }
+  }
+ }
+}

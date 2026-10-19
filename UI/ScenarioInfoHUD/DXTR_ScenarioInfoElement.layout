@@ -1,0 +1,108 @@
+FrameWidgetClass {
+ Name "ScenarioInfoElement"
+ Color 0 0 0 1
+ {
+  ImageWidgetClass BlackBackground {
+   Slot FrameWidgetSlot "{6A5F18910AC7B746}" {
+    Anchor 0 0 1 1
+    OffsetLeft 0
+    OffsetTop 0
+    OffsetRight 0
+    OffsetBottom 0
+   }
+   Color 0 0 0 1
+   "Blend Mode" Opaque
+  }
+  ImageWidgetClass Image0 {
+   Slot FrameWidgetSlot "{6A5F18910AC7B72F}" {
+    Anchor 0 0 1 1
+    OffsetLeft 0
+    OffsetTop 0
+    OffsetRight 0
+    OffsetBottom 0
+   }
+   Texture "{6E59CFC369F79254}UI/DXTR_Images/Background4kSandBeachSunrise.edds"
+   "Blend Mode" Opaque
+  }
+  OverlayWidgetClass ScenarioInfo {
+   Slot FrameWidgetSlot "{6A5F18910AC7B701}" {
+    Anchor 0 0 1 1
+    OffsetLeft 100
+    OffsetTop 100
+    OffsetRight 100
+    OffsetBottom 100
+    Alignment 0 0
+   }
+   {
+    SizeLayoutWidgetClass ScenarioSizeLayout {
+     Slot OverlayWidgetSlot "{6A5F18910AC7B7FC}" {
+      HorizontalAlign 3
+      VerticalAlign 3
+     }
+     WidthOverride 800
+     HeightOverride 300
+     {
+      VerticalLayoutWidgetClass ScenarioHorizontalLayout {
+       Slot AlignableSlot "{6A5F18910AC7B7D5}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       Color 0 0 0 1
+       {
+        RichTextWidgetClass m_wScenarioLine1 {
+         Slot LayoutSlot "{6A5F18910AC7B7CB}" {
+          Padding 0 0 0 8
+          SizeMode Fill
+         }
+         Text "Welcome to Arland Lieutenant"
+         "Font Size" 36
+         "Min Font Size" 30
+         "Horizontal Alignment" Right
+         "Vertical Alignment" Center
+         FontProperties FontProperties "{64EAF077189F48C1}" {
+          Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+          ShadowSize 10
+         }
+        }
+        RichTextWidgetClass m_wScenarioLine2 {
+         Slot LayoutSlot "{6A5F18910AC7B781}" {
+          VerticalAlign 1
+          Padding 0 0 0 8
+         }
+         Opacity 0.9
+         Text "Local elements report INFIL site secure"
+         "Font Size" 26
+         "Min Font Size" 24
+         "Horizontal Alignment" Right
+         "Vertical Alignment" Center
+         FontProperties FontProperties "{64EAF07703121718}" {
+          Font "{3E7733BAC8C831F6}UI/Fonts/RobotoCondensed/RobotoCondensed_Regular.fnt"
+          ShadowSize 10
+          ShadowOffset 2 2
+         }
+        }
+        RichTextWidgetClass m_wScenarioLine3 {
+         Slot LayoutSlot "{6A5F18910AC7B460}" {
+          VerticalAlign 1
+          Padding 0 4 0 4
+         }
+         Color 0.8796 0.8796 0.8796 1
+         Text "Godspeed"
+         "Font Size" 20
+         "Min Font Size" 18
+         "Horizontal Alignment" Right
+         "Vertical Alignment" Center
+         FontProperties FontProperties "{64EAF077E48957BC}" {
+          Font "{3E7733BAC8C831F6}UI/Fonts/RobotoCondensed/RobotoCondensed_Regular.fnt"
+          ShadowSize 10
+          ShadowOffset 2 2
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

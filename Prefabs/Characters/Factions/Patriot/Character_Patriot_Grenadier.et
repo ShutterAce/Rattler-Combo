@@ -1,0 +1,15 @@
+SCR_ChimeraCharacter : "{2F52BB93A73B9538}Prefabs/Characters/Factions/Patriot/Character_Patriot_baseLoadout.et" {
+ ID "520EC961A090B1EE"
+ components {
+  SCR_EditableCharacterComponent "{520EA1D2F659C85C}" {
+   m_EntityType CHARACTER
+   m_UIInfo SCR_EditableEntityUIInfo "{5298E609432D192D}" {
+    Name "#AR-Role_Grenadier"
+    m_sFaction "Patriot"
+    m_aAuthoredLabels {
+     ROLE_GRENADIER FACTION_Patriot
+    }
+   }
+  }
+ }
+}

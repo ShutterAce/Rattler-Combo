@@ -1,0 +1,985 @@
+$grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Components/Area.et" {
+ Airfield_A0 {
+  components {
+   SCR_ScenarioFrameworkArea "{59E8CDC50969206E}" {
+    m_bDynamicDespawn 1
+    m_iDynamicDespawnRange 150
+   }
+  }
+  coords 1695.167 51.083 3068.143
+  {
+   GenericEntity Layer2 : "{5F9FFF4BF027B3A3}Prefabs/Systems/ScenarioFramework/Components/Layer.et" {
+    components {
+     SCR_ScenarioFrameworkLayerBase "{5A2283EA2A0B4B14}" {
+      m_bDynamicDespawn 1
+     }
+    }
+    coords 0 0 0
+    {
+     $grp GenericEntity : "{AA01691FDC4E9167}Prefabs/Systems/ScenarioFramework/Components/Slot.et" {
+      Slot2 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_bShowDebugShapesInWorkbench 0
+         m_bDynamicDespawn 1
+         m_iDynamicDespawnRange 500
+         m_sObjectToSpawn "{16A674FE31B0921C}Prefabs/Vehicles/Wheeled/UAZ469/UAZ469_uncovered.et"
+        }
+       }
+       coords -81.857 -7.467 30.705
+       angles 0 160.356 0
+      }
+      Slot3 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_bShowDebugShapesInWorkbench 0
+         m_bDynamicDespawn 1
+         m_iDynamicDespawnRange 500
+         m_sObjectToSpawn "{CB58D90EA14430AD}Prefabs/Groups/OPFOR/Group_USSR_SentryTeam.et"
+        }
+       }
+       coords -66.461 -6.791 37.11
+       angles 0 47.431 0
+      }
+      Slot4 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_bShowDebugShapesInWorkbench 0
+         m_bDynamicDespawn 1
+         m_iDynamicDespawnRange 500
+         m_sObjectToSpawn "{E4D645B1CE943EDF}Prefabs/Vehicles/Wheeled/UAZ452/UAZ452_transport_USSR_VAI.et"
+        }
+       }
+       coords -19.429 -13.079 -49.452
+      }
+      Slot5 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_bShowDebugShapesInWorkbench 0
+         m_bDynamicDespawn 1
+         m_iDynamicDespawnRange 500
+         m_sObjectToSpawn "{29DFCC25F263026B}Prefabs/Groups/OPFOR/Group_USSR_Transport.et"
+        }
+       }
+       coords 4.741 -13.021 -57.719
+       angles 0 68.18 0
+      }
+      Slot6 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_bShowDebugShapesInWorkbench 0
+         m_bDynamicDespawn 1
+         m_iDynamicDespawnRange 500
+         m_sObjectToSpawn "{6E9142CD2471741C}Prefabs/Vehicles/Wheeled/Ural4320/Ural4320_engineer.et"
+        }
+       }
+       coords 5.865 -13.021 -50.8
+       angles 0 162.556 0
+      }
+     }
+    }
+   }
+  }
+ }
+ Airfield_A2 {
+  components {
+   SCR_ScenarioFrameworkArea "{59E8CDC50969206E}" {
+    m_bDynamicDespawn 1
+    m_iDynamicDespawnRange 400
+   }
+  }
+  coords 1358.425 38.235 2921.232
+  {
+   GenericEntity Layer3 : "{5F9FFF4BF027B3A3}Prefabs/Systems/ScenarioFramework/Components/Layer.et" {
+    components {
+     SCR_ScenarioFrameworkLayerBase "{5A2283EA2A0B4B14}" {
+      m_bDynamicDespawn 1
+     }
+    }
+    coords 0 0 0
+    {
+     $grp GenericEntity : "{AA01691FDC4E9167}Prefabs/Systems/ScenarioFramework/Components/Slot.et" {
+      Slot7 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_sFactionKey "USSR"
+         m_bShowDebugShapesInWorkbench 0
+         m_bDynamicDespawn 1
+         m_iDynamicDespawnRange 500
+         m_bRandomizePerFaction 1
+         m_eEntityCatalogType VEHICLE
+         m_aIncludedEditableEntityLabels {
+          VEHICLE_TRUCK
+          VEHICLE_CAR
+         }
+        }
+       }
+       coords -97.832 -0.221 26.069
+       angles 0 79.581 0
+      }
+      Slot8 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_bShowDebugShapesInWorkbench 0
+         m_bDynamicDespawn 1
+         m_iDynamicDespawnRange 500
+         m_sObjectToSpawn "{CB58D90EA14430AD}Prefabs/Groups/OPFOR/Group_USSR_SentryTeam.et"
+        }
+       }
+       coords -19.772 -0.572 51.573
+       angles 0 47.431 0
+      }
+      Slot9 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_sFactionKey "USSR"
+         m_bShowDebugShapesInWorkbench 0
+         m_bDynamicDespawn 1
+         m_iDynamicDespawnRange 500
+         m_bRandomizePerFaction 1
+         m_eEntityCatalogType VEHICLE
+         m_aIncludedEditableEntityLabels {
+          VEHICLE_APC
+          VEHICLE_TRUCK
+          VEHICLE_CAR
+         }
+        }
+       }
+       coords -22.697 -0.168 18.195
+       angles 0 -103.563 0
+      }
+      Slot10 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_bShowDebugShapesInWorkbench 0
+         m_bDynamicDespawn 1
+         m_iDynamicDespawnRange 500
+         m_sObjectToSpawn "{29DFCC25F263026B}Prefabs/Groups/OPFOR/Group_USSR_Transport.et"
+        }
+       }
+       coords -71.181 1.32 7.501
+       angles 0 68.18 0
+      }
+      Slot11 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_bShowDebugShapesInWorkbench 0
+         m_bDynamicDespawn 1
+         m_iDynamicDespawnRange 500
+         m_sObjectToSpawn "{DCAF0585D17B917A}Prefabs/Vehicles/Wheeled/Ural4320/Ural4320_tanker_CIV_randomized.et"
+        }
+       }
+       coords -90.341 -0.235 -16.427
+       angles 0 162.556 0
+      }
+     }
+    }
+   }
+  }
+ }
+ Airfield_A3 {
+  components {
+   SCR_ScenarioFrameworkArea "{59E8CDC50969206E}" {
+    m_bDynamicDespawn 1
+    m_iDynamicDespawnRange 400
+   }
+  }
+  coords 1411.898 40.818 2346.595
+  {
+   GenericEntity Layer4 : "{5F9FFF4BF027B3A3}Prefabs/Systems/ScenarioFramework/Components/Layer.et" {
+    components {
+     SCR_ScenarioFrameworkLayerBase "{5A2283EA2A0B4B14}" {
+      m_bDynamicDespawn 1
+     }
+    }
+    coords 0 0 0
+    {
+     $grp GenericEntity : "{AA01691FDC4E9167}Prefabs/Systems/ScenarioFramework/Components/Slot.et" {
+      Slot12 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_sFactionKey "USSR"
+         m_bShowDebugShapesInWorkbench 0
+         m_bDynamicDespawn 1
+         m_iDynamicDespawnRange 500
+         m_bRandomizePerFaction 1
+         m_eEntityCatalogType VEHICLE
+         m_aIncludedEditableEntityLabels {
+          VEHICLE_TRUCK
+          VEHICLE_APC
+         }
+        }
+       }
+       coords -55.889 -3.38 59.446
+       angles 0 160.356 0
+      }
+      Slot13 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_sFactionKey "USSR"
+         m_bShowDebugShapesInWorkbench 0
+         m_bDynamicDespawn 1
+         m_iDynamicDespawnRange 500
+         m_bRandomizePerFaction 1
+         m_eEntityCatalogType GROUP
+         m_aIncludedEditableEntityLabels {
+          GROUPTYPE_INFANTRY
+          GROUPTYPE_MOTORIZED
+          GROUPTYPE_ESSENTIAL
+         }
+        }
+       }
+       coords -39.023 -4.437 27.815
+       angles 0 47.431 0
+      }
+      Slot14 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_bShowDebugShapesInWorkbench 0
+         m_bDynamicDespawn 1
+         m_iDynamicDespawnRange 500
+         m_sObjectToSpawn "{E4D645B1CE943EDF}Prefabs/Vehicles/Wheeled/UAZ452/UAZ452_transport_USSR_VAI.et"
+        }
+       }
+       coords -6.504 -4.902 33.618
+      }
+      Slot15 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_bShowDebugShapesInWorkbench 0
+         m_bDynamicDespawn 1
+         m_iDynamicDespawnRange 500
+         m_sObjectToSpawn "{29DFCC25F263026B}Prefabs/Groups/OPFOR/Group_USSR_Transport.et"
+        }
+       }
+       coords -21.838 -4.698 39.62
+       angles 0 68.18 0
+      }
+      Slot16 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_bShowDebugShapesInWorkbench 0
+         m_bDynamicDespawn 1
+         m_iDynamicDespawnRange 500
+         m_sObjectToSpawn "{6E9142CD2471741C}Prefabs/Vehicles/Wheeled/Ural4320/Ural4320_engineer.et"
+        }
+       }
+       coords -5.81 -4.873 -3.146
+       angles 0 162.556 0
+      }
+      Slot33 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_bShowDebugShapesInWorkbench 0
+         m_bDynamicDespawn 1
+         m_iDynamicDespawnRange 500
+         m_sObjectToSpawn "{01F65EFB8D767A91}Prefabs/Vehicles/Wheeled/UAZ452/UAZ452_cargo.et"
+        }
+       }
+       coords -91.867 -2.65 -19.173
+      }
+      Slot38 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_bShowDebugShapesInWorkbench 0
+         m_bDynamicDespawn 1
+         m_iDynamicDespawnRange 500
+         m_sObjectToSpawn "{0DAC01167163C052}PrefabLibrary/CainLibrary/Props/Military/Mi8MT_wreck_static.et"
+        }
+       }
+       coords -171.94 -1.818 -336.486
+      }
+     }
+    }
+   }
+  }
+ }
+ Airfield_A4 {
+  components {
+   SCR_ScenarioFrameworkArea "{59E8CDC50969206E}" {
+    m_bDynamicDespawn 1
+   }
+  }
+  coords 833.157 39 2741.916
+  {
+   GenericEntity Vehicles_L0 : "{5F9FFF4BF027B3A3}Prefabs/Systems/ScenarioFramework/Components/Layer.et" {
+    components {
+     SCR_ScenarioFrameworkLayerBase "{5A2283EA2A0B4B14}" {
+      m_bDynamicDespawn 1
+     }
+    }
+    coords 364.109 -0.215 -63.684
+    angles 0 74.505 0
+    {
+     $grp GenericEntity : "{AA01691FDC4E9167}Prefabs/Systems/ScenarioFramework/Components/Slot.et" {
+      Slot42 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_sFactionKey "USSR"
+         m_bShowDebugShapesInWorkbench 0
+         m_bDynamicDespawn 1
+         m_iDynamicDespawnRange 500
+         m_bRandomizePerFaction 1
+         m_eEntityCatalogType VEHICLE
+         m_aIncludedEditableEntityLabels {
+          VEHICLE_HELICOPTER
+         }
+        }
+       }
+       coords -136.478 0.558 -214.536
+       angles 0 -2.998 0
+      }
+      Slot43 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_sFactionKey "USSR"
+         m_bShowDebugShapesInWorkbench 0
+         m_bDynamicDespawn 1
+         m_iDynamicDespawnRange 500
+         m_bRandomizePerFaction 1
+         m_eEntityCatalogType VEHICLE
+         m_aIncludedEditableEntityLabels {
+          VEHICLE_AIRPLANE
+          VEHICLE_TRUCK
+          VEHICLE_HELICOPTER
+         }
+        }
+       }
+       coords -116.463 0.225 -518.366
+       angles 0 -74.505 0
+      }
+      Slot44 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_sFactionKey "USSR"
+         m_bShowDebugShapesInWorkbench 0
+         m_bDynamicDespawn 1
+         m_iDynamicDespawnRange 500
+         m_bRandomizePerFaction 1
+         m_eEntityCatalogType VEHICLE
+         m_aIncludedEditableEntityLabels {
+          VEHICLE_HELICOPTER
+         }
+        }
+       }
+       coords -158.51 0.214 -392.57
+       angles 0 -122.949 0
+      }
+     }
+    }
+   }
+  }
+ }
+ Airfield_A5 {
+  components {
+   SCR_ScenarioFrameworkArea "{59E8CDC50969206E}" {
+    m_eActivationConditionLogic OR
+    m_iDynamicDespawnRange 650
+    m_bExcludeFromDynamicDespawn 1
+   }
+  }
+  coords 1470.208 38.001 2935.33
+  angles 0 74.505 0
+  {
+   $grp GenericEntity : "{5F9FFF4BF027B3A3}Prefabs/Systems/ScenarioFramework/Components/Layer.et" {
+    USSR_V2 {
+     components {
+      SCR_ScenarioFrameworkLayerBase "{5A2283EA2A0B4B14}" {
+       m_eActivationConditionLogic OR
+       m_bExcludeFromDynamicDespawn 1
+      }
+     }
+     coords 0 0 0
+     {
+      GenericEntity SlotAI2 : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
+       components {
+        SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+         m_sFactionKey "USSR"
+         m_aActivationActions {
+          SCR_ScenarioFrameworkActionAI "{68864D715727CC4F}" {
+           m_aAIActions {
+            SCR_ScenarioFrameworkAIActionDisableLOD "{68864D716CA1EE5B}" {
+            }
+           }
+          }
+         }
+         m_bRandomizePerFaction 1
+         m_eEntityCatalogType GROUP
+         m_aIncludedEditableEntityLabels {
+          GROUPSIZE_MEDIUM
+          GROUPSIZE_LARGE
+          GROUPTYPE_INFANTRY
+         }
+         m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{687E3EE86C11A36F}" {
+          m_aLayerName {
+           "SlotWaypoint2"
+           "SlotWaypoint65"
+          }
+         }
+        }
+       }
+       coords -64.714 -0.95 -74.578
+       angles 0 -118.05 0
+      }
+      GenericEntity Slot78 : "{AA01691FDC4E9167}Prefabs/Systems/ScenarioFramework/Components/Slot.et" {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_aActivationActions {
+          SCR_ScenarioFrameworkActionSetVehicleCruiseSpeed "{687E3EEA8B6596BC}" {
+           m_fMaxCruiseSpeed 23
+          }
+          SCR_ScenarioFrameworkActionSetFuelConsumption "{687E3EEA81A90D5A}" {
+           m_fFuelConsumption 0
+           m_fFuelConsumptionIdle 0
+          }
+         }
+         m_sObjectToSpawn "{16C1F16C9B053801}Prefabs/Vehicles/Wheeled/Ural4320/Ural4320_transport.et"
+        }
+       }
+       coords 0 -0.001 -16.015
+      }
+      GenericEntity SlotWaypoint2 : "{EBD91177954E8236}Prefabs/Systems/ScenarioFramework/Components/SlotWaypoint.et" {
+       components {
+        SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+         m_bShowDebugShapesInWorkbench 0
+         m_bExcludeFromDynamicDespawn 1
+         m_Waypoint SCR_ScenarioFrameworkWaypointGetInNearest "{687E3EE8B1B433C2}" {
+         }
+        }
+       }
+       coords -3.904 -0.002 -14.983
+      }
+     }
+    }
+    USSR_WPS2 {
+     components {
+      SCR_ScenarioFrameworkLayerBase "{5A2283EA2A0B4B14}" {
+       m_bExcludeFromDynamicDespawn 1
+      }
+     }
+     coords -72.3 -0.191 72.899
+     angles 0 -74.505 0
+     {
+      $grp GenericEntity : "{EBD91177954E8236}Prefabs/Systems/ScenarioFramework/Components/SlotWaypoint.et" {
+       SlotWaypoint65 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_bShowDebugShapesInWorkbench 0
+          m_bExcludeFromDynamicDespawn 1
+          m_Waypoint SCR_ScenarioFrameworkWaypointCycle "{687E3EE788775B2C}" {
+          }
+         }
+        }
+        coords 163.57 7.537 129.778
+        angles 0 13.256 0
+       }
+       SlotWaypoint66 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_bShowDebugShapesInWorkbench 0
+          m_bExcludeFromDynamicDespawn 1
+          m_Waypoint SCR_ScenarioFrameworkWaypointPatrol "{687150CA4380DC34}" {
+          }
+         }
+        }
+        coords 136.919 -18.863 340.879
+        angles 0 74.505 0
+       }
+       SlotWaypoint67 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          Enabled 0
+          m_bShowDebugShapesInWorkbench 0
+          m_bExcludeFromDynamicDespawn 1
+          m_Waypoint SCR_ScenarioFrameworkWaypointPatrol "{687150CA4794BCA9}" {
+          }
+         }
+        }
+        coords 544.5 -23.435 434.912
+        angles 0 104.637 0
+       }
+       SlotWaypoint68 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_bShowDebugShapesInWorkbench 0
+          m_bExcludeFromDynamicDespawn 1
+          m_Waypoint SCR_ScenarioFrameworkWaypointPatrol "{687150CA5C17B729}" {
+          }
+         }
+        }
+        coords 1027.095 -18.63 64.009
+        angles 0 120.174 0
+       }
+       SlotWaypoint70 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          Enabled 0
+          m_bShowDebugShapesInWorkbench 0
+          m_bExcludeFromDynamicDespawn 1
+          m_Waypoint SCR_ScenarioFrameworkWaypointPatrol "{687150CA52E8F3C9}" {
+          }
+         }
+        }
+        coords 660.777 15.883 -189.759
+        angles 0 -35.234 0
+       }
+       SlotWaypoint71 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_bShowDebugShapesInWorkbench 0
+          m_bExcludeFromDynamicDespawn 1
+          m_Waypoint SCR_ScenarioFrameworkWaypointPatrol "{687150C0D7ADBE79}" {
+          }
+         }
+        }
+        coords 347.119 14.129 20.158
+        angles 0 -69.472 0
+       }
+       SlotWaypoint69 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          Enabled 0
+          m_bShowDebugShapesInWorkbench 0
+          m_bExcludeFromDynamicDespawn 1
+         }
+        }
+        coords 859.713 26.436 -254.192
+        angles 0 -93.238 0
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+ Airfield_A1 {
+  components {
+   SCR_ScenarioFrameworkArea "{59E8CDC50969206E}" {
+    m_eActivationConditionLogic OR
+    m_iDynamicDespawnRange 650
+    m_bExcludeFromDynamicDespawn 1
+   }
+  }
+  coords 1197.266 38.785 2678.232
+  angles 0 74.505 0
+  {
+   $grp GenericEntity : "{5F9FFF4BF027B3A3}Prefabs/Systems/ScenarioFramework/Components/Layer.et" {
+    USSR_V1 {
+     components {
+      SCR_ScenarioFrameworkLayerBase "{5A2283EA2A0B4B14}" {
+       m_eActivationConditionLogic OR
+       m_bExcludeFromDynamicDespawn 1
+      }
+     }
+     coords 0 0 0
+     {
+      GenericEntity SlotAI1 : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
+       components {
+        SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+         m_sFactionKey "USSR"
+         m_bShowDebugShapesInWorkbench 0
+         m_aActivationActions {
+          SCR_ScenarioFrameworkActionAI "{68864D715727CC4F}" {
+           m_aAIActions {
+            SCR_ScenarioFrameworkAIActionDisableLOD "{68864D716CA1EE5B}" {
+            }
+           }
+          }
+         }
+         m_bRandomizePerFaction 1
+         m_eEntityCatalogType GROUP
+         m_aIncludedEditableEntityLabels {
+          GROUPSIZE_MEDIUM
+          GROUPSIZE_LARGE
+          GROUPTYPE_INFANTRY
+         }
+         m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{687E3EE86C11A36F}" {
+          m_aLayerName {
+           "SlotWaypoint62"
+           "SlotWaypoint01"
+          }
+         }
+        }
+       }
+       coords 80.717 -0.77 -25.727
+       angles 0 -118.05 0
+      }
+      GenericEntity Slot77 : "{AA01691FDC4E9167}Prefabs/Systems/ScenarioFramework/Components/Slot.et" {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_bShowDebugShapesInWorkbench 0
+         m_aActivationActions {
+          SCR_ScenarioFrameworkActionSetVehicleCruiseSpeed "{687E3EEA8B6596BC}" {
+           m_fMaxCruiseSpeed 20
+          }
+          SCR_ScenarioFrameworkActionSetFuelConsumption "{687E3EEA81A90D5A}" {
+           m_fFuelConsumption 0
+           m_fFuelConsumptionIdle 0
+          }
+         }
+         m_bExcludeFromDynamicDespawn 1
+         m_sObjectToSpawn "{16C1F16C9B053801}Prefabs/Vehicles/Wheeled/Ural4320/Ural4320_transport.et"
+        }
+       }
+       coords 0 0.124 -16.015
+      }
+      GenericEntity SlotWaypoint62 : "{EBD91177954E8236}Prefabs/Systems/ScenarioFramework/Components/SlotWaypoint.et" {
+       components {
+        SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+         m_bShowDebugShapesInWorkbench 0
+         m_bExcludeFromDynamicDespawn 1
+         m_Waypoint SCR_ScenarioFrameworkWaypointGetInNearest "{687E3EE8B1B433C2}" {
+         }
+        }
+       }
+       coords -4.264 0.169 -15.719
+      }
+     }
+    }
+    USSR_WPS1 {
+     components {
+      SCR_ScenarioFrameworkLayerBase "{5A2283EA2A0B4B14}" {
+       m_bExcludeFromDynamicDespawn 1
+      }
+     }
+     coords -72.3 -0.191 72.899
+     angles 0 -74.505 0
+     {
+      $grp GenericEntity : "{EBD91177954E8236}Prefabs/Systems/ScenarioFramework/Components/SlotWaypoint.et" {
+       SlotWaypoint01 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_bExcludeFromDynamicDespawn 1
+          m_Waypoint SCR_ScenarioFrameworkWaypointCycle "{687E3EEFF2640E68}" {
+          }
+         }
+        }
+        coords -95.998 -0.595 53.524
+        angles 0 74.505 0
+       }
+       SlotWaypoint02 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_bExcludeFromDynamicDespawn 1
+          m_Waypoint SCR_ScenarioFrameworkWaypointPatrol "{687150C0D7ADBE79}" {
+          }
+         }
+        }
+        coords -267.233 0.417 19.442
+        angles 0 74.505 0
+       }
+       SlotWaypoint04 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_bExcludeFromDynamicDespawn 1
+          m_Waypoint SCR_ScenarioFrameworkWaypointPatrol "{687150C0D7ADBE79}" {
+          }
+         }
+        }
+        coords -649.668 0.406 -121.418
+       }
+       SlotWaypoint05 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_bExcludeFromDynamicDespawn 1
+          m_Waypoint SCR_ScenarioFrameworkWaypointPatrol "{687150C0D7ADBE79}" {
+          }
+         }
+        }
+        coords -644.045 0.405 -217.034
+       }
+       SlotWaypoint06 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          Enabled 0
+          m_bExcludeFromDynamicDespawn 1
+          m_Waypoint SCR_ScenarioFrameworkWaypointPatrol "{687150C0D7ADBE79}" {
+          }
+         }
+        }
+        coords -340.612 0.405 -133.417
+       }
+       SlotWaypoint07 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_bExcludeFromDynamicDespawn 1
+          m_Waypoint SCR_ScenarioFrameworkWaypointPatrol "{687150C0D7ADBE79}" {
+          }
+         }
+        }
+        coords 53.067 0.405 -672.986
+       }
+       SlotWaypoint08 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_bExcludeFromDynamicDespawn 1
+          m_Waypoint SCR_ScenarioFrameworkWaypointPatrol "{687150C0D7ADBE79}" {
+          }
+         }
+        }
+        coords 133.507 0.418 -615.807
+       }
+       SlotWaypoint09 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_bExcludeFromDynamicDespawn 1
+          m_Waypoint SCR_ScenarioFrameworkWaypointPatrol "{687150C0D7ADBE79}" {
+          }
+         }
+        }
+        coords -20.513 0.405 -378.134
+       }
+       SlotWaypoint10 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          Enabled 0
+          m_bExcludeFromDynamicDespawn 1
+          m_Waypoint SCR_ScenarioFrameworkWaypointPatrol "{687150C0D7ADBE79}" {
+          }
+         }
+        }
+        coords -135.279 0.405 -416.489
+       }
+       SlotWaypoint11 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          Enabled 0
+          m_bExcludeFromDynamicDespawn 1
+          m_Waypoint SCR_ScenarioFrameworkWaypointPatrol "{687150C0D7ADBE79}" {
+          }
+         }
+        }
+        coords -301.302 0.405 -120.506
+       }
+       SlotWaypoint03 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_bExcludeFromDynamicDespawn 1
+          m_Waypoint SCR_ScenarioFrameworkWaypointPatrol "{687150CA52E8F3C9}" {
+          }
+         }
+        }
+        coords -344.301 0.42 96.609
+        angles 0 74.505 0
+       }
+       SlotWaypoint12 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          Enabled 0
+          m_bExcludeFromDynamicDespawn 1
+          m_Waypoint SCR_ScenarioFrameworkWaypointPatrol "{687150CAA67FDD15}" {
+          }
+         }
+        }
+        coords -59.391 0.405 -73.367
+        angles 0 74.505 0
+       }
+       SlotWaypoint13 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_bExcludeFromDynamicDespawn 1
+          m_Waypoint SCR_ScenarioFrameworkWaypointPatrol "{687150CABDAD0E38}" {
+          }
+         }
+        }
+        coords -34.814 -1.407 -133.931
+        angles 0 74.505 0
+       }
+       SlotWaypoint14 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_bExcludeFromDynamicDespawn 1
+          m_Waypoint SCR_ScenarioFrameworkWaypointPatrol "{687150CAB138AD12}" {
+          }
+         }
+        }
+        coords 285.648 -0.063 -48.049
+        angles 0 74.505 0
+       }
+       SlotWaypoint15 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          Enabled 0
+          m_bExcludeFromDynamicDespawn 1
+          m_Waypoint SCR_ScenarioFrameworkWaypointPatrol "{687150CA49692036}" {
+          }
+         }
+        }
+        coords 271.44 0.405 28.469
+        angles 0 74.505 0
+       }
+       SlotWaypoint16 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_bExcludeFromDynamicDespawn 1
+          m_Waypoint SCR_ScenarioFrameworkWaypointPatrol "{687150CA4FB304CA}" {
+          }
+         }
+        }
+        coords 508.131 0.416 103.923
+        angles 0 74.505 0
+       }
+       SlotWaypoint17 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_bExcludeFromDynamicDespawn 1
+          m_Waypoint SCR_ScenarioFrameworkWaypointPatrol "{687150CA4380DC34}" {
+          }
+         }
+        }
+        coords 476.669 0.42 166.217
+        angles 0 74.505 0
+       }
+       SlotWaypoint18 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          Enabled 0
+          m_bExcludeFromDynamicDespawn 1
+          m_Waypoint SCR_ScenarioFrameworkWaypointPatrol "{687150CA4794BCA9}" {
+          }
+         }
+        }
+        coords 249.637 -0.595 117.115
+        angles 0 74.505 0
+       }
+       SlotWaypoint19 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          Enabled 0
+          m_bExcludeFromDynamicDespawn 1
+          m_Waypoint SCR_ScenarioFrameworkWaypointPatrol "{687150CA5C17B729}" {
+          }
+         }
+        }
+        coords 55.048 -0.875 91.292
+        angles 0 74.505 0
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+ Randoms01 {
+  components {
+   SCR_ScenarioFrameworkArea "{59E8CDC50969206E}" {
+    m_SpawnChildren RANDOM_MULTIPLE
+    m_iRandomPercent 40
+    m_bDynamicDespawn 1
+   }
+  }
+  coords 1128.411 38.834 2765.399
+  {
+   GenericEntity Layer20 : "{5F9FFF4BF027B3A3}Prefabs/Systems/ScenarioFramework/Components/Layer.et" {
+    components {
+     SCR_ScenarioFrameworkLayerBase "{5A2283EA2A0B4B14}" {
+      m_SpawnChildren RANDOM_MULTIPLE
+      m_iRandomPercent 40
+      m_bDynamicDespawn 1
+      m_iDynamicDespawnRange 500
+     }
+    }
+    coords 0 0 0
+    {
+     $grp GenericEntity : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
+      SlotAI11 {
+       components {
+        SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+         m_sFactionKey "USSR"
+         m_iRandomPercent 60
+         m_bShowDebugShapesInWorkbench 0
+         m_bDynamicDespawn 1
+         m_iDynamicDespawnRange 500
+         m_bRandomizePerFaction 1
+         m_eEntityCatalogType GROUP
+         m_aExcludedEditableEntityLabels {
+          GROUPSIZE_MEDIUM
+         }
+         m_sWPToSpawn "{4ECD14650D82F5CA}Prefabs/AI/Waypoints/AIWaypoint_Loiter_CO.et"
+        }
+       }
+       coords 228.481 -12.558 444.97
+       angles 0 -37.452 0
+      }
+      SlotAI17 {
+       components {
+        SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+         m_sFactionKey "USSR"
+         m_iRandomPercent 60
+         m_bShowDebugShapesInWorkbench 0
+         m_bDynamicDespawn 1
+         m_iDynamicDespawnRange 500
+         m_bRandomizePerFaction 1
+         m_eEntityCatalogType GROUP
+         m_aExcludedEditableEntityLabels {
+          GROUPSIZE_MEDIUM
+         }
+         m_sWPToSpawn "{4ECD14650D82F5CA}Prefabs/AI/Waypoints/AIWaypoint_Loiter_CO.et"
+        }
+       }
+       coords -32.752 -0.336 209.076
+       angles 0 -56.029 0
+      }
+      SlotAI84 {
+       components {
+        SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+         m_sFactionKey "USSR"
+         m_iRandomPercent 60
+         m_bShowDebugShapesInWorkbench 0
+         m_bDynamicDespawn 1
+         m_iDynamicDespawnRange 500
+         m_bRandomizePerFaction 1
+         m_eEntityCatalogType GROUP
+         m_aExcludedEditableEntityLabels {
+          GROUPSIZE_MEDIUM
+         }
+         m_sWPToSpawn "{4ECD14650D82F5CA}Prefabs/AI/Waypoints/AIWaypoint_Loiter_CO.et"
+        }
+       }
+       coords -297.724 -24.934 276.046
+       angles 0 -36.951 0
+      }
+      SlotAI89 {
+       components {
+        SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+         m_sFactionKey "USSR"
+         m_iRandomPercent 60
+         m_bShowDebugShapesInWorkbench 0
+         m_bDynamicDespawn 1
+         m_iDynamicDespawnRange 500
+         m_bRandomizePerFaction 1
+         m_eEntityCatalogType GROUP
+         m_aExcludedEditableEntityLabels {
+          GROUPSIZE_MEDIUM
+         }
+         m_sWPToSpawn "{4ECD14650D82F5CA}Prefabs/AI/Waypoints/AIWaypoint_Loiter_CO.et"
+        }
+       }
+       coords -70.185 35.289 -462.073
+       angles 0 -73.694 0
+      }
+      SlotAI90 {
+       components {
+        SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+         m_sFactionKey "USSR"
+         m_iRandomPercent 60
+         m_bShowDebugShapesInWorkbench 0
+         m_bDynamicDespawn 1
+         m_iDynamicDespawnRange 500
+         m_bRandomizePerFaction 1
+         m_eEntityCatalogType GROUP
+         m_aExcludedEditableEntityLabels {
+          GROUPSIZE_MEDIUM
+         }
+         m_sWPToSpawn "{4ECD14650D82F5CA}Prefabs/AI/Waypoints/AIWaypoint_Loiter_CO.et"
+        }
+       }
+       coords -684.748 -16.52 -274.122
+       angles 0 -134.117 0
+      }
+     }
+    }
+   }
+  }
+ }
+}

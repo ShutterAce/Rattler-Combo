@@ -1,0 +1,1126 @@
+GenericEntity DMZ_1 : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Components/Area.et" {
+ coords 2036.651 45.341 2574.3
+ {
+  $grp GenericEntity : "{5F9FFF4BF027B3A3}Prefabs/Systems/ScenarioFramework/Components/Layer.et" {
+   Offensive_USSR_1 {
+    components {
+     SCR_ScenarioFrameworkLayerBase "{5A2283EA2A0B4B14}" {
+      m_sFactionKey "USSR"
+      m_eActivationType ON_TRIGGER_ACTIVATION
+     }
+    }
+    coords 0 0 0
+    {
+     $grp GenericEntity : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
+      SlotAI38 {
+       components {
+        SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+         m_sFactionKey "USSR"
+         m_bShowDebugShapesInWorkbench 0
+         m_aActivationActions {
+          SCR_ScenarioFrameworkActionAI "{695F7DEE08CB568C}" {
+           m_aAIActions {
+            SCR_ScenarioFrameworkAIActionOnThreatStateChanged "{695F7DEE0D858E07}" {
+             m_aActionsOnThreatStateChanged {
+              SCR_ScenarioFrameworkActionIncrementCounter "{695F7DEE041B78C7}" {
+               m_sCounterName "OffensiveThreatCounter_1"
+              }
+             }
+            }
+           }
+          }
+         }
+         m_bRandomizePerFaction 1
+         m_eEntityCatalogType GROUP
+         m_aIncludedEditableEntityLabels {
+          GROUPSIZE_LARGE
+          GROUPTYPE_INFANTRY
+         }
+         m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{68DB45FC828F177C}" {
+          m_aLayerName {
+           "SlotWaypoint33"
+          }
+         }
+         m_sWPToSpawn "{B3E7B8DC2BAB8ACC}Prefabs/AI/Waypoints/AIWaypoint_SearchAndDestroy.et"
+        }
+       }
+       coords 17.72 37.68 -153.861
+      }
+      SlotAI39 {
+       components {
+        SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+         m_sFactionKey "USSR"
+         m_bShowDebugShapesInWorkbench 0
+         m_aActivationActions {
+          SCR_ScenarioFrameworkActionAI "{695F7DEE08CB568C}" {
+           m_aAIActions {
+            SCR_ScenarioFrameworkAIActionOnThreatStateChanged "{695F7DEE0D858E07}" {
+             m_aActionsOnThreatStateChanged {
+              SCR_ScenarioFrameworkActionIncrementCounter "{695F7DEE041B78C7}" {
+               m_sCounterName "OffensiveThreatCounter_1"
+              }
+             }
+            }
+           }
+          }
+         }
+         m_bRandomizePerFaction 1
+         m_eEntityCatalogType GROUP
+         m_aIncludedEditableEntityLabels {
+          GROUPSIZE_LARGE
+          GROUPTYPE_INFANTRY
+         }
+         m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{68DB45FCB24B39B2}" {
+          m_aLayerName {
+           "SlotWaypoint47"
+          }
+         }
+         m_sWPToSpawn "{B3E7B8DC2BAB8ACC}Prefabs/AI/Waypoints/AIWaypoint_SearchAndDestroy.et"
+        }
+       }
+       coords 37.722 19.124 43.734
+      }
+      SlotAI40 {
+       components {
+        SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+         m_sFactionKey "USSR"
+         m_bShowDebugShapesInWorkbench 0
+         m_aActivationActions {
+          SCR_ScenarioFrameworkActionAI "{695F7DEE08CB568C}" {
+           m_aAIActions {
+            SCR_ScenarioFrameworkAIActionOnThreatStateChanged "{695F7DEE0D858E07}" {
+             m_aActionsOnThreatStateChanged {
+              SCR_ScenarioFrameworkActionIncrementCounter "{695F7DEE041B78C7}" {
+               m_sCounterName "OffensiveThreatCounter_1"
+              }
+             }
+            }
+           }
+          }
+         }
+         m_bRandomizePerFaction 1
+         m_eEntityCatalogType GROUP
+         m_aIncludedEditableEntityLabels {
+          GROUPSIZE_LARGE
+          GROUPTYPE_INFANTRY
+         }
+         m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{68DB45FCB24B39B2}" {
+          m_aLayerName {
+           "SlotWaypoint47"
+          }
+         }
+         m_sWPToSpawn "{B3E7B8DC2BAB8ACC}Prefabs/AI/Waypoints/AIWaypoint_SearchAndDestroy.et"
+        }
+       }
+       coords 210.806 23.62 263.932
+      }
+      SlotAI41 {
+       components {
+        SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+         m_sFactionKey "USSR"
+         m_bShowDebugShapesInWorkbench 0
+         m_aActivationActions {
+          SCR_ScenarioFrameworkActionAI "{695F7DEE08CB568C}" {
+           m_aAIActions {
+            SCR_ScenarioFrameworkAIActionOnThreatStateChanged "{695F7DEE0D858E07}" {
+             m_aActionsOnThreatStateChanged {
+              SCR_ScenarioFrameworkActionIncrementCounter "{695F7DEE041B78C7}" {
+               m_sCounterName "OffensiveThreatCounter_1"
+              }
+             }
+            }
+           }
+          }
+         }
+         m_bRandomizePerFaction 1
+         m_eEntityCatalogType GROUP
+         m_aIncludedEditableEntityLabels {
+          GROUPSIZE_LARGE
+          GROUPTYPE_INFANTRY
+         }
+         m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{68DB45FC828F177C}" {
+          m_aLayerName {
+           "SlotWaypoint33"
+          }
+         }
+         m_sWPToSpawn "{B3E7B8DC2BAB8ACC}Prefabs/AI/Waypoints/AIWaypoint_SearchAndDestroy.et"
+        }
+       }
+       coords -91.38 -8.258 -533.276
+      }
+      SlotAI49 {
+       components {
+        SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+         m_sFactionKey "USSR"
+         m_bShowDebugShapesInWorkbench 0
+         m_aActivationActions {
+          SCR_ScenarioFrameworkActionAI "{695F7DEE08CB568C}" {
+           m_aAIActions {
+            SCR_ScenarioFrameworkAIActionOnThreatStateChanged "{695F7DEE0D858E07}" {
+             m_aActionsOnThreatStateChanged {
+              SCR_ScenarioFrameworkActionIncrementCounter "{695F7DEE041B78C7}" {
+               m_sCounterName "OffensiveThreatCounter_1"
+              }
+             }
+            }
+           }
+          }
+         }
+         m_sObjectToSpawn "{CB58D90EA14430AD}Prefabs/Groups/OPFOR/Group_USSR_SentryTeam.et"
+         m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{69AE37AD3C978037}" {
+          m_aLayerName {
+           "SlotWaypoint33"
+          }
+         }
+         m_sWPToSpawn "{B3E7B8DC2BAB8ACC}Prefabs/AI/Waypoints/AIWaypoint_SearchAndDestroy.et"
+        }
+       }
+       coords -8.844 38.65 -258.776
+       angles 0 -126.873 0
+      }
+      SlotAI50 {
+       components {
+        SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+         m_sFactionKey "USSR"
+         m_bShowDebugShapesInWorkbench 0
+         m_aActivationActions {
+          SCR_ScenarioFrameworkActionAI "{695F7DEE08CB568C}" {
+           m_aAIActions {
+            SCR_ScenarioFrameworkAIActionOnThreatStateChanged "{695F7DEE0D858E07}" {
+             m_aActionsOnThreatStateChanged {
+              SCR_ScenarioFrameworkActionIncrementCounter "{695F7DEE041B78C7}" {
+               m_sCounterName "OffensiveThreatCounter_1"
+              }
+             }
+            }
+           }
+          }
+         }
+         m_bRandomizePerFaction 1
+         m_eEntityCatalogType GROUP
+         m_aIncludedEditableEntityLabels {
+          GROUPSIZE_MEDIUM
+         }
+         m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{69AE37AD3C978037}" {
+          m_aLayerName {
+           "SlotWaypoint33"
+          }
+         }
+         m_sWPToSpawn "{B3E7B8DC2BAB8ACC}Prefabs/AI/Waypoints/AIWaypoint_SearchAndDestroy.et"
+        }
+       }
+       coords 65.509 8.887 282.021
+      }
+      SlotAI52 {
+       components {
+        SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+         m_sFactionKey "USSR"
+         m_bShowDebugShapesInWorkbench 0
+         m_aActivationActions {
+          SCR_ScenarioFrameworkActionAI "{695F7DEE08CB568C}" {
+           m_aAIActions {
+            SCR_ScenarioFrameworkAIActionOnThreatStateChanged "{695F7DEE0D858E07}" {
+             m_aActionsOnThreatStateChanged {
+              SCR_ScenarioFrameworkActionIncrementCounter "{695F7DEE041B78C7}" {
+               m_sCounterName "OffensiveThreatCounter_1"
+              }
+             }
+            }
+           }
+          }
+         }
+         m_bRandomizePerFaction 1
+         m_eEntityCatalogType GROUP
+         m_aIncludedEditableEntityLabels {
+          GROUPSIZE_MEDIUM
+         }
+         m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{69AE37AD3C978037}" {
+          m_aLayerName {
+           "SlotWaypoint33"
+          }
+         }
+         m_sWPToSpawn "{B3E7B8DC2BAB8ACC}Prefabs/AI/Waypoints/AIWaypoint_SearchAndDestroy.et"
+        }
+       }
+       coords -2.656 46.735 -136.767
+      }
+      SlotAI96 {
+       components {
+        SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+         m_sFactionKey "USSR"
+         m_bShowDebugShapesInWorkbench 0
+         m_aActivationActions {
+          SCR_ScenarioFrameworkActionAI "{695F7DEE08CB568C}" {
+           m_aAIActions {
+            SCR_ScenarioFrameworkAIActionOnThreatStateChanged "{695F7DEE0D858E07}" {
+             m_aActionsOnThreatStateChanged {
+              SCR_ScenarioFrameworkActionIncrementCounter "{695F7DEE041B78C7}" {
+               m_sCounterName "OffensiveThreatCounter_1"
+              }
+             }
+            }
+           }
+          }
+         }
+         m_bRandomizePerFaction 1
+         m_eEntityCatalogType GROUP
+         m_aIncludedEditableEntityLabels {
+          GROUPSIZE_MEDIUM
+         }
+         m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{69AE37AD3C978037}" {
+          m_aLayerName {
+           "SlotWaypoint33"
+          }
+         }
+         m_sWPToSpawn "{B3E7B8DC2BAB8ACC}Prefabs/AI/Waypoints/AIWaypoint_SearchAndDestroy.et"
+        }
+       }
+       coords -288.109 -44.168 -724.026
+      }
+      SlotAI97 {
+       components {
+        SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+         m_sFactionKey "USSR"
+         m_bShowDebugShapesInWorkbench 0
+         m_aActivationActions {
+          SCR_ScenarioFrameworkActionAI "{695F7DEE08CB568C}" {
+           m_aAIActions {
+            SCR_ScenarioFrameworkAIActionOnThreatStateChanged "{695F7DEE0D858E07}" {
+             m_aActionsOnThreatStateChanged {
+              SCR_ScenarioFrameworkActionIncrementCounter "{695F7DEE041B78C7}" {
+               m_sCounterName "OffensiveThreatCounter_1"
+              }
+             }
+            }
+           }
+          }
+         }
+         m_bRandomizePerFaction 1
+         m_eEntityCatalogType GROUP
+         m_aIncludedEditableEntityLabels {
+          GROUPSIZE_MEDIUM
+         }
+         m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{69AE37AD3C978037}" {
+          m_aLayerName {
+           "SlotWaypoint33"
+          }
+         }
+         m_sWPToSpawn "{B3E7B8DC2BAB8ACC}Prefabs/AI/Waypoints/AIWaypoint_SearchAndDestroy.et"
+        }
+       }
+       coords -254.877 -20.423 -583.723
+      }
+      SlotAI98 {
+       components {
+        SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+         m_sFactionKey "USSR"
+         m_bShowDebugShapesInWorkbench 0
+         m_aActivationActions {
+          SCR_ScenarioFrameworkActionAI "{695F7DEE08CB568C}" {
+           m_aAIActions {
+            SCR_ScenarioFrameworkAIActionOnThreatStateChanged "{695F7DEE0D858E07}" {
+             m_aActionsOnThreatStateChanged {
+              SCR_ScenarioFrameworkActionIncrementCounter "{695F7DEE041B78C7}" {
+               m_sCounterName "OffensiveThreatCounter_1"
+              }
+             }
+            }
+           }
+          }
+         }
+         m_bRandomizePerFaction 1
+         m_eEntityCatalogType GROUP
+         m_aIncludedEditableEntityLabels {
+          GROUPSIZE_MEDIUM
+         }
+         m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{69AE37AD3C978037}" {
+          m_aLayerName {
+           "SlotWaypoint47"
+          }
+         }
+         m_sWPToSpawn "{B3E7B8DC2BAB8ACC}Prefabs/AI/Waypoints/AIWaypoint_SearchAndDestroy.et"
+        }
+       }
+       coords 127.341 -39.953 813.317
+      }
+      SlotAI99 {
+       components {
+        SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+         m_sFactionKey "USSR"
+         m_bShowDebugShapesInWorkbench 0
+         m_aActivationActions {
+          SCR_ScenarioFrameworkActionAI "{695F7DEE08CB568C}" {
+           m_aAIActions {
+            SCR_ScenarioFrameworkAIActionOnThreatStateChanged "{695F7DEE0D858E07}" {
+             m_aActionsOnThreatStateChanged {
+              SCR_ScenarioFrameworkActionIncrementCounter "{695F7DEE041B78C7}" {
+               m_sCounterName "OffensiveThreatCounter_1"
+              }
+             }
+            }
+           }
+          }
+         }
+         m_bRandomizePerFaction 1
+         m_eEntityCatalogType GROUP
+         m_aIncludedEditableEntityLabels {
+          GROUPSIZE_MEDIUM
+         }
+         m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{69AE37AD3C978037}" {
+          m_aLayerName {
+           "SlotWaypoint47"
+          }
+         }
+         m_sWPToSpawn "{B3E7B8DC2BAB8ACC}Prefabs/AI/Waypoints/AIWaypoint_SearchAndDestroy.et"
+        }
+       }
+       coords 477.704 -24.172 484.604
+      }
+     }
+    }
+   }
+   Offensive_FIA_1 {
+    components {
+     SCR_ScenarioFrameworkLayerBase "{5A2283EA2A0B4B14}" {
+      m_SpawnChildren RANDOM_MULTIPLE
+      m_sFactionKey "FIA"
+      m_iRandomPercent 67
+      m_eActivationType ON_TRIGGER_ACTIVATION
+     }
+    }
+    coords 0 0 0
+    {
+     $grp GenericEntity : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
+      SlotAI42 {
+       components {
+        SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+         m_sFactionKey "FIA"
+         m_bShowDebugShapesInWorkbench 0
+         m_aActivationActions {
+          SCR_ScenarioFrameworkActionAI "{695F7DEE08CB568C}" {
+           m_aAIActions {
+            SCR_ScenarioFrameworkAIActionOnThreatStateChanged "{695F7DEE0D858E07}" {
+             m_aActionsOnThreatStateChanged {
+              SCR_ScenarioFrameworkActionIncrementCounter "{695F7DEE041B78C7}" {
+               m_sCounterName "OffensiveThreatCounter_1"
+              }
+             }
+            }
+           }
+          }
+         }
+         m_bRandomizePerFaction 1
+         m_eEntityCatalogType GROUP
+         m_aIncludedEditableEntityLabels {
+          GROUPSIZE_LARGE
+          GROUPTYPE_INFANTRY
+         }
+         m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{68DB45FC70A9162D}" {
+          m_aLayerName {
+           "SlotWaypoint149"
+          }
+         }
+         m_sWPToSpawn "{B3E7B8DC2BAB8ACC}Prefabs/AI/Waypoints/AIWaypoint_SearchAndDestroy.et"
+        }
+       }
+       coords 32.852 21.342 -227.455
+       EOnContact ""\
+       "		/* code here */"\
+       "	"
+      }
+      SlotAI43 {
+       components {
+        SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+         m_sFactionKey "FIA"
+         m_bShowDebugShapesInWorkbench 0
+         m_aActivationActions {
+          SCR_ScenarioFrameworkActionAI "{695F7DEE08CB568C}" {
+           m_aAIActions {
+            SCR_ScenarioFrameworkAIActionOnThreatStateChanged "{695F7DEE0D858E07}" {
+             m_aActionsOnThreatStateChanged {
+              SCR_ScenarioFrameworkActionIncrementCounter "{695F7DEE041B78C7}" {
+               m_sCounterName "OffensiveThreatCounter_1"
+              }
+             }
+            }
+           }
+          }
+         }
+         m_bRandomizePerFaction 1
+         m_eEntityCatalogType GROUP
+         m_aIncludedEditableEntityLabels {
+          GROUPSIZE_LARGE
+          GROUPTYPE_INFANTRY
+         }
+         m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{68DB45FC3C3F4688}" {
+          m_aLayerName {
+           "SlotWaypoint149"
+          }
+         }
+         m_sWPToSpawn "{B3E7B8DC2BAB8ACC}Prefabs/AI/Waypoints/AIWaypoint_SearchAndDestroy.et"
+        }
+       }
+       coords 227.817 51.715 -186.005
+      }
+      SlotAI44 {
+       components {
+        SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+         m_sFactionKey "FIA"
+         m_bShowDebugShapesInWorkbench 0
+         m_aActivationActions {
+          SCR_ScenarioFrameworkActionAI "{695F7DEE08CB568C}" {
+           m_aAIActions {
+            SCR_ScenarioFrameworkAIActionOnThreatStateChanged "{695F7DEE0D858E07}" {
+             m_aActionsOnThreatStateChanged {
+              SCR_ScenarioFrameworkActionIncrementCounter "{695F7DEE041B78C7}" {
+               m_sCounterName "OffensiveThreatCounter_1"
+              }
+             }
+            }
+           }
+          }
+         }
+         m_bRandomizePerFaction 1
+         m_eEntityCatalogType GROUP
+         m_aIncludedEditableEntityLabels {
+          GROUPSIZE_LARGE
+          GROUPTYPE_INFANTRY
+         }
+         m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{68DB45FBD4ECB383}" {
+          m_aLayerName {
+           "SlotWaypoint150"
+          }
+         }
+         m_sWPToSpawn "{B3E7B8DC2BAB8ACC}Prefabs/AI/Waypoints/AIWaypoint_SearchAndDestroy.et"
+        }
+       }
+       coords 260.128 44.034 49.962
+      }
+      SlotAI45 {
+       components {
+        SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+         m_sFactionKey "FIA"
+         m_bShowDebugShapesInWorkbench 0
+         m_aActivationActions {
+          SCR_ScenarioFrameworkActionAI "{695F7DEE08CB568C}" {
+           m_aAIActions {
+            SCR_ScenarioFrameworkAIActionOnThreatStateChanged "{695F7DEE0D858E07}" {
+             m_aActionsOnThreatStateChanged {
+              SCR_ScenarioFrameworkActionIncrementCounter "{695F7DEE041B78C7}" {
+               m_sCounterName "OffensiveThreatCounter_1"
+              }
+             }
+            }
+           }
+          }
+         }
+         m_bRandomizePerFaction 1
+         m_eEntityCatalogType GROUP
+         m_aIncludedEditableEntityLabels {
+          GROUPSIZE_LARGE
+          GROUPTYPE_INFANTRY
+         }
+         m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{68DB45FBD4ECB383}" {
+          m_aLayerName {
+           "SlotWaypoint150"
+          }
+         }
+         m_sWPToSpawn "{B3E7B8DC2BAB8ACC}Prefabs/AI/Waypoints/AIWaypoint_SearchAndDestroy.et"
+        }
+       }
+       coords 330.523 44.06 133.625
+      }
+      SlotAI46 {
+       components {
+        SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+         m_sFactionKey "FIA"
+         m_bShowDebugShapesInWorkbench 0
+         m_aActivationActions {
+          SCR_ScenarioFrameworkActionAI "{695F7DEE08CB568C}" {
+           m_aAIActions {
+            SCR_ScenarioFrameworkAIActionOnThreatStateChanged "{695F7DEE0D858E07}" {
+             m_aActionsOnThreatStateChanged {
+              SCR_ScenarioFrameworkActionIncrementCounter "{695F7DEE041B78C7}" {
+               m_sCounterName "OffensiveThreatCounter_1"
+              }
+             }
+            }
+           }
+          }
+         }
+         m_bRandomizePerFaction 1
+         m_eEntityCatalogType GROUP
+         m_aIncludedEditableEntityLabels {
+          GROUPSIZE_LARGE
+          GROUPTYPE_INFANTRY
+         }
+         m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{68DB45FBF6A586F5}" {
+          m_aLayerName {
+           "SlotWaypoint151"
+          }
+         }
+         m_sWPToSpawn "{B3E7B8DC2BAB8ACC}Prefabs/AI/Waypoints/AIWaypoint_SearchAndDestroy.et"
+        }
+       }
+       coords 549.616 -1.431 450.443
+      }
+      SlotAI47 {
+       components {
+        SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+         m_bShowDebugShapesInWorkbench 0
+         m_aActivationActions {
+          SCR_ScenarioFrameworkActionAI "{695F7DEE08CB568C}" {
+           m_aAIActions {
+            SCR_ScenarioFrameworkAIActionOnThreatStateChanged "{695F7DEE0D858E07}" {
+             m_aActionsOnThreatStateChanged {
+              SCR_ScenarioFrameworkActionIncrementCounter "{695F7DEE041B78C7}" {
+               m_sCounterName "OffensiveThreatCounter_1"
+              }
+             }
+            }
+           }
+          }
+         }
+         m_sObjectToSpawn "{254F12535581E4C2}Prefabs/Characters/Factions/INDFOR/FIA/Special Units/Character_FIA_AC_Partisan.et"
+         m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{68E2060CE12FF78D}" {
+          m_aLayerName {
+           "SlotWaypoint65"
+          }
+         }
+        }
+       }
+       coords -86.564 12.36 740.449
+       angles 0 -115.25 0
+      }
+      SlotAI48 {
+       components {
+        SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+         m_bShowDebugShapesInWorkbench 0
+         m_aActivationActions {
+          SCR_ScenarioFrameworkActionAI "{695F7DEE08CB568C}" {
+           m_aAIActions {
+            SCR_ScenarioFrameworkAIActionOnThreatStateChanged "{695F7DEE0D858E07}" {
+             m_aActionsOnThreatStateChanged {
+              SCR_ScenarioFrameworkActionIncrementCounter "{695F7DEE041B78C7}" {
+               m_sCounterName "OffensiveThreatCounter_1"
+              }
+             }
+            }
+           }
+          }
+         }
+         m_sObjectToSpawn "{273F0239FE94FDA5}Prefabs/Characters/Factions/INDFOR/FIA/Special Units/Character_FIA_AC_Partisan_Grenadier.et"
+         m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{68E2060CE12FF78D}" {
+          m_aLayerName {
+           "SlotWaypoint65"
+          }
+         }
+        }
+       }
+       coords -90.717 12.638 743.107
+      }
+      SlotAI51 {
+       components {
+        SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+         m_sFactionKey "FIA"
+         m_bShowDebugShapesInWorkbench 0
+         m_aActivationActions {
+          SCR_ScenarioFrameworkActionAI "{695F7DEE08CB568C}" {
+           m_aAIActions {
+            SCR_ScenarioFrameworkAIActionOnThreatStateChanged "{695F7DEE0D858E07}" {
+             m_aActionsOnThreatStateChanged {
+              SCR_ScenarioFrameworkActionIncrementCounter "{695F7DEE041B78C7}" {
+               m_sCounterName "OffensiveThreatCounter_1"
+              }
+             }
+            }
+           }
+          }
+         }
+         m_bRandomizePerFaction 1
+         m_eEntityCatalogType GROUP
+         m_aIncludedEditableEntityLabels {
+         }
+         m_aExcludedEditableEntityLabels {
+          GROUPSIZE_SMALL
+         }
+         m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{68E2060B0F0061D2}" {
+          m_aLayerName {
+           "SlotWaypoint77"
+          }
+         }
+         m_sWPToSpawn "{B3E7B8DC2BAB8ACC}Prefabs/AI/Waypoints/AIWaypoint_SearchAndDestroy.et"
+        }
+       }
+       coords -420.404 -3.147 -207.904
+      }
+      SlotAI54 {
+       components {
+        SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+         m_sFactionKey "FIA"
+         m_bShowDebugShapesInWorkbench 0
+         m_aActivationActions {
+          SCR_ScenarioFrameworkActionAI "{695F7DEE08CB568C}" {
+           m_aAIActions {
+            SCR_ScenarioFrameworkAIActionOnThreatStateChanged "{695F7DEE0D858E07}" {
+             m_aActionsOnThreatStateChanged {
+              SCR_ScenarioFrameworkActionIncrementCounter "{695F7DEE041B78C7}" {
+               m_sCounterName "OffensiveThreatCounter_1"
+              }
+             }
+            }
+           }
+          }
+         }
+         m_bRandomizePerFaction 1
+         m_eEntityCatalogType GROUP
+         m_aIncludedEditableEntityLabels {
+         }
+         m_aExcludedEditableEntityLabels {
+          GROUPSIZE_SMALL
+         }
+         m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{68E2060B0F0061D2}" {
+          m_aLayerName {
+           "SlotWaypoint77"
+          }
+         }
+         m_sWPToSpawn "{B3E7B8DC2BAB8ACC}Prefabs/AI/Waypoints/AIWaypoint_SearchAndDestroy.et"
+        }
+       }
+       coords 6.561 -32.92 -746.873
+      }
+      SlotAI93 {
+       components {
+        SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+         m_sFactionKey "USSR"
+         m_bShowDebugShapesInWorkbench 0
+         m_aActivationActions {
+          SCR_ScenarioFrameworkActionAI "{695F7DEE08CB568C}" {
+           m_aAIActions {
+            SCR_ScenarioFrameworkAIActionOnThreatStateChanged "{695F7DEE0D858E07}" {
+             m_aActionsOnThreatStateChanged {
+              SCR_ScenarioFrameworkActionIncrementCounter "{695F7DEE041B78C7}" {
+               m_sCounterName "OffensiveThreatCounter_1"
+              }
+             }
+            }
+           }
+          }
+         }
+         m_bRandomizePerFaction 1
+         m_eEntityCatalogType GROUP
+         m_aIncludedEditableEntityLabels {
+          GROUPSIZE_LARGE
+          GROUPTYPE_INFANTRY
+         }
+         m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{68DB45FCB24B39B2}" {
+          m_aLayerName {
+           "SlotWaypoint47"
+          }
+         }
+         m_sWPToSpawn "{B3E7B8DC2BAB8ACC}Prefabs/AI/Waypoints/AIWaypoint_SearchAndDestroy.et"
+        }
+       }
+       coords -95.741 3.648 -585.722
+      }
+     }
+     $grp GenericEntity : "{EBD91177954E8236}Prefabs/Systems/ScenarioFramework/Components/SlotWaypoint.et" {
+      SlotWaypoint149 {
+       components {
+        SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+         m_bShowDebugShapesInWorkbench 0
+        }
+       }
+       coords -661.747 -8.801 -189.928
+      }
+      SlotWaypoint150 {
+       components {
+        SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+         m_bShowDebugShapesInWorkbench 0
+        }
+       }
+       coords -695.188 -7.341 362.727
+      }
+      SlotWaypoint151 {
+       components {
+        SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+         m_bShowDebugShapesInWorkbench 0
+        }
+       }
+       coords -871.783 -44.204 742.062
+      }
+     }
+    }
+   }
+   Offensive_FIA_2 {
+    components {
+     SCR_ScenarioFrameworkLayerBase "{5A2283EA2A0B4B14}" {
+      m_SpawnChildren RANDOM_MULTIPLE
+      m_sFactionKey "FIA"
+      m_iRandomPercent 67
+      m_eActivationType ON_TRIGGER_ACTIVATION
+     }
+    }
+    {
+     $grp GenericEntity : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
+      SlotAI53 {
+       components {
+        SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+         m_sFactionKey "FIA"
+         m_bShowDebugShapesInWorkbench 0
+         m_aActivationActions {
+          SCR_ScenarioFrameworkActionAI "{695F7DEE08CB568C}" {
+           m_aAIActions {
+            SCR_ScenarioFrameworkAIActionOnThreatStateChanged "{695F7DEE0D858E07}" {
+             m_aActionsOnThreatStateChanged {
+              SCR_ScenarioFrameworkActionIncrementCounter "{695F7DEE041B78C7}" {
+               m_sCounterName "OffensiveThreatCounter_1"
+              }
+             }
+            }
+           }
+          }
+         }
+         m_bRandomizePerFaction 1
+         m_eEntityCatalogType GROUP
+         m_aIncludedEditableEntityLabels {
+          GROUPSIZE_LARGE
+          GROUPTYPE_INFANTRY
+         }
+         m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{68DB45FC70A9162D}" {
+          m_aLayerName {
+           "SlotWaypoint153"
+          }
+         }
+         m_sWPToSpawn "{B3E7B8DC2BAB8ACC}Prefabs/AI/Waypoints/AIWaypoint_SearchAndDestroy.et"
+        }
+       }
+       coords 185.593 57.817 -342.899
+      }
+      SlotAI55 {
+       components {
+        SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+         m_sFactionKey "FIA"
+         m_bShowDebugShapesInWorkbench 0
+         m_aActivationActions {
+          SCR_ScenarioFrameworkActionAI "{695F7DEE08CB568C}" {
+           m_aAIActions {
+            SCR_ScenarioFrameworkAIActionOnThreatStateChanged "{695F7DEE0D858E07}" {
+             m_aActionsOnThreatStateChanged {
+              SCR_ScenarioFrameworkActionIncrementCounter "{695F7DEE041B78C7}" {
+               m_sCounterName "OffensiveThreatCounter_1"
+              }
+             }
+            }
+           }
+          }
+         }
+         m_bRandomizePerFaction 1
+         m_eEntityCatalogType GROUP
+         m_aIncludedEditableEntityLabels {
+          GROUPSIZE_LARGE
+          GROUPTYPE_INFANTRY
+         }
+         m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{68DB45FC3C3F4688}" {
+          m_aLayerName {
+           "SlotWaypoint153"
+          }
+         }
+         m_sWPToSpawn "{B3E7B8DC2BAB8ACC}Prefabs/AI/Waypoints/AIWaypoint_SearchAndDestroy.et"
+        }
+       }
+       coords 347.443 50.44 -49.276
+      }
+      SlotAI56 {
+       components {
+        SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+         m_sFactionKey "FIA"
+         m_bShowDebugShapesInWorkbench 0
+         m_aActivationActions {
+          SCR_ScenarioFrameworkActionAI "{695F7DEE08CB568C}" {
+           m_aAIActions {
+            SCR_ScenarioFrameworkAIActionOnThreatStateChanged "{695F7DEE0D858E07}" {
+             m_aActionsOnThreatStateChanged {
+              SCR_ScenarioFrameworkActionIncrementCounter "{695F7DEE041B78C7}" {
+               m_sCounterName "OffensiveThreatCounter_1"
+              }
+             }
+            }
+           }
+          }
+         }
+         m_bRandomizePerFaction 1
+         m_eEntityCatalogType GROUP
+         m_aIncludedEditableEntityLabels {
+          GROUPSIZE_LARGE
+          GROUPTYPE_INFANTRY
+         }
+         m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{68DB45FBD4ECB383}" {
+          m_aLayerName {
+           "SlotWaypoint154"
+          }
+         }
+         m_sWPToSpawn "{B3E7B8DC2BAB8ACC}Prefabs/AI/Waypoints/AIWaypoint_SearchAndDestroy.et"
+        }
+       }
+       coords 208.624 10.06 262.457
+      }
+      SlotAI57 {
+       components {
+        SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+         m_sFactionKey "FIA"
+         m_bShowDebugShapesInWorkbench 0
+         m_aActivationActions {
+          SCR_ScenarioFrameworkActionAI "{695F7DEE08CB568C}" {
+           m_aAIActions {
+            SCR_ScenarioFrameworkAIActionOnThreatStateChanged "{695F7DEE0D858E07}" {
+             m_aActionsOnThreatStateChanged {
+              SCR_ScenarioFrameworkActionIncrementCounter "{695F7DEE041B78C7}" {
+               m_sCounterName "OffensiveThreatCounter_1"
+              }
+             }
+            }
+           }
+          }
+         }
+         m_bRandomizePerFaction 1
+         m_eEntityCatalogType GROUP
+         m_aIncludedEditableEntityLabels {
+          GROUPSIZE_LARGE
+          GROUPTYPE_INFANTRY
+         }
+         m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{68DB45FBD4ECB383}" {
+          m_aLayerName {
+           "SlotWaypoint154"
+          }
+         }
+         m_sWPToSpawn "{B3E7B8DC2BAB8ACC}Prefabs/AI/Waypoints/AIWaypoint_SearchAndDestroy.et"
+        }
+       }
+       coords 449.684 35.784 223.767
+      }
+      SlotAI58 {
+       components {
+        SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+         m_sFactionKey "FIA"
+         m_bShowDebugShapesInWorkbench 0
+         m_aActivationActions {
+          SCR_ScenarioFrameworkActionAI "{695F7DEE08CB568C}" {
+           m_aAIActions {
+            SCR_ScenarioFrameworkAIActionOnThreatStateChanged "{695F7DEE0D858E07}" {
+             m_aActionsOnThreatStateChanged {
+              SCR_ScenarioFrameworkActionIncrementCounter "{695F7DEE041B78C7}" {
+               m_sCounterName "OffensiveThreatCounter_1"
+              }
+             }
+            }
+           }
+          }
+         }
+         m_bRandomizePerFaction 1
+         m_eEntityCatalogType GROUP
+         m_aIncludedEditableEntityLabels {
+          GROUPSIZE_LARGE
+          GROUPTYPE_INFANTRY
+         }
+         m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{68DB45FBF6A586F5}" {
+          m_aLayerName {
+           "SlotWaypoint154"
+          }
+         }
+         m_sWPToSpawn "{B3E7B8DC2BAB8ACC}Prefabs/AI/Waypoints/AIWaypoint_SearchAndDestroy.et"
+        }
+       }
+       coords 662.187 -29.979 629.207
+      }
+      SlotAI59 {
+       components {
+        SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+         m_bShowDebugShapesInWorkbench 0
+         m_aActivationActions {
+          SCR_ScenarioFrameworkActionAI "{695F7DEE08CB568C}" {
+           m_aAIActions {
+            SCR_ScenarioFrameworkAIActionOnThreatStateChanged "{695F7DEE0D858E07}" {
+             m_aActionsOnThreatStateChanged {
+              SCR_ScenarioFrameworkActionIncrementCounter "{695F7DEE041B78C7}" {
+               m_sCounterName "OffensiveThreatCounter_1"
+              }
+             }
+            }
+           }
+          }
+         }
+         m_sObjectToSpawn "{254F12535581E4C2}Prefabs/Characters/Factions/INDFOR/FIA/Special Units/Character_FIA_AC_Partisan.et"
+         m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{68E2060CE12FF78D}" {
+          m_aLayerName {
+           "SlotWaypoint155"
+          }
+         }
+        }
+       }
+       coords 0.596 8.737 690.735
+       angles 0 -115.25 0
+      }
+      SlotAI60 {
+       components {
+        SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+         m_bShowDebugShapesInWorkbench 0
+         m_aActivationActions {
+          SCR_ScenarioFrameworkActionAI "{695F7DEE08CB568C}" {
+           m_aAIActions {
+            SCR_ScenarioFrameworkAIActionOnThreatStateChanged "{695F7DEE0D858E07}" {
+             m_aActionsOnThreatStateChanged {
+              SCR_ScenarioFrameworkActionIncrementCounter "{695F7DEE041B78C7}" {
+               m_sCounterName "OffensiveThreatCounter_1"
+              }
+             }
+            }
+           }
+          }
+         }
+         m_sObjectToSpawn "{273F0239FE94FDA5}Prefabs/Characters/Factions/INDFOR/FIA/Special Units/Character_FIA_AC_Partisan_Grenadier.et"
+         m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{68E2060CE12FF78D}" {
+          m_aLayerName {
+           "SlotWaypoint155"
+          }
+         }
+        }
+       }
+       coords -188.088 7.859 688.9
+      }
+      SlotAI61 {
+       components {
+        SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+         m_sFactionKey "FIA"
+         m_bShowDebugShapesInWorkbench 0
+         m_aActivationActions {
+          SCR_ScenarioFrameworkActionAI "{695F7DEE08CB568C}" {
+           m_aAIActions {
+            SCR_ScenarioFrameworkAIActionOnThreatStateChanged "{695F7DEE0D858E07}" {
+             m_aActionsOnThreatStateChanged {
+              SCR_ScenarioFrameworkActionIncrementCounter "{695F7DEE041B78C7}" {
+               m_sCounterName "OffensiveThreatCounter_1"
+              }
+             }
+            }
+           }
+          }
+         }
+         m_bRandomizePerFaction 1
+         m_eEntityCatalogType GROUP
+         m_aIncludedEditableEntityLabels {
+         }
+         m_aExcludedEditableEntityLabels {
+          GROUPSIZE_SMALL
+         }
+         m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{68E2060B0F0061D2}" {
+          m_aLayerName {
+           "SlotWaypoint155"
+          }
+         }
+         m_sWPToSpawn "{B3E7B8DC2BAB8ACC}Prefabs/AI/Waypoints/AIWaypoint_SearchAndDestroy.et"
+        }
+       }
+       coords -71.078 -37.357 -743.311
+      }
+      SlotAI62 {
+       components {
+        SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+         m_sFactionKey "FIA"
+         m_bShowDebugShapesInWorkbench 0
+         m_aActivationActions {
+          SCR_ScenarioFrameworkActionAI "{695F7DEE08CB568C}" {
+           m_aAIActions {
+            SCR_ScenarioFrameworkAIActionOnThreatStateChanged "{695F7DEE0D858E07}" {
+             m_aActionsOnThreatStateChanged {
+              SCR_ScenarioFrameworkActionIncrementCounter "{695F7DEE041B78C7}" {
+               m_sCounterName "OffensiveThreatCounter_1"
+              }
+             }
+            }
+           }
+          }
+         }
+         m_bRandomizePerFaction 1
+         m_eEntityCatalogType GROUP
+         m_aIncludedEditableEntityLabels {
+         }
+         m_aExcludedEditableEntityLabels {
+          GROUPSIZE_SMALL
+         }
+         m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{68E2060B0F0061D2}" {
+          m_aLayerName {
+           "SlotWaypoint155"
+          }
+         }
+         m_sWPToSpawn "{B3E7B8DC2BAB8ACC}Prefabs/AI/Waypoints/AIWaypoint_SearchAndDestroy.et"
+        }
+       }
+       coords 4.36 -8.078 -631.721
+      }
+      SlotAI94 {
+       components {
+        SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+         m_sFactionKey "USSR"
+         m_bShowDebugShapesInWorkbench 0
+         m_aActivationActions {
+          SCR_ScenarioFrameworkActionAI "{695F7DEE08CB568C}" {
+           m_aAIActions {
+            SCR_ScenarioFrameworkAIActionOnThreatStateChanged "{695F7DEE0D858E07}" {
+             m_aActionsOnThreatStateChanged {
+              SCR_ScenarioFrameworkActionIncrementCounter "{695F7DEE041B78C7}" {
+               m_sCounterName "OffensiveThreatCounter_1"
+              }
+             }
+            }
+           }
+          }
+         }
+         m_bRandomizePerFaction 1
+         m_eEntityCatalogType GROUP
+         m_aIncludedEditableEntityLabels {
+          GROUPSIZE_LARGE
+          GROUPTYPE_INFANTRY
+         }
+         m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{68DB45FCB24B39B2}" {
+          m_aLayerName {
+           "SlotWaypoint47"
+          }
+         }
+         m_sWPToSpawn "{B3E7B8DC2BAB8ACC}Prefabs/AI/Waypoints/AIWaypoint_SearchAndDestroy.et"
+        }
+       }
+       coords -132.091 3.7 58.958
+      }
+     }
+     $grp GenericEntity : "{EBD91177954E8236}Prefabs/Systems/ScenarioFramework/Components/SlotWaypoint.et" {
+      SlotWaypoint153 {
+       components {
+        SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+         m_bShowDebugShapesInWorkbench 0
+        }
+       }
+       coords -661.747 -8.801 -189.928
+      }
+      SlotWaypoint154 {
+       components {
+        SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+         m_bShowDebugShapesInWorkbench 0
+        }
+       }
+       coords -695.188 -7.341 362.727
+      }
+      SlotWaypoint155 {
+       components {
+        SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+         m_bShowDebugShapesInWorkbench 0
+        }
+       }
+       coords -871.783 -44.204 742.062
+      }
+     }
+    }
+   }
+  }
+ }
+}

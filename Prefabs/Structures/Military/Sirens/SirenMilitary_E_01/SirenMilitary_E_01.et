@@ -1,0 +1,41 @@
+StaticModelEntity : "{50C18F1B8EC49EEA}Prefabs/Structures/Military/Sirens/SirenMilitary_E_01/SirenMilitary_E_01_base.et" {
+ ID "56ACD1C4DB91DB10"
+ components {
+  MeshObject "{56ACD1C4DC78C87B}" {
+   Object "{0307143088DCC5AE}Assets/Structures/Military/Sirens/SirenMilitary_E_01/SirenMilitary_E_01.xob"
+  }
+  SCR_DestructionMultiPhaseComponent "{5A5E745B63F5B27D}" {
+   m_fBaseHealth 4500
+   m_DestroySpawnObjects {
+    SCR_DebrisSpawnable "{5A5E745B4854BFFE}" {
+     m_ModelPrefabs {
+      "{B561A5CCC1545B88}Assets/Structures/Military/Sirens/SirenMilitary_E_01/Dst/SirenMilitary_E_01_DST_02.xob" "{C26BCD4435F6B4F8}Assets/Structures/Military/Sirens/SirenMilitary_E_01/Dst/SirenMilitary_E_01_DST_03.xob" "{C5AC371553700E3B}Assets/Structures/Military/Sirens/SirenMilitary_E_01/Dst/SirenMilitary_E_01_DST_04.xob" "{B2A65F9DA7D2E14B}Assets/Structures/Military/Sirens/SirenMilitary_E_01/Dst/SirenMilitary_E_01_DST_05.xob"
+     }
+     m_fMass 15
+     m_fMaxDamageToSpeedMultiplier 1
+     m_fRandomVelocityAngular 60
+    }
+    SCR_ParticleSpawnable "{5A5E745B47CBF50E}" {
+     m_vOffsetPosition 0 5 0
+     m_Particle "{66DAEB775AA8CA4C}Particles/Props/Dest_Prop_Metal_Medium.ptc"
+     m_bAtCenter 0
+     m_bDirectional 0
+    }
+    SCR_ParticleSpawnable "{6A270B8B76A95033}" {
+     m_vOffsetPosition 0 0.913 0
+     m_Particle "{33A69D10CE4AFE4F}Particles/Props/Dest_PipeRailing.ptc"
+     m_bAtCenter 0
+     m_bDirectional 0
+    }
+   }
+   m_bDeleteAfterFinalPhase 0
+   m_aDamagePhases {
+    SCR_DamagePhaseData "{6A270B8B76A95027}" {
+     m_fPhaseHealth 1
+     m_PhaseModel "{2C7F1C55DCB36A18}Assets/Structures/Military/Sirens/SirenMilitary_E_01/Dst/SirenMilitary_E_01_DST_01.xob"
+    }
+   }
+   m_eMaterialSoundType BREAK_METAL
+  }
+ }
+}

@@ -1,0 +1,61 @@
+$grp SCR_ScenarioFrameworkLogicCounter : "{6C1792C71DCAFD55}Prefabs/Systems/ScenarioFramework/Components/Logic/LogicCounter.et" {
+ CivKillCounter_1 {
+  coords 3078.406 20.452 2637.575
+  m_aActions {
+   SCR_ScenarioFrameworkActionEndMission "{694872355DC5A589}" {
+    m_bOverrideGameOverType 1
+    m_eOverriddenGameOverType LOOSE
+   }
+  }
+  m_iCountTo 4
+  m_aOnIncreaseActions {
+   SCR_ScenarioFrameworkActionShowPopupNotification "{695D40F2E428F2C0}" {
+    m_sTitle "Civilian Casualtiies Reported"
+    m_sText "Be Advised: Excess civilian casualties will scrub this mission."
+   }
+  }
+ }
+ OffensiveThreatCounter_1 {
+  coords 2036.651 45.341 2574.3
+  m_aActions {
+   SCR_ScenarioFrameworkActionEndMission "{695D40FB53479AF6}" {
+    m_bOverrideGameOverType 1
+    m_eOverriddenGameOverType VICTORY
+   }
+   SCR_ScenarioFrameworkActionShowPopupNotification "{69630C5F802AF571}" {
+    m_sTitle "Strategic Objectives Completed"
+    m_sText "Proceed to EXFIL"
+   }
+  }
+  m_iCountTo 5
+ }
+ KillTaskCounter_1 {
+  coords 2000 50.382 2000
+  m_aActions {
+   SCR_ScenarioFrameworkActionShowPopupNotification "{69605451511C43EB}" {
+    m_sTitle "Primary Objectives Completed"
+    m_sText "You have completed all primary objectives. Proceed to EXFIL."
+   }
+   SCR_ScenarioFrameworkActionEndMission "{69613059D5D07B2F}" {
+    m_bOverrideGameOverType 1
+    m_eOverriddenGameOverType VICTORY
+   }
+  }
+  m_iCountTo 3
+ }
+ ClearTaskCounter_1 {
+  coords 2074.521 89.122 2274.912
+  m_bDebug 1
+  m_iCountTo 9
+ }
+ DestroyTaskCounter_1 {
+  coords 2074.521 89.122 2274.912
+  m_bDebug 1
+  m_iCountTo 9
+ }
+ DestroyTaskCounter_2 {
+  coords 2074.521 89.122 2274.912
+  m_bDebug 1
+  m_iCountTo 9
+ }
+}

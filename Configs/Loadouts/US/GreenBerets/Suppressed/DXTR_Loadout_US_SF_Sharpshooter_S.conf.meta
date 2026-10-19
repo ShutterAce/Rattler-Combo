@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{F8A39D94C3EAAC78}Configs/Loadouts/US/GreenBerets/Suppressed/Loadout_US_SF_Sharpshooter_S_DXTR.conf"
+ Configurations {
+  CONFResourceClass PC {
+  }
+  CONFResourceClass XBOX_ONE : PC {
+  }
+  CONFResourceClass XBOX_SERIES : PC {
+  }
+  CONFResourceClass PS4 : PC {
+  }
+  CONFResourceClass PS5 : PC {
+  }
+  CONFResourceClass HEADLESS : PC {
+  }
+ }
+}

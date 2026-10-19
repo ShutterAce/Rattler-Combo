@@ -1,0 +1,1885 @@
+$grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Components/Area.et" {
+ CIV_A1 {
+  components {
+   SCR_ScenarioFrameworkArea "{59E8CDC50969206E}" {
+    m_bDynamicDespawn 1
+    m_iDynamicDespawnRange 1200
+   }
+  }
+  coords 3078.406 20.452 2637.575
+  {
+   $grp GenericEntity : "{5F9FFF4BF027B3A3}Prefabs/Systems/ScenarioFramework/Components/Layer.et" {
+    Beauregard_1 {
+     components {
+      SCR_ScenarioFrameworkLayerBase "{5A2283EA2A0B4B14}" {
+       m_bDynamicDespawn 1
+      }
+     }
+     coords 0 0 0
+     {
+      $grp GenericEntity : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
+       CIV_AI_CHAR_B4 {
+        components {
+         SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+          m_bShowDebugShapesInWorkbench 0
+          m_aActivationConditions {
+           SCR_ScenarioFrameworkTimeSpecificCondition "{69037EACAEC05F63}" {
+            m_iHours 10
+            m_eComparisonOperator GREATER_OR_EQUAL
+           }
+          }
+          m_aActivationActions {
+           SCR_ScenarioFrameworkActionAI "{694A60E3E18CF79E}" {
+            m_aAIActions {
+             SCR_ScenarioFrameworkAIActionDisableLOD "{68864D76EB9E8FB4}" {
+             }
+            }
+           }
+          }
+          m_bDynamicDespawn 1
+          m_iDynamicDespawnRange 200
+          m_bExcludeFromDynamicDespawn 1
+          m_aPlugins {
+           SCR_ScenarioFrameworkPluginOnDestroyEvent "{695D40EBAA05536B}" {
+            m_aActionsOnDestroy {
+             SCR_ScenarioFrameworkActionIncrementCounter "{695D40EBA13DECC4}" {
+              m_sCounterName "CivKillCounter_1"
+             }
+            }
+           }
+          }
+          m_sObjectToSpawn "{B3AB6D12D247DDB5}Prefabs/Characters/Factions/CIV/Businessman/Character_CIV_Businessman_Randomized.et"
+          m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{68CF0AC1A19A28C1}" {
+           m_aLayerName {
+            "SlotWaypoint63"
+            "SlotWaypoint64"
+            "SlotWaypoint95"
+            "SlotWaypoint97"
+            "SlotWaypoint63"
+           }
+          }
+          m_sWPToSpawn "{750A8D1695BD6998}Prefabs/AI/Waypoints/AIWaypoint_Move.et"
+         }
+        }
+        coords 33.859 -4.452 103.45
+        angles 0 32.459 0
+       }
+       CIV_AI_CHAR_B5 {
+        components {
+         SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+          m_bShowDebugShapesInWorkbench 0
+          m_aActivationConditions {
+           SCR_ScenarioFrameworkTimeSpecificCondition "{69037EACAEC05F63}" {
+            m_iHours 10
+            m_eComparisonOperator GREATER_OR_EQUAL
+           }
+          }
+          m_aActivationActions {
+           SCR_ScenarioFrameworkActionAI "{694A60E3E18CF79E}" {
+            m_aAIActions {
+             SCR_ScenarioFrameworkAIActionDisableLOD "{68864D76EB9E8FB4}" {
+             }
+            }
+           }
+          }
+          m_bDynamicDespawn 1
+          m_iDynamicDespawnRange 200
+          m_bExcludeFromDynamicDespawn 1
+          m_aPlugins {
+           SCR_ScenarioFrameworkPluginOnDestroyEvent "{695D40EBAA05536B}" {
+            m_aActionsOnDestroy {
+             SCR_ScenarioFrameworkActionIncrementCounter "{695D40EBA13DECC4}" {
+              m_sCounterName "CivKillCounter_1"
+             }
+            }
+           }
+          }
+          m_sObjectToSpawn "{B3AB6D12D247DDB5}Prefabs/Characters/Factions/CIV/Businessman/Character_CIV_Businessman_Randomized.et"
+          m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{68CF0AC1A19A28C1}" {
+           m_aLayerName {
+            "SlotWaypoint63"
+            "SlotWaypoint64"
+            "SlotWaypoint95"
+            "SlotWaypoint96"
+            "SlotWaypoint143"
+           }
+          }
+          m_sWPToSpawn "{750A8D1695BD6998}Prefabs/AI/Waypoints/AIWaypoint_Move.et"
+         }
+        }
+        coords 57.299 -8.783 125.902
+        angles 0 32.459 0
+       }
+       CIV_AI_CHAR_B6 {
+        components {
+         SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+          m_bShowDebugShapesInWorkbench 0
+          m_aActivationConditions {
+           SCR_ScenarioFrameworkTimeSpecificCondition "{69037EACAEC05F63}" {
+            m_iHours 10
+            m_eComparisonOperator GREATER_OR_EQUAL
+           }
+          }
+          m_aActivationActions {
+           SCR_ScenarioFrameworkActionAI "{694A60E3E18CF79E}" {
+            m_aAIActions {
+             SCR_ScenarioFrameworkAIActionDisableLOD "{68864D76EB9E8FB4}" {
+             }
+            }
+           }
+          }
+          m_bDynamicDespawn 1
+          m_iDynamicDespawnRange 200
+          m_bExcludeFromDynamicDespawn 1
+          m_aPlugins {
+           SCR_ScenarioFrameworkPluginOnDestroyEvent "{695D40EBAA05536B}" {
+            m_aActionsOnDestroy {
+             SCR_ScenarioFrameworkActionIncrementCounter "{695D40EBA13DECC4}" {
+              m_sCounterName "CivKillCounter_1"
+             }
+            }
+           }
+          }
+          m_sObjectToSpawn "{B3AB6D12D247DDB5}Prefabs/Characters/Factions/CIV/Businessman/Character_CIV_Businessman_Randomized.et"
+          m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{68CF0AC1A19A28C1}" {
+           m_aLayerName {
+            "SlotWaypoint63"
+            "SlotWaypoint64"
+            "SlotWaypoint95"
+            "SlotWaypoint96"
+            "SlotWaypoint143"
+           }
+          }
+          m_sWPToSpawn "{750A8D1695BD6998}Prefabs/AI/Waypoints/AIWaypoint_Move.et"
+         }
+        }
+        coords 21.381 -4.496 108.724
+        angles 0 32.459 0
+       }
+       CIV_AI_CHAR_B7 {
+        components {
+         SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+          m_bShowDebugShapesInWorkbench 0
+          m_aActivationConditions {
+           SCR_ScenarioFrameworkTimeSpecificCondition "{69037EACAEC05F63}" {
+            m_iHours 10
+            m_eComparisonOperator GREATER_OR_EQUAL
+           }
+          }
+          m_aActivationActions {
+           SCR_ScenarioFrameworkActionAI "{694A60E3E18CF79E}" {
+            m_aAIActions {
+             SCR_ScenarioFrameworkAIActionDisableLOD "{68864D76EB9E8FB4}" {
+             }
+            }
+           }
+          }
+          m_bDynamicDespawn 1
+          m_iDynamicDespawnRange 200
+          m_bExcludeFromDynamicDespawn 1
+          m_aPlugins {
+           SCR_ScenarioFrameworkPluginOnDestroyEvent "{695D40EBAA05536B}" {
+            m_aActionsOnDestroy {
+             SCR_ScenarioFrameworkActionIncrementCounter "{695D40EBA13DECC4}" {
+              m_sCounterName "CivKillCounter_1"
+             }
+            }
+           }
+          }
+          m_sObjectToSpawn "{B3AB6D12D247DDB5}Prefabs/Characters/Factions/CIV/Businessman/Character_CIV_Businessman_Randomized.et"
+          m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{68CF0AC1A19A28C1}" {
+           m_aLayerName {
+            "SlotWaypoint63"
+            "SlotWaypoint64"
+            "SlotWaypoint95"
+            "SlotWaypoint96"
+            "SlotWaypoint143"
+           }
+          }
+          m_sWPToSpawn "{750A8D1695BD6998}Prefabs/AI/Waypoints/AIWaypoint_Move.et"
+         }
+        }
+        coords 24.837 -4.548 113.362
+        angles 0 32.459 0
+       }
+       CIV_AI_CHAR_B8 {
+        components {
+         SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+          m_bShowDebugShapesInWorkbench 0
+          m_aActivationConditions {
+           SCR_ScenarioFrameworkTimeSpecificCondition "{69037EACAEC05F63}" {
+            m_iHours 10
+            m_eComparisonOperator GREATER_OR_EQUAL
+           }
+          }
+          m_aActivationActions {
+           SCR_ScenarioFrameworkActionAI "{694A60E3E18CF79E}" {
+            m_aAIActions {
+             SCR_ScenarioFrameworkAIActionDisableLOD "{68864D76EB9E8FB4}" {
+             }
+            }
+           }
+          }
+          m_bDynamicDespawn 1
+          m_iDynamicDespawnRange 200
+          m_bExcludeFromDynamicDespawn 1
+          m_aPlugins {
+           SCR_ScenarioFrameworkPluginOnDestroyEvent "{695D40EBAA05536B}" {
+            m_aActionsOnDestroy {
+             SCR_ScenarioFrameworkActionIncrementCounter "{695D40EBA13DECC4}" {
+              m_sCounterName "CivKillCounter_1"
+             }
+            }
+           }
+          }
+          m_sObjectToSpawn "{B3AB6D12D247DDB5}Prefabs/Characters/Factions/CIV/Businessman/Character_CIV_Businessman_Randomized.et"
+          m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{68CF0AC1A19A28C1}" {
+           m_aLayerName {
+            "SlotWaypoint63"
+            "SlotWaypoint64"
+            "SlotWaypoint95"
+            "SlotWaypoint96"
+            "SlotWaypoint143"
+           }
+          }
+          m_sWPToSpawn "{750A8D1695BD6998}Prefabs/AI/Waypoints/AIWaypoint_Move.et"
+         }
+        }
+        coords -9.307 -4.421 86.001
+        angles 0 32.459 0
+       }
+       CIV_AI_CHAR_B9 {
+        components {
+         SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+          m_bShowDebugShapesInWorkbench 0
+          m_aActivationConditions {
+           SCR_ScenarioFrameworkTimeSpecificCondition "{69037EACAEC05F63}" {
+            m_iHours 10
+            m_eComparisonOperator GREATER_OR_EQUAL
+           }
+          }
+          m_aActivationActions {
+           SCR_ScenarioFrameworkActionAI "{694A60E3E18CF79E}" {
+            m_aAIActions {
+             SCR_ScenarioFrameworkAIActionDisableLOD "{68864D76EB9E8FB4}" {
+             }
+            }
+           }
+          }
+          m_bDynamicDespawn 1
+          m_iDynamicDespawnRange 200
+          m_bExcludeFromDynamicDespawn 1
+          m_aPlugins {
+           SCR_ScenarioFrameworkPluginOnDestroyEvent "{695D40EBAA05536B}" {
+            m_aActionsOnDestroy {
+             SCR_ScenarioFrameworkActionIncrementCounter "{695D40EBA13DECC4}" {
+              m_sCounterName "CivKillCounter_1"
+             }
+            }
+           }
+          }
+          m_sObjectToSpawn "{B3AB6D12D247DDB5}Prefabs/Characters/Factions/CIV/Businessman/Character_CIV_Businessman_Randomized.et"
+          m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{68CF0AC1A19A28C1}" {
+           m_aLayerName {
+            "SlotWaypoint63"
+            "SlotWaypoint64"
+            "SlotWaypoint95"
+            "SlotWaypoint96"
+            "SlotWaypoint143"
+           }
+          }
+          m_sWPToSpawn "{750A8D1695BD6998}Prefabs/AI/Waypoints/AIWaypoint_Move.et"
+         }
+        }
+        coords 47.612 -8.903 155.259
+        angles 0 32.459 0
+       }
+       CIV_AI_CHAR_B10 {
+        components {
+         SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+          m_bShowDebugShapesInWorkbench 0
+          m_aActivationConditions {
+           SCR_ScenarioFrameworkTimeSpecificCondition "{69037EACAEC05F63}" {
+            m_iHours 10
+            m_eComparisonOperator GREATER_OR_EQUAL
+           }
+          }
+          m_aActivationActions {
+           SCR_ScenarioFrameworkActionAI "{694A60E3E18CF79E}" {
+            m_aAIActions {
+             SCR_ScenarioFrameworkAIActionDisableLOD "{68864D76EB9E8FB4}" {
+             }
+            }
+           }
+          }
+          m_bDynamicDespawn 1
+          m_iDynamicDespawnRange 200
+          m_bExcludeFromDynamicDespawn 1
+          m_aPlugins {
+           SCR_ScenarioFrameworkPluginOnDestroyEvent "{695D40EBAA05536B}" {
+            m_aActionsOnDestroy {
+             SCR_ScenarioFrameworkActionIncrementCounter "{695D40EBA13DECC4}" {
+              m_sCounterName "CivKillCounter_1"
+             }
+            }
+           }
+          }
+          m_sObjectToSpawn "{B3AB6D12D247DDB5}Prefabs/Characters/Factions/CIV/Businessman/Character_CIV_Businessman_Randomized.et"
+          m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{68CF0AC1A19A28C1}" {
+           m_aLayerName {
+            "SlotWaypoint63"
+            "SlotWaypoint64"
+            "SlotWaypoint95"
+            "SlotWaypoint96"
+            "SlotWaypoint143"
+           }
+          }
+          m_sWPToSpawn "{750A8D1695BD6998}Prefabs/AI/Waypoints/AIWaypoint_Move.et"
+         }
+        }
+        coords 170.122 -18.259 246.791
+        angles 0 32.459 0
+       }
+       CIV_AI_CHAR_B11 {
+        components {
+         SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+          m_bShowDebugShapesInWorkbench 0
+          m_aActivationConditions {
+           SCR_ScenarioFrameworkTimeSpecificCondition "{69037EACAEC05F63}" {
+            m_iHours 10
+            m_eComparisonOperator GREATER_OR_EQUAL
+           }
+          }
+          m_aActivationActions {
+           SCR_ScenarioFrameworkActionAI "{694A60E3E18CF79E}" {
+            m_aAIActions {
+             SCR_ScenarioFrameworkAIActionDisableLOD "{68864D76EB9E8FB4}" {
+             }
+            }
+           }
+          }
+          m_bDynamicDespawn 1
+          m_iDynamicDespawnRange 200
+          m_bExcludeFromDynamicDespawn 1
+          m_aPlugins {
+           SCR_ScenarioFrameworkPluginOnDestroyEvent "{695D40EBAA05536B}" {
+            m_aActionsOnDestroy {
+             SCR_ScenarioFrameworkActionIncrementCounter "{695D40EBA13DECC4}" {
+              m_sCounterName "CivKillCounter_1"
+             }
+            }
+           }
+          }
+          m_sObjectToSpawn "{B3AB6D12D247DDB5}Prefabs/Characters/Factions/CIV/Businessman/Character_CIV_Businessman_Randomized.et"
+          m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{68CF0AC1A19A28C1}" {
+           m_aLayerName {
+            "SlotWaypoint63"
+            "SlotWaypoint64"
+            "SlotWaypoint95"
+            "SlotWaypoint96"
+            "SlotWaypoint143"
+           }
+          }
+          m_sWPToSpawn "{750A8D1695BD6998}Prefabs/AI/Waypoints/AIWaypoint_Move.et"
+         }
+        }
+        coords 26 -4.704 66.867
+        angles 0 32.459 0
+       }
+       CIV_AI_CHAR_B12 {
+        components {
+         SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+          m_bShowDebugShapesInWorkbench 0
+          m_aActivationConditions {
+           SCR_ScenarioFrameworkTimeSpecificCondition "{69037EACAEC05F63}" {
+            m_iHours 10
+            m_eComparisonOperator GREATER_OR_EQUAL
+           }
+          }
+          m_aActivationActions {
+           SCR_ScenarioFrameworkActionAI "{694A60E3E18CF79E}" {
+            m_aAIActions {
+             SCR_ScenarioFrameworkAIActionDisableLOD "{68864D76EB9E8FB4}" {
+             }
+            }
+           }
+          }
+          m_bDynamicDespawn 1
+          m_iDynamicDespawnRange 200
+          m_bExcludeFromDynamicDespawn 1
+          m_aPlugins {
+           SCR_ScenarioFrameworkPluginOnDestroyEvent "{695D40EBAA05536B}" {
+            m_aActionsOnDestroy {
+             SCR_ScenarioFrameworkActionIncrementCounter "{695D40EBA13DECC4}" {
+              m_sCounterName "CivKillCounter_1"
+             }
+            }
+           }
+          }
+          m_sObjectToSpawn "{B3AB6D12D247DDB5}Prefabs/Characters/Factions/CIV/Businessman/Character_CIV_Businessman_Randomized.et"
+          m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{68CF0AC1A19A28C1}" {
+           m_aLayerName {
+            "SlotWaypoint63"
+            "SlotWaypoint64"
+            "SlotWaypoint95"
+            "SlotWaypoint96"
+            "SlotWaypoint143"
+           }
+          }
+          m_sWPToSpawn "{750A8D1695BD6998}Prefabs/AI/Waypoints/AIWaypoint_Move.et"
+         }
+        }
+        coords 53.853 -5.693 65.306
+        angles 0 32.459 0
+       }
+      }
+     }
+    }
+    Beauregard_WPS1 {
+     components {
+      SCR_ScenarioFrameworkLayerBase "{5A2283EA2A0B4B14}" {
+       m_bExcludeFromDynamicDespawn 1
+      }
+     }
+     coords 0 0 0
+     {
+      $grp GenericEntity : "{EBD91177954E8236}Prefabs/Systems/ScenarioFramework/Components/SlotWaypoint.et" {
+       SlotWaypoint63 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_sFactionKey "CIV"
+          m_bShowDebugShapesInWorkbench 0
+          m_bExcludeFromDynamicDespawn 1
+          m_Waypoint SCR_ScenarioFrameworkWaypointPatrol "{68D247DAD0FF5B51}" {
+           m_aSettings {
+            SCR_AICharacterMovementSpeedSetting "{68D247DAEE7D72C7}" {
+             m_eCause SAFE
+             m_eSpeed WALK
+            }
+            SCR_AICharacterStanceSetting "{68D247DAF8E2EC44}" {
+             m_eCause SAFE
+             m_eStance STAND
+            }
+           }
+          }
+         }
+        }
+        coords 49.803 -8.669 120.492
+        angles 0 121.794 0
+       }
+       SlotWaypoint64 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_sFactionKey "CIV"
+          m_bShowDebugShapesInWorkbench 0
+          m_bExcludeFromDynamicDespawn 1
+          m_Waypoint SCR_ScenarioFrameworkWaypointPatrol "{68D247DAD0FF5B51}" {
+           m_aSettings {
+            SCR_AICharacterMovementSpeedSetting "{68D247DAEE7D72C7}" {
+             m_eCause SAFE
+             m_eSpeed WALK
+            }
+            SCR_AICharacterStanceSetting "{68D247DAF8E2EC44}" {
+             m_eCause SAFE
+             m_eStance STAND
+            }
+           }
+          }
+         }
+        }
+        coords 63.625 -7.286 100.089
+        angles 0 -159.363 0
+       }
+       SlotWaypoint95 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_sFactionKey "CIV"
+          m_bShowDebugShapesInWorkbench 0
+          m_bExcludeFromDynamicDespawn 1
+          m_Waypoint SCR_ScenarioFrameworkWaypointPatrol "{68D247DAD0FF5B51}" {
+           m_aSettings {
+            SCR_AICharacterMovementSpeedSetting "{68D247DAEE7D72C7}" {
+             m_eCause SAFE
+             m_eSpeed WALK
+            }
+            SCR_AICharacterStanceSetting "{68D247DAF8E2EC44}" {
+             m_eCause SAFE
+             m_eStance STAND
+            }
+           }
+          }
+         }
+        }
+        coords -45.202 9.631 -76.559
+        angles 0 143.591 0
+       }
+       SlotWaypoint96 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_sFactionKey "CIV"
+          m_bShowDebugShapesInWorkbench 0
+          m_bExcludeFromDynamicDespawn 1
+          m_Waypoint SCR_ScenarioFrameworkWaypointWait "{68D247D9EC899576}" {
+           m_aSettings {
+            SCR_AICharacterStanceSetting "{68D247D9E01E3614}" {
+             m_eCause SAFE
+             m_eStance STAND
+            }
+           }
+           m_eAIWaypointCompletionType All
+           m_fHoldingTime 600
+          }
+         }
+        }
+        coords 4.612 14.013 -105.958
+        angles 0 116.245 0
+       }
+       SlotWaypoint97 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_sFactionKey "CIV"
+          m_bShowDebugShapesInWorkbench 0
+          m_bExcludeFromDynamicDespawn 1
+          m_Waypoint SCR_ScenarioFrameworkWaypointWait "{68D247DE06BA2945}" {
+           m_aSettings {
+            SCR_AICharacterStanceSetting "{68D247DE13956974}" {
+             m_eCause SAFE
+             m_eStance STAND
+            }
+           }
+           m_eAIWaypointCompletionType All
+           m_fHoldingTime 600
+          }
+         }
+        }
+        coords 9.947 14.169 -108.68
+        angles 0 -63.406 0
+       }
+       SlotWaypoint143 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_bShowDebugShapesInWorkbench 0
+          m_bExcludeFromDynamicDespawn 1
+          m_Waypoint SCR_ScenarioFrameworkWaypointSearchAndDestroy "{68D247CC4CCA3348}" {
+           m_aSettings {
+            SCR_AICharacterStanceSetting "{68D247CC7D2B1B98}" {
+             m_eCause SAFE
+             m_eStance STAND
+            }
+            SCR_AIGroupCombatModeSetting "{68D247CC764D21CE}" {
+             m_eCombatMode RETURN_FIRE
+            }
+            SCR_AIGroupFormationSetting "{68D247CC0DA2D519}" {
+            }
+           }
+           m_fCompletionRadius 300
+           m_eAIWaypointCompletionType Any
+          }
+         }
+        }
+        coords 30.178 -4.538 55.872
+       }
+      }
+     }
+    }
+    Arleville_1 {
+     components {
+      SCR_ScenarioFrameworkLayerBase "{5A2283EA2A0B4B14}" {
+       m_bDynamicDespawn 1
+      }
+     }
+     coords 0 0 0
+     {
+      $grp GenericEntity : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
+       CIV_AI_CHAR_A1 {
+        components {
+         SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+          m_bShowDebugShapesInWorkbench 0
+          m_aActivationActions {
+           SCR_ScenarioFrameworkActionAI "{695D40F7DCAF7317}" {
+            m_aAIActions {
+             SCR_ScenarioFrameworkAIActionDisableLOD "{68864D76EB9E8FB4}" {
+             }
+            }
+           }
+          }
+          m_bDynamicDespawn 1
+          m_aPlugins {
+           SCR_ScenarioFrameworkPluginOnDestroyEvent "{695D40F7F8607DC6}" {
+            m_aActionsOnDestroy {
+             SCR_ScenarioFrameworkActionIncrementCounter "{695D40EBA13DECC4}" {
+              m_sCounterName "CivKillCounter_1"
+             }
+            }
+           }
+          }
+          m_sObjectToSpawn "{22E43956740A6794}Prefabs/Characters/Factions/CIV/GenericCivilians/Character_CIV_Randomized.et"
+          m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{695D40F564F4FA01}" {
+           m_aLayerName {
+            "SlotWaypoint144"
+           }
+          }
+         }
+        }
+        coords -330.888 57.056 -1018.379
+       }
+       CIV_AI_CHAR_A2 {
+        components {
+         SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+          m_bShowDebugShapesInWorkbench 0
+          m_aActivationActions {
+           SCR_ScenarioFrameworkActionAI "{695D40F7DCAF7317}" {
+            m_aAIActions {
+             SCR_ScenarioFrameworkAIActionDisableLOD "{68864D76EB9E8FB4}" {
+             }
+            }
+           }
+          }
+          m_bDynamicDespawn 1
+          m_aPlugins {
+           SCR_ScenarioFrameworkPluginOnDestroyEvent "{695D40F7F8607DC6}" {
+            m_aActionsOnDestroy {
+             SCR_ScenarioFrameworkActionIncrementCounter "{695D40EBA13DECC4}" {
+              m_sCounterName "CivKillCounter_1"
+             }
+            }
+           }
+          }
+          m_sObjectToSpawn "{D97EAE64721478F3}Prefabs/Characters/Factions/CIV/ConstructionWorker/Character_CIV_ConstructionWorker_Randomized.et"
+          m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{695D40F500ECAE1D}" {
+           m_aLayerName {
+            "SlotWaypoint144"
+           }
+          }
+         }
+        }
+        coords -352.823 57.08 -956.487
+       }
+       CIV_AI_CHAR_A3 {
+        components {
+         SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+          m_bShowDebugShapesInWorkbench 0
+          m_aActivationActions {
+           SCR_ScenarioFrameworkActionAI "{695D40F7DCAF7317}" {
+            m_aAIActions {
+             SCR_ScenarioFrameworkAIActionDisableLOD "{68864D76EB9E8FB4}" {
+             }
+            }
+           }
+          }
+          m_bDynamicDespawn 1
+          m_aPlugins {
+           SCR_ScenarioFrameworkPluginOnDestroyEvent "{695D40F7F8607DC6}" {
+            m_aActionsOnDestroy {
+             SCR_ScenarioFrameworkActionIncrementCounter "{695D40EBA13DECC4}" {
+              m_sCounterName "CivKillCounter_1"
+             }
+            }
+           }
+          }
+          m_sObjectToSpawn "{5882AE7A4543AFB4}Prefabs/Characters/Factions/CIV/Dockworker/Character_CIV_Dockworker_Randomized.et"
+          m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{695D40F6FE9F0A76}" {
+           m_aLayerName {
+            "SlotWaypoint144"
+           }
+          }
+         }
+        }
+        coords -226.725 51.584 -979.942
+       }
+       CIV_AI_CHAR_A4 {
+        components {
+         SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+          m_bShowDebugShapesInWorkbench 0
+          m_aActivationActions {
+           SCR_ScenarioFrameworkActionAI "{695D40F7DCAF7317}" {
+            m_aAIActions {
+             SCR_ScenarioFrameworkAIActionDisableLOD "{68864D76EB9E8FB4}" {
+             }
+            }
+           }
+          }
+          m_bDynamicDespawn 1
+          m_aPlugins {
+           SCR_ScenarioFrameworkPluginOnDestroyEvent "{695D40F7F8607DC6}" {
+            m_aActionsOnDestroy {
+             SCR_ScenarioFrameworkActionIncrementCounter "{695D40EBA13DECC4}" {
+              m_sCounterName "CivKillCounter_1"
+             }
+            }
+           }
+          }
+          m_sObjectToSpawn "{22E43956740A6794}Prefabs/Characters/Factions/CIV/GenericCivilians/Character_CIV_Randomized.et"
+          m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{695D40F564F4FA01}" {
+           m_aLayerName {
+            "SlotWaypoint144"
+           }
+          }
+         }
+        }
+        coords -329.897 60.231 -1034.181
+       }
+       CIV_AI_CHAR_A5 {
+        components {
+         SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+          m_bShowDebugShapesInWorkbench 0
+          m_aActivationActions {
+           SCR_ScenarioFrameworkActionAI "{695D40F7DCAF7317}" {
+            m_aAIActions {
+             SCR_ScenarioFrameworkAIActionDisableLOD "{68864D76EB9E8FB4}" {
+             }
+            }
+           }
+          }
+          m_bDynamicDespawn 1
+          m_aPlugins {
+           SCR_ScenarioFrameworkPluginOnDestroyEvent "{695D40F7F8607DC6}" {
+            m_aActionsOnDestroy {
+             SCR_ScenarioFrameworkActionIncrementCounter "{695D40EBA13DECC4}" {
+              m_sCounterName "CivKillCounter_1"
+             }
+            }
+           }
+          }
+          m_sObjectToSpawn "{D97EAE64721478F3}Prefabs/Characters/Factions/CIV/ConstructionWorker/Character_CIV_ConstructionWorker_Randomized.et"
+          m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{695D40F500ECAE1D}" {
+           m_aLayerName {
+            "SlotWaypoint144"
+           }
+          }
+         }
+        }
+        coords -278.261 53.139 -978.94
+       }
+       CIV_AI_CHAR_A6 {
+        components {
+         SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+          m_bShowDebugShapesInWorkbench 0
+          m_aActivationActions {
+           SCR_ScenarioFrameworkActionAI "{695D40F7DCAF7317}" {
+            m_aAIActions {
+             SCR_ScenarioFrameworkAIActionDisableLOD "{68864D76EB9E8FB4}" {
+             }
+            }
+           }
+          }
+          m_bDynamicDespawn 1
+          m_aPlugins {
+           SCR_ScenarioFrameworkPluginOnDestroyEvent "{695D40F7F8607DC6}" {
+            m_aActionsOnDestroy {
+             SCR_ScenarioFrameworkActionIncrementCounter "{695D40EBA13DECC4}" {
+              m_sCounterName "CivKillCounter_1"
+             }
+            }
+           }
+          }
+          m_sObjectToSpawn "{5882AE7A4543AFB4}Prefabs/Characters/Factions/CIV/Dockworker/Character_CIV_Dockworker_Randomized.et"
+          m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{695D40F6FE9F0A76}" {
+           m_aLayerName {
+            "SlotWaypoint144"
+           }
+          }
+         }
+        }
+        coords -379.305 56.705 -924.526
+       }
+       CIV_AI_CHAR_A7 {
+        components {
+         SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+          m_bShowDebugShapesInWorkbench 0
+          m_aActivationActions {
+           SCR_ScenarioFrameworkActionAI "{695D40F7DCAF7317}" {
+            m_aAIActions {
+             SCR_ScenarioFrameworkAIActionDisableLOD "{68864D76EB9E8FB4}" {
+             }
+            }
+           }
+          }
+          m_bDynamicDespawn 1
+          m_aPlugins {
+           SCR_ScenarioFrameworkPluginOnDestroyEvent "{695D40F7F8607DC6}" {
+            m_aActionsOnDestroy {
+             SCR_ScenarioFrameworkActionIncrementCounter "{695D40EBA13DECC4}" {
+              m_sCounterName "CivKillCounter_1"
+             }
+            }
+           }
+          }
+          m_sObjectToSpawn "{22E43956740A6794}Prefabs/Characters/Factions/CIV/GenericCivilians/Character_CIV_Randomized.et"
+          m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{695D40F564F4FA01}" {
+           m_aLayerName {
+            "SlotWaypoint144"
+           }
+          }
+         }
+        }
+        coords -347.489 64.25 -930.286
+       }
+       CIV_AI_CHAR_A8 {
+        components {
+         SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+          m_bShowDebugShapesInWorkbench 0
+          m_aActivationActions {
+           SCR_ScenarioFrameworkActionAI "{695D40F7DCAF7317}" {
+            m_aAIActions {
+             SCR_ScenarioFrameworkAIActionDisableLOD "{68864D76EB9E8FB4}" {
+             }
+            }
+           }
+          }
+          m_bDynamicDespawn 1
+          m_aPlugins {
+           SCR_ScenarioFrameworkPluginOnDestroyEvent "{695D40F7F8607DC6}" {
+            m_aActionsOnDestroy {
+             SCR_ScenarioFrameworkActionIncrementCounter "{695D40EBA13DECC4}" {
+              m_sCounterName "CivKillCounter_1"
+             }
+            }
+           }
+          }
+          m_sObjectToSpawn "{D97EAE64721478F3}Prefabs/Characters/Factions/CIV/ConstructionWorker/Character_CIV_ConstructionWorker_Randomized.et"
+          m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{695D40F500ECAE1D}" {
+           m_aLayerName {
+            "SlotWaypoint144"
+           }
+          }
+         }
+        }
+        coords -380.057 56.985 -945.05
+       }
+       CIV_AI_CHAR_A9 {
+        components {
+         SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+          m_bShowDebugShapesInWorkbench 0
+          m_aActivationActions {
+           SCR_ScenarioFrameworkActionAI "{695D40F7DCAF7317}" {
+            m_aAIActions {
+             SCR_ScenarioFrameworkAIActionDisableLOD "{68864D76EB9E8FB4}" {
+             }
+            }
+           }
+          }
+          m_bDynamicDespawn 1
+          m_aPlugins {
+           SCR_ScenarioFrameworkPluginOnDestroyEvent "{695D40F7F8607DC6}" {
+            m_aActionsOnDestroy {
+             SCR_ScenarioFrameworkActionIncrementCounter "{695D40EBA13DECC4}" {
+              m_sCounterName "CivKillCounter_1"
+             }
+            }
+           }
+          }
+          m_sObjectToSpawn "{5882AE7A4543AFB4}Prefabs/Characters/Factions/CIV/Dockworker/Character_CIV_Dockworker_Randomized.et"
+          m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{695D40F6FE9F0A76}" {
+           m_aLayerName {
+            "SlotWaypoint144"
+           }
+          }
+         }
+        }
+        coords -357.302 57.133 -938.84
+       }
+      }
+      GenericEntity SlotWaypoint144 : "{EBD91177954E8236}Prefabs/Systems/ScenarioFramework/Components/SlotWaypoint.et" {
+       components {
+        SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+         m_bShowDebugShapesInWorkbench 0
+         m_bExcludeFromDynamicDespawn 1
+         m_Waypoint SCR_ScenarioFrameworkWaypointLoiterCO "{68D247CF52806098}" {
+          m_aSettings {
+           SCR_AICharacterStanceSetting "{68D247CF57060DD1}" {
+            m_eCause SAFE
+            m_eStance STAND
+           }
+          }
+         }
+        }
+       }
+       coords -320.815 55.531 -942.936
+      }
+     }
+    }
+    Beauregard_2 {
+     components {
+      SCR_ScenarioFrameworkLayerBase "{5A2283EA2A0B4B14}" {
+       m_bDynamicDespawn 1
+      }
+     }
+     coords 111.615 4.55 22.551
+     {
+      $grp GenericEntity : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
+       CIV_AI_CHAR_B1 {
+        components {
+         SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+          m_bShowDebugShapesInWorkbench 0
+          m_aActivationConditions {
+           SCR_ScenarioFrameworkDayTimeHourCondition "{69037EAC8787BCD8}" {
+            m_iMinHour 12
+            m_iMaxHour 17
+           }
+          }
+          m_aActivationActions {
+           SCR_ScenarioFrameworkActionAI "{694A60E3E18CF79E}" {
+            m_aAIActions {
+             SCR_ScenarioFrameworkAIActionDisableLOD "{68864D76EB9E8FB4}" {
+             }
+            }
+           }
+          }
+          m_bDynamicDespawn 1
+          m_iDynamicDespawnRange 200
+          m_bExcludeFromDynamicDespawn 1
+          m_aPlugins {
+           SCR_ScenarioFrameworkPluginOnDestroyEvent "{695D40F47BA1555D}" {
+            m_aActionsOnDestroy {
+             SCR_ScenarioFrameworkActionIncrementCounter "{695D40F47F530B71}" {
+              m_sCounterName "CivKillCounter_1"
+             }
+            }
+           }
+          }
+          m_sObjectToSpawn "{A517C72CEF150898}Prefabs/Characters/Factions/CIV/Businessman/Character_CIV_Businessman_2.et"
+          m_sWPToSpawn "{FFB2813D2571B6B8}Prefabs/AI/Waypoints/AIWaypoint_AtEase.et"
+         }
+        }
+        coords -127.064 8.87 -118.586
+       }
+       CIV_AI_CHAR_B2 {
+        components {
+         SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+          m_bShowDebugShapesInWorkbench 0
+          m_aActivationConditions {
+           SCR_ScenarioFrameworkDayTimeHourCondition "{69037EAC8787BCD8}" {
+            m_iMinHour 12
+            m_iMaxHour 17
+           }
+          }
+          m_aActivationActions {
+           SCR_ScenarioFrameworkActionAI "{694A60E3E18CF79E}" {
+            m_aAIActions {
+             SCR_ScenarioFrameworkAIActionDisableLOD "{68864D76EB9E8FB4}" {
+             }
+            }
+           }
+          }
+          m_bDynamicDespawn 1
+          m_iDynamicDespawnRange 200
+          m_bExcludeFromDynamicDespawn 1
+          m_aPlugins {
+           SCR_ScenarioFrameworkPluginOnDestroyEvent "{695D40F47BA1555D}" {
+            m_aActionsOnDestroy {
+             SCR_ScenarioFrameworkActionIncrementCounter "{695D40F47F530B71}" {
+              m_sCounterName "CivKillCounter_1"
+             }
+            }
+           }
+          }
+          m_sObjectToSpawn "{626874113CAE4387}Prefabs/Characters/Factions/CIV/Businessman/Character_CIV_Businessman_3.et"
+          m_sWPToSpawn "{FFB2813D2571B6B8}Prefabs/AI/Waypoints/AIWaypoint_AtEase.et"
+         }
+        }
+        coords -126.211 8.864 -117.391
+        angles 0 -62.613 0
+       }
+       CIV_AI_CHAR_B3 {
+        components {
+         SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+          m_bShowDebugShapesInWorkbench 0
+          m_aActivationConditions {
+           SCR_ScenarioFrameworkDayTimeHourCondition "{69037EAC8787BCD8}" {
+            m_iMinHour 12
+            m_iMaxHour 17
+           }
+          }
+          m_aActivationActions {
+           SCR_ScenarioFrameworkActionAI "{694A60E3E18CF79E}" {
+            m_aAIActions {
+             SCR_ScenarioFrameworkAIActionDisableLOD "{68864D76EB9E8FB4}" {
+             }
+            }
+           }
+          }
+          m_bDynamicDespawn 1
+          m_iDynamicDespawnRange 200
+          m_bExcludeFromDynamicDespawn 1
+          m_aPlugins {
+           SCR_ScenarioFrameworkPluginOnDestroyEvent "{695D40F47BA1555D}" {
+            m_aActionsOnDestroy {
+             SCR_ScenarioFrameworkActionIncrementCounter "{695D40F47F530B71}" {
+              m_sCounterName "CivKillCounter_1"
+             }
+            }
+           }
+          }
+          m_sObjectToSpawn "{B3AB6D12D247DDB5}Prefabs/Characters/Factions/CIV/Businessman/Character_CIV_Businessman_Randomized.et"
+          m_sWPToSpawn "{FFB2813D2571B6B8}Prefabs/AI/Waypoints/AIWaypoint_AtEase.et"
+         }
+        }
+        coords -127.888 8.756 -116.201
+        angles 0 152.609 0
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+ CIV_A2 {
+  components {
+   SCR_ScenarioFrameworkArea "{59E8CDC50969206E}" {
+    m_bDynamicDespawn 1
+    m_iDynamicDespawnRange 1500
+   }
+  }
+  coords 2327.045 96.039 2179.624
+  {
+   $grp GenericEntity : "{5F9FFF4BF027B3A3}Prefabs/Systems/ScenarioFramework/Components/Layer.et" {
+    CIV_V2 {
+     components {
+      SCR_ScenarioFrameworkLayerBase "{5A2283EA2A0B4B14}" {
+       m_bExcludeFromDynamicDespawn 1
+      }
+     }
+     coords 751.361 -75.587 457.951
+     {
+      GenericEntity CIV_AI_CHAR_D1 : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
+       components {
+        SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+         m_aActivationActions {
+          SCR_ScenarioFrameworkActionAI "{68CD243B4F8613C4}" {
+           m_aAIActions {
+            SCR_ScenarioFrameworkAIActionDisableLOD "{68864D76EB9E8FB4}" {
+            }
+           }
+          }
+         }
+         m_bExcludeFromDynamicDespawn 1
+         m_aPlugins {
+          SCR_ScenarioFrameworkPluginOnDestroyEvent "{695D40F47BA1555D}" {
+           m_aActionsOnDestroy {
+            SCR_ScenarioFrameworkActionIncrementCounter "{695D40F47F530B71}" {
+             m_sCounterName "CivKillCounter_1"
+            }
+           }
+          }
+         }
+         m_sObjectToSpawn "{3AE3C1A509298D9D}Prefabs/Characters/Factions/CIV/GenericCivilians/Character_CIV_DenimJacket_2.et"
+         m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{68D247D010B291D3}" {
+          m_aLayerName {
+           "SlotWaypoint114"
+           "SlotWaypoint136"
+          }
+         }
+        }
+       }
+       coords -1315.099 -10.196 -1739.315
+      }
+      GenericEntity Slot91 : "{AA01691FDC4E9167}Prefabs/Systems/ScenarioFramework/Components/Slot.et" {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_aActivationActions {
+          SCR_ScenarioFrameworkActionSetVehicleCruiseSpeed "{68CD243BFF1B7B41}" {
+           m_fMaxCruiseSpeed 23
+          }
+          SCR_ScenarioFrameworkActionSetFuelConsumption "{68CD243B9FDF6BA2}" {
+           m_fFuelConsumption 0
+           m_fFuelConsumptionIdle 0
+          }
+         }
+         m_bExcludeFromDynamicDespawn 1
+         m_sObjectToSpawn "{EEAC3A94929A2B55}Prefabs/Vehicles/Wheeled/Ural4320/Ural4320_transport_CIV_randomized.et"
+        }
+       }
+       coords -1327.385 -11.481 -1745.873
+       angles 11.471 -0.363 -1.826
+      }
+      GenericEntity SlotWaypoint114 : "{EBD91177954E8236}Prefabs/Systems/ScenarioFramework/Components/SlotWaypoint.et" {
+       components {
+        SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+         m_bShowDebugShapesInWorkbench 0
+         m_bExcludeFromDynamicDespawn 1
+         m_Waypoint SCR_ScenarioFrameworkWaypointGetInNearest "{68D247D0C88DCC62}" {
+         }
+        }
+       }
+       coords -1322.731 -8.293 -1737.549
+      }
+     }
+    }
+    CIV_V1 {
+     components {
+      SCR_ScenarioFrameworkLayerBase "{5A2283EA2A0B4B14}" {
+       m_bExcludeFromDynamicDespawn 1
+      }
+     }
+     coords 751.361 -75.587 457.951
+     {
+      GenericEntity CIV_AI_CHAR_C1 : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
+       components {
+        SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+         m_bShowDebugShapesInWorkbench 0
+         m_aActivationActions {
+          SCR_ScenarioFrameworkActionAI "{69541BF571C6903F}" {
+           m_aAIActions {
+            SCR_ScenarioFrameworkAIActionDisableLOD "{69541BF57631DCF1}" {
+            }
+           }
+          }
+         }
+         m_bExcludeFromDynamicDespawn 1
+         m_aPlugins {
+          SCR_ScenarioFrameworkPluginOnDestroyEvent "{695D40F47BA1555D}" {
+           m_aActionsOnDestroy {
+            SCR_ScenarioFrameworkActionIncrementCounter "{695D40F47F530B71}" {
+             m_sCounterName "CivKillCounter_1"
+            }
+           }
+          }
+         }
+         m_sObjectToSpawn "{6F5A71376479B353}Prefabs/Characters/Factions/CIV/ConstructionWorker/Character_CIV_ConstructionWorker_1.et"
+         m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{69541BF580D8CA1E}" {
+          m_aLayerName {
+           "SlotWaypoint115"
+           "SlotWaypoint116"
+          }
+         }
+        }
+       }
+       coords -892.896 -8.965 539.473
+      }
+      GenericEntity Slot90 : "{AA01691FDC4E9167}Prefabs/Systems/ScenarioFramework/Components/Slot.et" {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_bShowDebugShapesInWorkbench 0
+         m_aActivationActions {
+          SCR_ScenarioFrameworkActionSetVehicleCruiseSpeed "{68CD243BD7D03497}" {
+           m_fMaxCruiseSpeed 25
+          }
+          SCR_ScenarioFrameworkActionSetFuelConsumption "{68CD243B8684F489}" {
+           m_fFuelConsumption 0
+           m_fFuelConsumptionIdle 0
+          }
+         }
+         m_bExcludeFromDynamicDespawn 1
+         m_sObjectToSpawn "{1449105FD658EDFB}Prefabs/Vehicles/Wheeled/Ural4320/Ural4320_transport_CIV_forest.et"
+         m_aExcludedEditableEntityLabels {
+         }
+        }
+       }
+       coords -884.465 -9.015 538.521
+       angles 0 128.412 0
+      }
+      GenericEntity SlotWaypoint115 : "{EBD91177954E8236}Prefabs/Systems/ScenarioFramework/Components/SlotWaypoint.et" {
+       components {
+        SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+         m_bShowDebugShapesInWorkbench 0
+         m_bExcludeFromDynamicDespawn 1
+         m_Waypoint SCR_ScenarioFrameworkWaypointGetInNearest "{69541BF8CFD37D83}" {
+          m_fCompletionRadius 50
+         }
+        }
+       }
+       coords -849.736 -8.498 517.362
+       angles 0 127.349 0
+      }
+     }
+    }
+    CIV_WPS2 {
+     components {
+      SCR_ScenarioFrameworkLayerBase "{5A2283EA2A0B4B14}" {
+       m_bExcludeFromDynamicDespawn 1
+      }
+     }
+     coords 751.361 -75.587 457.951
+     {
+      $grp GenericEntity : "{EBD91177954E8236}Prefabs/Systems/ScenarioFramework/Components/SlotWaypoint.et" {
+       SlotWaypoint136 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_bShowDebugShapesInWorkbench 0
+          m_bExcludeFromDynamicDespawn 1
+          m_Waypoint SCR_ScenarioFrameworkWaypointCycle "{68D247D03A972FAD}" {
+          }
+         }
+        }
+        coords -1318.963 -9.89 -1712.686
+       }
+       SlotWaypoint137 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_bShowDebugShapesInWorkbench 0
+          m_bExcludeFromDynamicDespawn 1
+          m_Waypoint SCR_ScenarioFrameworkWaypointPatrol "{68D247D3CE5C9F2A}" {
+          }
+         }
+        }
+        coords -353.601 -15.14 -1707.662
+       }
+       SlotWaypoint138 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_bShowDebugShapesInWorkbench 0
+          m_bExcludeFromDynamicDespawn 1
+          m_Waypoint SCR_ScenarioFrameworkWaypointPatrol "{68D247D3CE5C9F2A}" {
+          }
+         }
+        }
+        coords -244.487 -12.771 -1518.175
+       }
+       SlotWaypoint139 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_bShowDebugShapesInWorkbench 0
+          m_bExcludeFromDynamicDespawn 1
+          m_Waypoint SCR_ScenarioFrameworkWaypointPatrol "{68D247D3CE5C9F2A}" {
+          }
+         }
+        }
+        coords 379.06 -17.618 -1168.319
+       }
+       SlotWaypoint140 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_bShowDebugShapesInWorkbench 0
+          m_bExcludeFromDynamicDespawn 1
+          m_Waypoint SCR_ScenarioFrameworkWaypointPatrol "{68D247D3CE5C9F2A}" {
+          }
+         }
+        }
+        coords 338.384 -17.375 -671.683
+       }
+       SlotWaypoint141 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_bShowDebugShapesInWorkbench 0
+          m_bExcludeFromDynamicDespawn 1
+          m_Waypoint SCR_ScenarioFrameworkWaypointPatrol "{68D247D3CE5C9F2A}" {
+          }
+         }
+        }
+        coords 238.435 16.738 -56.269
+       }
+       SlotWaypoint142 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_bShowDebugShapesInWorkbench 0
+          m_bExcludeFromDynamicDespawn 1
+          m_Waypoint SCR_ScenarioFrameworkWaypointWait "{68D247CCDE5AA6A8}" {
+           m_fHoldingTime 300
+          }
+         }
+        }
+        coords 151.843 -18.452 309.669
+       }
+      }
+     }
+    }
+    CIV_WPS1 {
+     components {
+      SCR_ScenarioFrameworkLayerBase "{5A2283EA2A0B4B14}" {
+       m_bExcludeFromDynamicDespawn 1
+      }
+     }
+     coords 751.361 -75.587 457.951
+     {
+      $grp GenericEntity : "{EBD91177954E8236}Prefabs/Systems/ScenarioFramework/Components/SlotWaypoint.et" {
+       SlotWaypoint116 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_bShowDebugShapesInWorkbench 0
+          m_bExcludeFromDynamicDespawn 1
+          m_Waypoint SCR_ScenarioFrameworkWaypointCycle "{69541BF202417CA5}" {
+           m_aLayersWithWaypointsToCycle {
+            "CIV_WPS1"
+           }
+          }
+         }
+        }
+        coords -525.247 1.208 424.479
+        angles 0 -167.201 0
+       }
+       SlotWaypoint117 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_bShowDebugShapesInWorkbench 0
+          m_bExcludeFromDynamicDespawn 1
+          m_Waypoint SCR_ScenarioFrameworkWaypointPatrol "{68D247D8990536D6}" {
+          }
+         }
+        }
+        coords -619.691 31.567 237.674
+       }
+       SlotWaypoint118 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_bShowDebugShapesInWorkbench 0
+          m_bExcludeFromDynamicDespawn 1
+          m_Waypoint SCR_ScenarioFrameworkWaypointPatrol "{68D247D8990536D6}" {
+          }
+         }
+        }
+        coords -218.766 33.763 -147.658
+       }
+       SlotWaypoint119 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_bShowDebugShapesInWorkbench 0
+          m_bExcludeFromDynamicDespawn 1
+          m_Waypoint SCR_ScenarioFrameworkWaypointPatrol "{68D247D8990536D6}" {
+          }
+         }
+        }
+        coords -217.431 44.868 -504.429
+       }
+       SlotWaypoint134 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          Enabled 0
+          m_bShowDebugShapesInWorkbench 0
+          m_bExcludeFromDynamicDespawn 1
+          m_Waypoint SCR_ScenarioFrameworkWaypointPatrol "{68D247D8990536D6}" {
+          }
+         }
+        }
+        coords -407.058 57.167 -917.982
+       }
+       SlotWaypoint135 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_bShowDebugShapesInWorkbench 0
+          m_bExcludeFromDynamicDespawn 1
+          m_Waypoint SCR_ScenarioFrameworkWaypointWait "{68D247D8C693B9E5}" {
+           m_fHoldingTime 180
+          }
+         }
+        }
+        coords -754.315 44.847 -942.89
+       }
+      }
+     }
+    }
+    Sandbank_1 {
+     components {
+      SCR_ScenarioFrameworkLayerBase "{5A2283EA2A0B4B14}" {
+       m_bDynamicDespawn 1
+      }
+     }
+     coords 751.361 -75.587 457.951
+     {
+      $grp GenericEntity : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
+       CIV_AI_CHAR_E1 {
+        components {
+         SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+          m_bShowDebugShapesInWorkbench 0
+          m_aActivationConditions {
+           SCR_ScenarioFrameworkDayTimeHourCondition "{695D40F393B6748B}" {
+            m_iMinHour 8
+            m_iMaxHour 17
+           }
+          }
+          m_aActivationActions {
+           SCR_ScenarioFrameworkActionAI "{695D40F0F2368894}" {
+            m_aAIActions {
+             SCR_ScenarioFrameworkAIActionDisableLOD "{68864D76EB9E8FB4}" {
+             }
+            }
+           }
+          }
+          m_bDynamicDespawn 1
+          m_iDynamicDespawnRange 500
+          m_aPlugins {
+           SCR_ScenarioFrameworkPluginOnDestroyEvent "{695D40FC1227E8CA}" {
+            m_aActionsOnDestroy {
+             SCR_ScenarioFrameworkActionIncrementCounter "{695D40FC29CD4590}" {
+              m_sCounterName "CivKillCounter_1"
+             }
+            }
+           }
+          }
+          m_sObjectToSpawn "{22E43956740A6794}Prefabs/Characters/Factions/CIV/GenericCivilians/Character_CIV_Randomized.et"
+          m_sWPToSpawn "{4ECD14650D82F5CA}Prefabs/AI/Waypoints/AIWaypoint_Loiter_CO.et"
+         }
+        }
+        coords -615.888 -19.523 625.227
+       }
+       CIV_AI_CHAR_E2 {
+        components {
+         SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+          m_bShowDebugShapesInWorkbench 0
+          m_aActivationConditions {
+           SCR_ScenarioFrameworkDayTimeCondition "{695D40F3E0550956}" {
+           }
+          }
+          m_aActivationActions {
+           SCR_ScenarioFrameworkActionAI "{695D40F0F2368894}" {
+            m_aAIActions {
+             SCR_ScenarioFrameworkAIActionDisableLOD "{68864D76EB9E8FB4}" {
+             }
+            }
+           }
+          }
+          m_bDynamicDespawn 1
+          m_iDynamicDespawnRange 500
+          m_aPlugins {
+           SCR_ScenarioFrameworkPluginOnDestroyEvent "{695D40FC1227E8CA}" {
+            m_aActionsOnDestroy {
+             SCR_ScenarioFrameworkActionIncrementCounter "{695D40FC29CD4590}" {
+              m_sCounterName "CivKillCounter_1"
+             }
+            }
+           }
+          }
+          m_sObjectToSpawn "{5882AE7A4543AFB4}Prefabs/Characters/Factions/CIV/Dockworker/Character_CIV_Dockworker_Randomized.et"
+          m_sWPToSpawn "{A88F0B6CF25BD1DE}Prefabs/AI/Waypoints/AIWaypoint_Scout.et"
+         }
+        }
+        coords -694.052 -19.188 638.7
+       }
+       CIV_AI_CHAR_E3 {
+        components {
+         SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+          m_bShowDebugShapesInWorkbench 0
+          m_aActivationConditions {
+           SCR_ScenarioFrameworkDayTimeHourCondition "{695D40F393B6748B}" {
+            m_iMinHour 8
+            m_iMaxHour 17
+           }
+          }
+          m_aActivationActions {
+           SCR_ScenarioFrameworkActionAI "{695D40F0F2368894}" {
+            m_aAIActions {
+             SCR_ScenarioFrameworkAIActionDisableLOD "{68864D76EB9E8FB4}" {
+             }
+            }
+           }
+          }
+          m_bDynamicDespawn 1
+          m_iDynamicDespawnRange 500
+          m_aPlugins {
+           SCR_ScenarioFrameworkPluginOnDestroyEvent "{695D40FC1227E8CA}" {
+            m_aActionsOnDestroy {
+             SCR_ScenarioFrameworkActionIncrementCounter "{695D40FC29CD4590}" {
+              m_sCounterName "CivKillCounter_1"
+             }
+            }
+           }
+          }
+          m_sObjectToSpawn "{22E43956740A6794}Prefabs/Characters/Factions/CIV/GenericCivilians/Character_CIV_Randomized.et"
+          m_sWPToSpawn "{4ECD14650D82F5CA}Prefabs/AI/Waypoints/AIWaypoint_Loiter_CO.et"
+         }
+        }
+        coords -803.223 -19.058 672.027
+       }
+       CIV_AI_CHAR_E4 {
+        components {
+         SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+          m_bShowDebugShapesInWorkbench 0
+          m_aActivationConditions {
+           SCR_ScenarioFrameworkDayTimeHourCondition "{695D40F393B6748B}" {
+            m_iMinHour 8
+            m_iMaxHour 17
+           }
+          }
+          m_aActivationActions {
+           SCR_ScenarioFrameworkActionAI "{695D40F0F2368894}" {
+            m_aAIActions {
+             SCR_ScenarioFrameworkAIActionDisableLOD "{68864D76EB9E8FB4}" {
+             }
+            }
+           }
+          }
+          m_bDynamicDespawn 1
+          m_iDynamicDespawnRange 500
+          m_aPlugins {
+           SCR_ScenarioFrameworkPluginOnDestroyEvent "{695D40FC1227E8CA}" {
+            m_aActionsOnDestroy {
+             SCR_ScenarioFrameworkActionIncrementCounter "{695D40FC29CD4590}" {
+              m_sCounterName "CivKillCounter_1"
+             }
+            }
+           }
+          }
+          m_sObjectToSpawn "{22E43956740A6794}Prefabs/Characters/Factions/CIV/GenericCivilians/Character_CIV_Randomized.et"
+          m_sWPToSpawn "{4ECD14650D82F5CA}Prefabs/AI/Waypoints/AIWaypoint_Loiter_CO.et"
+         }
+        }
+        coords -722.794 -17.617 613.689
+       }
+       CIV_AI_CHAR_E5 {
+        components {
+         SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+          m_bShowDebugShapesInWorkbench 0
+          m_aActivationConditions {
+           SCR_ScenarioFrameworkDayTimeHourCondition "{695D40F393B6748B}" {
+            m_iMinHour 8
+            m_iMaxHour 17
+           }
+          }
+          m_aActivationActions {
+           SCR_ScenarioFrameworkActionAI "{695D40F0F2368894}" {
+            m_aAIActions {
+             SCR_ScenarioFrameworkAIActionDisableLOD "{68864D76EB9E8FB4}" {
+             }
+            }
+           }
+          }
+          m_bDynamicDespawn 1
+          m_iDynamicDespawnRange 500
+          m_aPlugins {
+           SCR_ScenarioFrameworkPluginOnDestroyEvent "{695D40FC1227E8CA}" {
+            m_aActionsOnDestroy {
+             SCR_ScenarioFrameworkActionIncrementCounter "{695D40FC29CD4590}" {
+              m_sCounterName "CivKillCounter_1"
+             }
+            }
+           }
+          }
+          m_sObjectToSpawn "{22E43956740A6794}Prefabs/Characters/Factions/CIV/GenericCivilians/Character_CIV_Randomized.et"
+          m_sWPToSpawn "{4ECD14650D82F5CA}Prefabs/AI/Waypoints/AIWaypoint_Loiter_CO.et"
+         }
+        }
+        coords -636.631 -20.081 637.723
+       }
+       CIV_AI_CHAR_E6 {
+        components {
+         SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+          m_bShowDebugShapesInWorkbench 0
+          m_aActivationConditions {
+           SCR_ScenarioFrameworkDayTimeHourCondition "{695D40F393B6748B}" {
+            m_iMinHour 8
+            m_iMaxHour 17
+           }
+          }
+          m_aActivationActions {
+           SCR_ScenarioFrameworkActionAI "{695D40F0F2368894}" {
+            m_aAIActions {
+             SCR_ScenarioFrameworkAIActionDisableLOD "{68864D76EB9E8FB4}" {
+             }
+            }
+           }
+          }
+          m_bDynamicDespawn 1
+          m_iDynamicDespawnRange 500
+          m_aPlugins {
+           SCR_ScenarioFrameworkPluginOnDestroyEvent "{695D40FC1227E8CA}" {
+            m_aActionsOnDestroy {
+             SCR_ScenarioFrameworkActionIncrementCounter "{695D40FC29CD4590}" {
+              m_sCounterName "CivKillCounter_1"
+             }
+            }
+           }
+          }
+          m_sObjectToSpawn "{22E43956740A6794}Prefabs/Characters/Factions/CIV/GenericCivilians/Character_CIV_Randomized.et"
+          m_sWPToSpawn "{4ECD14650D82F5CA}Prefabs/AI/Waypoints/AIWaypoint_Loiter_CO.et"
+         }
+        }
+        coords -664.365 -17.767 609.817
+       }
+       CIV_AI_CHAR_E7 {
+        components {
+         SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+          m_bShowDebugShapesInWorkbench 0
+          m_aActivationConditions {
+           SCR_ScenarioFrameworkDayTimeHourCondition "{695D40F393B6748B}" {
+            m_iMinHour 8
+            m_iMaxHour 17
+           }
+          }
+          m_aActivationActions {
+           SCR_ScenarioFrameworkActionAI "{695D40F0F2368894}" {
+            m_aAIActions {
+             SCR_ScenarioFrameworkAIActionDisableLOD "{68864D76EB9E8FB4}" {
+             }
+            }
+           }
+          }
+          m_bDynamicDespawn 1
+          m_iDynamicDespawnRange 500
+          m_aPlugins {
+           SCR_ScenarioFrameworkPluginOnDestroyEvent "{695D40FC1227E8CA}" {
+            m_aActionsOnDestroy {
+             SCR_ScenarioFrameworkActionIncrementCounter "{695D40FC29CD4590}" {
+              m_sCounterName "CivKillCounter_1"
+             }
+            }
+           }
+          }
+          m_sObjectToSpawn "{22E43956740A6794}Prefabs/Characters/Factions/CIV/GenericCivilians/Character_CIV_Randomized.et"
+          m_sWPToSpawn "{4ECD14650D82F5CA}Prefabs/AI/Waypoints/AIWaypoint_Loiter_CO.et"
+         }
+        }
+        coords -689.965 -20.164 652.807
+       }
+       CIV_AI_CHAR_E8 {
+        components {
+         SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+          m_bShowDebugShapesInWorkbench 0
+          m_aActivationConditions {
+           SCR_ScenarioFrameworkDayTimeCondition "{695D40F3E0550956}" {
+           }
+          }
+          m_aActivationActions {
+           SCR_ScenarioFrameworkActionAI "{695D40F0F2368894}" {
+            m_aAIActions {
+             SCR_ScenarioFrameworkAIActionDisableLOD "{68864D76EB9E8FB4}" {
+             }
+            }
+           }
+          }
+          m_bDynamicDespawn 1
+          m_iDynamicDespawnRange 500
+          m_aPlugins {
+           SCR_ScenarioFrameworkPluginOnDestroyEvent "{695D40FC1227E8CA}" {
+            m_aActionsOnDestroy {
+             SCR_ScenarioFrameworkActionIncrementCounter "{695D40FC29CD4590}" {
+              m_sCounterName "CivKillCounter_1"
+             }
+            }
+           }
+          }
+          m_sObjectToSpawn "{5882AE7A4543AFB4}Prefabs/Characters/Factions/CIV/Dockworker/Character_CIV_Dockworker_Randomized.et"
+          m_sWPToSpawn "{A88F0B6CF25BD1DE}Prefabs/AI/Waypoints/AIWaypoint_Scout.et"
+         }
+        }
+        coords -676.762 -19.535 649.318
+       }
+       CIV_AI_CHAR_E9 {
+        components {
+         SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+          m_bShowDebugShapesInWorkbench 0
+          m_aActivationConditions {
+           SCR_ScenarioFrameworkDayTimeCondition "{695D40F3E0550956}" {
+           }
+          }
+          m_aActivationActions {
+           SCR_ScenarioFrameworkActionAI "{695D40F0F2368894}" {
+            m_aAIActions {
+             SCR_ScenarioFrameworkAIActionDisableLOD "{68864D76EB9E8FB4}" {
+             }
+            }
+           }
+          }
+          m_bDynamicDespawn 1
+          m_iDynamicDespawnRange 500
+          m_aPlugins {
+           SCR_ScenarioFrameworkPluginOnDestroyEvent "{695D40FC1227E8CA}" {
+            m_aActionsOnDestroy {
+             SCR_ScenarioFrameworkActionIncrementCounter "{695D40FC29CD4590}" {
+              m_sCounterName "CivKillCounter_1"
+             }
+            }
+           }
+          }
+          m_sObjectToSpawn "{5882AE7A4543AFB4}Prefabs/Characters/Factions/CIV/Dockworker/Character_CIV_Dockworker_Randomized.et"
+          m_sWPToSpawn "{A88F0B6CF25BD1DE}Prefabs/AI/Waypoints/AIWaypoint_Scout.et"
+         }
+        }
+        coords -750.808 -16.885 611.446
+       }
+       CIV_AI_CHAR_E10 {
+        components {
+         SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+          m_bShowDebugShapesInWorkbench 0
+          m_aActivationConditions {
+           SCR_ScenarioFrameworkDayTimeCondition "{695D40F3E0550956}" {
+           }
+          }
+          m_aActivationActions {
+           SCR_ScenarioFrameworkActionAI "{695D40F0F2368894}" {
+            m_aAIActions {
+             SCR_ScenarioFrameworkAIActionDisableLOD "{68864D76EB9E8FB4}" {
+             }
+            }
+           }
+          }
+          m_bDynamicDespawn 1
+          m_iDynamicDespawnRange 500
+          m_aPlugins {
+           SCR_ScenarioFrameworkPluginOnDestroyEvent "{695D40FC1227E8CA}" {
+            m_aActionsOnDestroy {
+             SCR_ScenarioFrameworkActionIncrementCounter "{695D40FC29CD4590}" {
+              m_sCounterName "CivKillCounter_1"
+             }
+            }
+           }
+          }
+          m_sObjectToSpawn "{5882AE7A4543AFB4}Prefabs/Characters/Factions/CIV/Dockworker/Character_CIV_Dockworker_Randomized.et"
+          m_sWPToSpawn "{A88F0B6CF25BD1DE}Prefabs/AI/Waypoints/AIWaypoint_Scout.et"
+         }
+        }
+        coords -733.158 -18.439 634.407
+       }
+      }
+      $grp GenericEntity : "{AA01691FDC4E9167}Prefabs/Systems/ScenarioFramework/Components/Slot.et" {
+       Slot39 {
+        components {
+         SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+          m_bShowDebugShapesInWorkbench 0
+          m_bDynamicDespawn 1
+          m_iDynamicDespawnRange 500
+          m_bExcludeFromDynamicDespawn 1
+          m_sObjectToSpawn "{FB219B49A448A8EA}Prefabs/Vehicles/Wheeled/Ural4320/Ural4320_transport_covered_CIV_JZD.et"
+         }
+        }
+        coords -740.287 -17.222 612.7
+        angles 0.207 -79.173 3.68
+       }
+       Slot81 {
+        components {
+         SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+          m_bShowDebugShapesInWorkbench 0
+          m_bDynamicDespawn 1
+          m_iDynamicDespawnRange 500
+          m_bExcludeFromDynamicDespawn 1
+          m_sObjectToSpawn "{C7CE8044B5E301F5}Prefabs/Vehicles/Wheeled/UAZ452/UAZ452_transport_CIV_randomized.et"
+         }
+        }
+        coords -668.233 -17.714 607.189
+        angles -0.179 -78.481 0.877
+       }
+       Slot83 {
+        components {
+         SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+          m_bShowDebugShapesInWorkbench 0
+          m_bDynamicDespawn 1
+          m_iDynamicDespawnRange 500
+          m_bExcludeFromDynamicDespawn 1
+          m_sObjectToSpawn "{C7CE8044B5E301F5}Prefabs/Vehicles/Wheeled/UAZ452/UAZ452_transport_CIV_randomized.et"
+         }
+        }
+        coords -676.049 -17.832 610.306
+        angles -0.179 -78.481 0.877
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+ CIV_A3 {
+  components {
+   SCR_ScenarioFrameworkArea "{59E8CDC50969206E}" {
+    m_bDynamicDespawn 1
+    m_iDynamicDespawnRange 300
+   }
+  }
+  coords 2105.22 68.036 2329.956
+  {
+   GenericEntity HeiferPond_1 : "{5F9FFF4BF027B3A3}Prefabs/Systems/ScenarioFramework/Components/Layer.et" {
+    components {
+     SCR_ScenarioFrameworkLayerBase "{5A2283EA2A0B4B14}" {
+      m_sFactionKey "CIV"
+      m_bDynamicDespawn 1
+      m_iDynamicDespawnRange 300
+     }
+    }
+    coords 0 0 0
+    {
+     $grp GenericEntity : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
+      CIV_AI_CHAR_F1 {
+       components {
+        SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+         m_sFactionKey "CIV"
+         m_iRandomPercent 50
+         m_bEnableRepeatedSpawn 1
+         m_iRepeatedSpawnNumber 2
+         m_bShowDebugShapesInWorkbench 0
+         m_aActivationActions {
+          SCR_ScenarioFrameworkActionAI "{694A60E3E18CF79E}" {
+           m_aAIActions {
+            SCR_ScenarioFrameworkAIActionDisableLOD "{68864D76EB9E8FB4}" {
+            }
+           }
+          }
+         }
+         m_bDynamicDespawn 1
+         m_iDynamicDespawnRange 300
+         m_aPlugins {
+          SCR_ScenarioFrameworkPluginOnDestroyEvent "{695D40F47BA1555D}" {
+           m_aActionsOnDestroy {
+            SCR_ScenarioFrameworkActionIncrementCounter "{695D40F47F530B71}" {
+             m_sCounterName "CivKillCounter_1"
+            }
+           }
+          }
+          SCR_ScenarioFrameworkPlugin "{694E58E9674AD1D0}" {
+          }
+         }
+         m_sObjectToSpawn "{D97EAE64721478F3}Prefabs/Characters/Factions/CIV/ConstructionWorker/Character_CIV_ConstructionWorker_Randomized.et"
+         m_sWPToSpawn "{4ECD14650D82F5CA}Prefabs/AI/Waypoints/AIWaypoint_Loiter_CO.et"
+        }
+       }
+       coords 54.561 -5.164 -191.87
+      }
+      CIV_AI_CHAR_F2 {
+       components {
+        SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+         m_sFactionKey "CIV"
+         m_iRandomPercent 50
+         m_bEnableRepeatedSpawn 1
+         m_iRepeatedSpawnNumber 2
+         m_bShowDebugShapesInWorkbench 0
+         m_aActivationActions {
+          SCR_ScenarioFrameworkActionAI "{694A60E3E18CF79E}" {
+           m_aAIActions {
+            SCR_ScenarioFrameworkAIActionDisableLOD "{68864D76EB9E8FB4}" {
+            }
+           }
+          }
+         }
+         m_bDynamicDespawn 1
+         m_iDynamicDespawnRange 300
+         m_aPlugins {
+          SCR_ScenarioFrameworkPluginOnDestroyEvent "{695D40F47BA1555D}" {
+           m_aActionsOnDestroy {
+            SCR_ScenarioFrameworkActionIncrementCounter "{695D40F47F530B71}" {
+             m_sCounterName "CivKillCounter_1"
+            }
+           }
+          }
+         }
+         m_sObjectToSpawn "{D97EAE64721478F3}Prefabs/Characters/Factions/CIV/ConstructionWorker/Character_CIV_ConstructionWorker_Randomized.et"
+         m_sWPToSpawn "{4ECD14650D82F5CA}Prefabs/AI/Waypoints/AIWaypoint_Loiter_CO.et"
+        }
+       }
+       coords 208.06 31.441 -6.788
+      }
+      CIV_AI_CHAR_F3 {
+       components {
+        SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+         m_sFactionKey "CIV"
+         m_iRandomPercent 50
+         m_bEnableRepeatedSpawn 1
+         m_iRepeatedSpawnNumber 2
+         m_bShowDebugShapesInWorkbench 0
+         m_aActivationActions {
+          SCR_ScenarioFrameworkActionAI "{694A60E3E18CF79E}" {
+           m_aAIActions {
+            SCR_ScenarioFrameworkAIActionDisableLOD "{68864D76EB9E8FB4}" {
+            }
+           }
+          }
+         }
+         m_bDynamicDespawn 1
+         m_iDynamicDespawnRange 300
+         m_aPlugins {
+          SCR_ScenarioFrameworkPluginOnDestroyEvent "{695D40F47BA1555D}" {
+           m_aActionsOnDestroy {
+            SCR_ScenarioFrameworkActionIncrementCounter "{695D40F47F530B71}" {
+             m_sCounterName "CivKillCounter_1"
+            }
+           }
+          }
+         }
+         m_sObjectToSpawn "{22E43956740A6794}Prefabs/Characters/Factions/CIV/GenericCivilians/Character_CIV_Randomized.et"
+         m_sWPToSpawn "{4ECD14650D82F5CA}Prefabs/AI/Waypoints/AIWaypoint_Loiter_CO.et"
+        }
+       }
+       coords -134.009 -26.568 336.058
+      }
+     }
+    }
+   }
+  }
+ }
+}

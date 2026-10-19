@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{D1DAF6B7B2D475F1}Configs/Loadouts/US/GreenBerets/Suppressed/Loadout_US_SF_Rifleman_S_DXTR.conf"
+ Configurations {
+  CONFResourceClass PC {
+  }
+  CONFResourceClass XBOX_ONE : PC {
+  }
+  CONFResourceClass XBOX_SERIES : PC {
+  }
+  CONFResourceClass PS4 : PC {
+  }
+  CONFResourceClass PS5 : PC {
+  }
+  CONFResourceClass HEADLESS : PC {
+  }
+ }
+}

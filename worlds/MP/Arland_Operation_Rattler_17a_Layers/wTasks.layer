@@ -1,0 +1,3040 @@
+$grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Components/Area.et" {
+ Tasks_US_A1 {
+  components {
+   SCR_ScenarioFrameworkArea "{59E8CDC50969206E}" {
+    m_iDynamicDespawnRange 300
+    m_bExcludeFromDynamicDespawn 1
+   }
+  }
+  coords 2074.521 89.122 2274.912
+  {
+   $grp GenericEntity : "{5AF3BFDA2EAE56EA}Prefabs/Systems/ScenarioFramework/Components/LayerTask.et" {
+    EXFIL_1 {
+     components {
+      SCR_ScenarioFrameworkLayerBase "{5A2283E9F84958A1}" {
+       m_SpawnChildren RANDOM_ONE
+       m_sFactionKey "US"
+       m_eActivationType ON_TRIGGER_ACTIVATION
+       m_bExcludeFromDynamicDespawn 1
+      }
+     }
+     coords 0 0 0
+     {
+      $grp GenericEntity : "{246BEC080F393398}Prefabs/Systems/ScenarioFramework/Components/LayerTaskMove.et" {
+       RookeryPoint_L1 {
+        components {
+         SCR_ScenarioFrameworkLayerTaskMove "{5A2283E9F84958A1}" {
+          m_sFactionKey "US"
+          m_sTaskTitle "EXFIL"
+          m_bCalculateProgressBarOnCompletedTasks 0
+         }
+        }
+        coords -738.341 -83.724 -1136.498
+        {
+         $grp GenericEntity : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
+          SlotAI66 {
+           components {
+            SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+             m_sFactionKey "CIV"
+             m_iRandomPercent 50
+             m_sObjectToSpawn "{22E43956740A6794}Prefabs/Characters/Factions/CIV/GenericCivilians/Character_CIV_Randomized.et"
+            }
+           }
+          }
+          SlotAI78 {
+           components {
+            SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+             m_sObjectToSpawn "{6307F42403E9B8A4}Prefabs/Groups/INDFOR/Group_FIA_SharpshooterTeam.et"
+            }
+           }
+           coords 26.053 12.533 6.717
+          }
+         }
+         GenericEntity SlotExtraction3 : "{9C47DECB98FDA4DA}Prefabs/Systems/ScenarioFramework/Components/SlotExtraction.et" {
+          components {
+           SCR_ScenarioFrameworkSlotExtraction "{5A1EEEC837EEA27B}" {
+            m_sFactionKey "US"
+            m_iRepeatedSpawnNumber 1
+            m_bShowDebugShapesInWorkbench 0
+            m_aPlugins {
+             SCR_ScenarioFrameworkPluginTrigger "{5A6C6D099D49E4BA}" {
+              m_sActivatedByThisFaction "US"
+             }
+            }
+            m_sOverrideObjectDisplayName "SIERRA"
+            m_sTaskTitle "EXFIL"
+            m_sTaskDescription "Exfiltration"
+            m_sTaskIconName "EXFIL"
+            m_aActionsOnFinished {
+             SCR_ScenarioFrameworkActionEndMission "{688312EB6466DBED}" {
+              m_bOverrideGameOverType 1
+             }
+            }
+           }
+          }
+          coords 0 0 0
+         }
+         GenericEntity Slot99 : "{AA01691FDC4E9167}Prefabs/Systems/ScenarioFramework/Components/Slot.et" {
+          components {
+           SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+            m_sObjectToSpawn "{49E2D1A3DE5ED007}Prefabs/Props/Agriculture/Beehive_01/Beehive_01_stack.et"
+           }
+          }
+         }
+        }
+       }
+       BaldRidge_L1 {
+        components {
+         SCR_ScenarioFrameworkLayerTaskMove "{5A2283E9F84958A1}" {
+          m_sFactionKey "US"
+          m_sTaskTitle "EXFIL"
+          m_bCalculateProgressBarOnCompletedTasks 0
+         }
+        }
+        coords 203.791 -69.156 -1531.688
+        {
+         GenericEntity SlotAI23 : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
+          components {
+           SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+            m_sFactionKey "CIV"
+            m_iRandomPercent 50
+            m_sObjectToSpawn "{22E43956740A6794}Prefabs/Characters/Factions/CIV/GenericCivilians/Character_CIV_Randomized.et"
+           }
+          }
+          coords -22.697 -17.959 -27.864
+         }
+         GenericEntity SlotExtraction4 : "{9C47DECB98FDA4DA}Prefabs/Systems/ScenarioFramework/Components/SlotExtraction.et" {
+          components {
+           SCR_ScenarioFrameworkSlotExtraction "{5A1EEEC837EEA27B}" {
+            m_sFactionKey "US"
+            m_iRepeatedSpawnNumber 1
+            m_bShowDebugShapesInWorkbench 0
+            m_aPlugins {
+             SCR_ScenarioFrameworkPluginTrigger "{5A6C6D099D49E4BA}" {
+              m_sActivatedByThisFaction "US"
+             }
+            }
+            m_sOverrideObjectDisplayName "UNIFORM"
+            m_sTaskTitle "EXFIL"
+            m_sTaskDescription "Exfiltration"
+            m_sTaskIconName "EXFIL"
+            m_aActionsOnFinished {
+             SCR_ScenarioFrameworkActionEndMission "{688312EB44518D94}" {
+              m_bOverrideGameOverType 1
+             }
+            }
+           }
+          }
+          coords -22.697 -17.959 -27.864
+         }
+         GenericEntity Slot85 : "{AA01691FDC4E9167}Prefabs/Systems/ScenarioFramework/Components/Slot.et" {
+          components {
+           SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+            m_sObjectToSpawn "{49E2D1A3DE5ED007}Prefabs/Props/Agriculture/Beehive_01/Beehive_01_stack.et"
+           }
+          }
+          coords -22.697 -17.959 -27.864
+         }
+        }
+       }
+       GullIsland_L1 {
+        components {
+         SCR_ScenarioFrameworkLayerTaskMove "{5A2283E9F84958A1}" {
+          m_bCalculateProgressBarOnCompletedTasks 0
+         }
+        }
+        coords 0 0 0
+        {
+         GenericEntity SlotAI65 : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
+          components {
+           SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+            m_iRandomPercent 50
+            m_sObjectToSpawn "{1F468430E5AB477E}Prefabs/Groups/BLUFOR/GreenBerets/Suppressed/Group_US_GreenBeret_ReconSquad.et"
+            m_sWPToSpawn "{4ECD14650D82F5CA}Prefabs/AI/Waypoints/AIWaypoint_Loiter_CO.et"
+           }
+          }
+          coords -1204.164 -86.552 -911.721
+         }
+         GenericEntity SlotExtraction8 : "{9C47DECB98FDA4DA}Prefabs/Systems/ScenarioFramework/Components/SlotExtraction.et" {
+          components {
+           SCR_ScenarioFrameworkSlotExtraction "{5A1EEEC837EEA27B}" {
+            m_sFactionKey "US"
+            m_iRepeatedSpawnNumber 1
+            m_bShowDebugShapesInWorkbench 0
+            m_aPlugins {
+             SCR_ScenarioFrameworkPluginTrigger "{5A6C6D099D49E4BA}" {
+              m_sActivatedByThisFaction "US"
+             }
+            }
+            m_sOverrideObjectDisplayName "ZULU"
+            m_sTaskTitle "EXFIL"
+            m_sTaskDescription "Exfiltration"
+            m_sTaskIconName "EXFIL"
+            m_aActionsOnFinished {
+             SCR_ScenarioFrameworkActionEndMission "{692F0D06CBBBCF71}" {
+              m_bOverrideGameOverType 1
+             }
+            }
+           }
+          }
+          coords -1204.164 -86.552 -911.721
+         }
+         GenericEntity Slot98 : "{AA01691FDC4E9167}Prefabs/Systems/ScenarioFramework/Components/Slot.et" {
+          components {
+           SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+            m_sObjectToSpawn "{49E2D1A3DE5ED007}Prefabs/Props/Agriculture/Beehive_01/Beehive_01_stack.et"
+           }
+          }
+          coords -1204.164 -86.552 -911.721
+         }
+        }
+       }
+      }
+     }
+    }
+    EXFIL_2 {
+     components {
+      SCR_ScenarioFrameworkLayerTask "{5A2283E9F84958A1}" {
+       m_SpawnChildren RANDOM_ONE
+       m_eActivationType ON_TRIGGER_ACTIVATION
+      }
+     }
+     coords 0 0 0
+     {
+      $grp GenericEntity : "{246BEC080F393398}Prefabs/Systems/ScenarioFramework/Components/LayerTaskMove.et" {
+       Beauregard_L2 {
+        components {
+         SCR_ScenarioFrameworkLayerTaskMove "{5A2283E9F84958A1}" {
+          m_sFactionKey "US"
+          m_bShowDebugShapesInWorkbench 1
+          m_sTaskTitle "EXFIL"
+          m_bCalculateProgressBarOnCompletedTasks 0
+         }
+        }
+        coords 1267.618 -88.374 13
+        {
+         $grp GenericEntity : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
+          SlotAI25 {
+           components {
+            SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+             m_sFactionKey "CIV"
+             m_iRandomPercent 50
+             m_sObjectToSpawn "{22E43956740A6794}Prefabs/Characters/Factions/CIV/GenericCivilians/Character_CIV_Randomized.et"
+            }
+           }
+          }
+          SlotAI74 {
+           components {
+            SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+             m_sFactionKey "FIA"
+             m_sObjectToSpawn "{6E725D44CA973C24}Prefabs/Groups/INDFOR/Group_FIA_SentryTeam.et"
+             m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{69097CF8D86667CF}" {
+              m_aLayerName {
+               "SlotWaypoint132"
+              }
+             }
+            }
+           }
+           coords -503.603 58.216 158.283
+          }
+         }
+         GenericEntity SlotExtraction1 : "{9C47DECB98FDA4DA}Prefabs/Systems/ScenarioFramework/Components/SlotExtraction.et" {
+          components {
+           SCR_ScenarioFrameworkSlotExtraction "{5A1EEEC837EEA27B}" {
+            m_sFactionKey "US"
+            m_iRepeatedSpawnNumber 1
+            m_bShowDebugShapesInWorkbench 0
+            m_aPlugins {
+             SCR_ScenarioFrameworkPluginTrigger "{5A6C6D099D49E4BA}" {
+              m_sActivatedByThisFaction "US"
+             }
+            }
+            m_sOverrideObjectDisplayName "WHISKEY"
+            m_sTaskTitle "EXFIL"
+            m_sTaskDescription "Exfiltration"
+            m_sTaskIconName "EXFIL"
+            m_aActionsOnFinished {
+             SCR_ScenarioFrameworkActionEndMission "{688312EB44518D94}" {
+              m_bOverrideGameOverType 1
+             }
+            }
+           }
+          }
+         }
+         GenericEntity Slot87 : "{AA01691FDC4E9167}Prefabs/Systems/ScenarioFramework/Components/Slot.et" {
+          components {
+           SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+            m_sObjectToSpawn "{49E2D1A3DE5ED007}Prefabs/Props/Agriculture/Beehive_01/Beehive_01_stack.et"
+           }
+          }
+         }
+         GenericEntity SlotWaypoint132 : "{EBD91177954E8236}Prefabs/Systems/ScenarioFramework/Components/SlotWaypoint.et" {
+          components {
+           SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+            m_bShowDebugShapesInWorkbench 0
+            m_Waypoint SCR_ScenarioFrameworkWaypointLoiterCO "{69097CFF02E46128}" {
+             m_fCompletionRadius 150
+            }
+           }
+          }
+          coords -84.517 11.704 52.188
+         }
+        }
+       }
+       Beauregard_L1 {
+        components {
+         SCR_ScenarioFrameworkLayerTaskMove "{5A2283E9F84958A1}" {
+          m_sFactionKey "US"
+          m_bShowDebugShapesInWorkbench 1
+          m_sTaskTitle "EXFIL"
+          m_bCalculateProgressBarOnCompletedTasks 0
+         }
+        }
+        coords 1515.92 -86.81 536.172
+        angles 0 -94.656 0
+        {
+         GenericEntity SlotAI24 : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
+          components {
+           SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+            m_sFactionKey "CIV"
+            m_iRandomPercent 50
+            m_sObjectToSpawn "{22E43956740A6794}Prefabs/Characters/Factions/CIV/GenericCivilians/Character_CIV_Randomized.et"
+           }
+          }
+          coords -0.112 -0.089 -0.622
+         }
+         GenericEntity SlotExtraction6 : "{9C47DECB98FDA4DA}Prefabs/Systems/ScenarioFramework/Components/SlotExtraction.et" {
+          components {
+           SCR_ScenarioFrameworkSlotExtraction "{5A1EEEC837EEA27B}" {
+            m_sFactionKey "US"
+            m_iRepeatedSpawnNumber 1
+            m_bShowDebugShapesInWorkbench 0
+            m_aPlugins {
+             SCR_ScenarioFrameworkPluginTrigger "{5A6C6D099D49E4BA}" {
+              m_sActivatedByThisFaction "US"
+             }
+            }
+            m_sOverrideObjectDisplayName "VICTOR"
+            m_sTaskTitle "EXFIL"
+            m_sTaskDescription "Exfiltration"
+            m_sTaskIconName "EXFIL"
+            m_aActionsOnFinished {
+             SCR_ScenarioFrameworkActionEndMission "{688312EB44518D94}" {
+              m_bOverrideGameOverType 1
+             }
+            }
+           }
+          }
+         }
+         GenericEntity Slot86 : "{AA01691FDC4E9167}Prefabs/Systems/ScenarioFramework/Components/Slot.et" {
+          components {
+           SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+            m_sObjectToSpawn "{49E2D1A3DE5ED007}Prefabs/Props/Agriculture/Beehive_01/Beehive_01_stack.et"
+           }
+          }
+         }
+        }
+       }
+       Beauregard_L3 {
+        components {
+         SCR_ScenarioFrameworkLayerTaskMove "{5A2283E9F84958A1}" {
+          m_sFactionKey "US"
+          m_sTaskTitle "EXFIL"
+          m_bCalculateProgressBarOnCompletedTasks 0
+         }
+        }
+        coords 910.32 -80.937 1061.331
+        angles 0 -166.307 0
+        {
+         $grp GenericEntity : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
+          SlotAI31 {
+           components {
+            SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+             m_sFactionKey "CIV"
+             m_iRandomPercent 50
+             m_sObjectToSpawn "{22E43956740A6794}Prefabs/Characters/Factions/CIV/GenericCivilians/Character_CIV_Randomized.et"
+            }
+           }
+          }
+          SlotAI75 {
+           components {
+            SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+             m_sFactionKey "FIA"
+             m_iRandomPercent 50
+             m_bShowDebugShapesInWorkbench 0
+             m_bRandomizePerFaction 1
+             m_eEntityCatalogType GROUP
+             m_aIncludedEditableEntityLabels {
+             }
+             m_sWPToSpawn "{4ECD14650D82F5CA}Prefabs/AI/Waypoints/AIWaypoint_Loiter_CO.et"
+            }
+           }
+           coords -144.44 -6.66 -58.892
+           angles 0 166.307 0
+          }
+         }
+         GenericEntity SlotExtraction7 : "{9C47DECB98FDA4DA}Prefabs/Systems/ScenarioFramework/Components/SlotExtraction.et" {
+          components {
+           SCR_ScenarioFrameworkSlotExtraction "{5A1EEEC837EEA27B}" {
+            m_sFactionKey "US"
+            m_iRepeatedSpawnNumber 1
+            m_bShowDebugShapesInWorkbench 0
+            m_aPlugins {
+             SCR_ScenarioFrameworkPluginTrigger "{5A6C6D099D49E4BA}" {
+              m_sActivatedByThisFaction "US"
+             }
+            }
+            m_sOverrideObjectDisplayName "X-RAY"
+            m_sTaskTitle "EXFIL"
+            m_sTaskDescription "Exfiltration"
+            m_sTaskIconName "EXFIL"
+            m_aActionsOnFinished {
+             SCR_ScenarioFrameworkActionEndMission "{688312EB44518D94}" {
+              m_bOverrideGameOverType 1
+             }
+            }
+           }
+          }
+         }
+         GenericEntity Slot88 : "{AA01691FDC4E9167}Prefabs/Systems/ScenarioFramework/Components/Slot.et" {
+          components {
+           SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+            m_sObjectToSpawn "{49E2D1A3DE5ED007}Prefabs/Props/Agriculture/Beehive_01/Beehive_01_stack.et"
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+    EXFIL_3 {
+     components {
+      SCR_ScenarioFrameworkLayerTask "{5A2283E9F84958A1}" {
+       m_SpawnChildren RANDOM_ONE
+       m_eActivationType ON_TRIGGER_ACTIVATION
+      }
+     }
+     coords 0 0 0
+     {
+      $grp GenericEntity : "{246BEC080F393398}Prefabs/Systems/ScenarioFramework/Components/LayerTaskMove.et" {
+       BlackPond_L1 {
+        components {
+         SCR_ScenarioFrameworkLayerTaskMove "{5A2283E9F84958A1}" {
+          m_sFactionKey "US"
+          m_sTaskTitle "EXFIL"
+          m_bCalculateProgressBarOnCompletedTasks 0
+         }
+        }
+        coords -45.874 -77.546 -532.024
+        {
+         $grp GenericEntity : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
+          SlotAI32 {
+           components {
+            SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+             m_sFactionKey "CIV"
+             m_iRandomPercent 50
+             m_sObjectToSpawn "{22E43956740A6794}Prefabs/Characters/Factions/CIV/GenericCivilians/Character_CIV_Randomized.et"
+            }
+           }
+          }
+          SlotAI76 {
+           components {
+            SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+             m_sFactionKey "FIA"
+             m_iRandomPercent 75
+             m_bRandomizePerFaction 1
+             m_eEntityCatalogType GROUP
+             m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{69097CF94D8B8874}" {
+              m_aLayerName {
+               "SlotWaypoint133"
+              }
+             }
+            }
+           }
+           coords 337.72 71.357 87.456
+          }
+          SlotAI77 {
+           components {
+            SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+             m_sFactionKey "USSR"
+             m_iRandomPercent 75
+             m_bRandomizePerFaction 1
+             m_eEntityCatalogType GROUP
+             m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{69097CF94274A2BA}" {
+              m_aLayerName {
+               "SlotWaypoint133"
+              }
+             }
+            }
+           }
+           coords -208.747 19.035 304.253
+          }
+         }
+         GenericEntity SlotExtraction5 : "{9C47DECB98FDA4DA}Prefabs/Systems/ScenarioFramework/Components/SlotExtraction.et" {
+          components {
+           SCR_ScenarioFrameworkSlotExtraction "{5A1EEEC837EEA27B}" {
+            m_sFactionKey "US"
+            m_iRepeatedSpawnNumber 1
+            m_bShowDebugShapesInWorkbench 0
+            m_aPlugins {
+             SCR_ScenarioFrameworkPluginTrigger "{5A6C6D099D49E4BA}" {
+              m_sActivatedByThisFaction "US"
+             }
+            }
+            m_sOverrideObjectDisplayName "YANKEE"
+            m_sTaskTitle "EXFIL"
+            m_sTaskDescription "Exfiltration"
+            m_sTaskIconName "EXFIL"
+            m_aActionsOnFinished {
+             SCR_ScenarioFrameworkActionEndMission "{688312EB44518D94}" {
+              m_bOverrideGameOverType 1
+             }
+            }
+           }
+          }
+         }
+         GenericEntity Slot89 : "{AA01691FDC4E9167}Prefabs/Systems/ScenarioFramework/Components/Slot.et" {
+          components {
+           SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+            m_sObjectToSpawn "{49E2D1A3DE5ED007}Prefabs/Props/Agriculture/Beehive_01/Beehive_01_stack.et"
+           }
+          }
+         }
+         GenericEntity SlotWaypoint133 : "{EBD91177954E8236}Prefabs/Systems/ScenarioFramework/Components/SlotWaypoint.et" {
+          components {
+           SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+            m_bShowDebugShapesInWorkbench 0
+            m_Waypoint SCR_ScenarioFrameworkWaypointPatrol "{695F7DF5696D439B}" {
+            }
+           }
+          }
+          coords 1.061 -0.976 106.924
+         }
+        }
+       }
+       Airfield_L1 {
+        components {
+         SCR_ScenarioFrameworkLayerTaskMove "{5A2283E9F84958A1}" {
+          m_sFactionKey "US"
+          m_sTaskTitle "EXFIL"
+          m_bCalculateProgressBarOnCompletedTasks 0
+         }
+        }
+        coords -1401.76 -81.974 652.15
+        {
+         $grp GenericEntity : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
+          SlotAI12 {
+           components {
+            SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+             m_sFactionKey "CIV"
+             m_iRandomPercent 50
+             m_bShowDebugShapesInWorkbench 0
+             m_bDynamicDespawn 1
+             m_iDynamicDespawnRange 150
+             m_sObjectToSpawn "{22E43956740A6794}Prefabs/Characters/Factions/CIV/GenericCivilians/Character_CIV_Randomized.et"
+            }
+           }
+           coords 0.672 -0.116 0.692
+          }
+          SlotAI71 {
+           components {
+            SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+             m_sFactionKey "USSR"
+             m_iRandomPercent 50
+             m_bShowDebugShapesInWorkbench 0
+             m_sObjectToSpawn "{CB58D90EA14430AD}Prefabs/Groups/OPFOR/Group_USSR_SentryTeam.et"
+             m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{69097CE0285D1A77}" {
+              m_aLayerName {
+               "SlotWaypoint131"
+              }
+             }
+             m_sWPToSpawn "{4ECD14650D82F5CA}Prefabs/AI/Waypoints/AIWaypoint_Loiter_CO.et"
+            }
+           }
+           coords 312.739 35.471 -43.943
+          }
+         }
+         GenericEntity SlotExtraction2 : "{9C47DECB98FDA4DA}Prefabs/Systems/ScenarioFramework/Components/SlotExtraction.et" {
+          components {
+           SCR_ScenarioFrameworkSlotExtraction "{5A1EEEC837EEA27B}" {
+            m_sFactionKey "US"
+            m_iRepeatedSpawnNumber 1
+            m_bShowDebugShapesInWorkbench 0
+            m_aPlugins {
+             SCR_ScenarioFrameworkPluginTrigger "{5A6C6D099D49E4BA}" {
+              m_sActivatedByThisFaction "US"
+             }
+            }
+            m_sOverrideObjectDisplayName "TANGO"
+            m_sTaskTitle "EXFIL"
+            m_sTaskDescription "Exfiltration"
+            m_sTaskIconName "EXFIL"
+            m_aActionsOnFinished {
+             SCR_ScenarioFrameworkActionEndMission "{688312EB699239F1}" {
+              m_bOverrideGameOverType 1
+              m_eOverriddenGameOverType FACTION_DRAW
+             }
+            }
+           }
+          }
+          coords 0 0 0
+         }
+         GenericEntity Slot40 : "{AA01691FDC4E9167}Prefabs/Systems/ScenarioFramework/Components/Slot.et" {
+          components {
+           SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+            m_sObjectToSpawn "{49E2D1A3DE5ED007}Prefabs/Props/Agriculture/Beehive_01/Beehive_01_stack.et"
+           }
+          }
+          coords 0 0 0
+         }
+         GenericEntity SlotWaypoint131 : "{EBD91177954E8236}Prefabs/Systems/ScenarioFramework/Components/SlotWaypoint.et" {
+          components {
+           SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+            m_bShowDebugShapesInWorkbench 0
+            m_Waypoint SCR_ScenarioFrameworkWaypointScout "{69097CE1CF3694D9}" {
+             m_fCompletionRadius 150
+            }
+           }
+          }
+          coords 61.029 28.184 -59.589
+         }
+        }
+       }
+       AdderHill_L1 {
+        components {
+         SCR_ScenarioFrameworkLayerTaskMove "{5A2283E9F84958A1}" {
+          m_sFactionKey "US"
+          m_sTaskTitle "EXFIL"
+          m_bCalculateProgressBarOnCompletedTasks 0
+         }
+        }
+        coords -584.307 -86.376 1244.517
+        {
+         $grp GenericEntity : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
+          SlotAI14 {
+           components {
+            SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+             m_sFactionKey "CIV"
+             m_iRandomPercent 50
+             m_bShowDebugShapesInWorkbench 0
+             m_bDynamicDespawn 1
+             m_iDynamicDespawnRange 150
+             m_sObjectToSpawn "{22E43956740A6794}Prefabs/Characters/Factions/CIV/GenericCivilians/Character_CIV_Randomized.et"
+            }
+           }
+           coords 0.672 -0.067 0.692
+          }
+          SlotAI91 {
+           components {
+            SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+             m_sFactionKey "USSR"
+             m_iRandomPercent 50
+             m_bShowDebugShapesInWorkbench 0
+             m_sObjectToSpawn "{CB58D90EA14430AD}Prefabs/Groups/OPFOR/Group_USSR_SentryTeam.et"
+             m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{69097CE0285D1A77}" {
+              m_aLayerName {
+               "SlotWaypoint131"
+              }
+             }
+             m_sWPToSpawn "{4ECD14650D82F5CA}Prefabs/AI/Waypoints/AIWaypoint_Loiter_CO.et"
+            }
+           }
+           coords 312.739 7.614 -43.943
+          }
+         }
+         GenericEntity SlotExtraction9 : "{9C47DECB98FDA4DA}Prefabs/Systems/ScenarioFramework/Components/SlotExtraction.et" {
+          components {
+           SCR_ScenarioFrameworkSlotExtraction "{5A1EEEC837EEA27B}" {
+            m_sFactionKey "US"
+            m_iRepeatedSpawnNumber 1
+            m_bShowDebugShapesInWorkbench 0
+            m_aPlugins {
+             SCR_ScenarioFrameworkPluginTrigger "{5A6C6D099D49E4BA}" {
+              m_sActivatedByThisFaction "US"
+             }
+            }
+            m_sOverrideObjectDisplayName "TANGO"
+            m_sTaskTitle "EXFIL"
+            m_sTaskDescription "Exfiltration"
+            m_sTaskIconName "EXFIL"
+            m_aActionsOnFinished {
+             SCR_ScenarioFrameworkActionEndMission "{688312EB699239F1}" {
+              m_bOverrideGameOverType 1
+              m_eOverriddenGameOverType FACTION_DRAW
+             }
+            }
+           }
+          }
+          coords 0 0 0
+         }
+         GenericEntity Slot31 : "{AA01691FDC4E9167}Prefabs/Systems/ScenarioFramework/Components/Slot.et" {
+          components {
+           SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+            m_sObjectToSpawn "{49E2D1A3DE5ED007}Prefabs/Props/Agriculture/Beehive_01/Beehive_01_stack.et"
+           }
+          }
+          coords 0 0 0
+         }
+         GenericEntity SlotWaypoint99 : "{EBD91177954E8236}Prefabs/Systems/ScenarioFramework/Components/SlotWaypoint.et" {
+          components {
+           SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+            m_bShowDebugShapesInWorkbench 0
+            m_Waypoint SCR_ScenarioFrameworkWaypointScout "{69097CE1CF3694D9}" {
+             m_fCompletionRadius 150
+            }
+           }
+          }
+          coords -65.927 29.325 -135.163
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+ Tasks_US_A2 {
+  components {
+   SCR_ScenarioFrameworkArea "{59E8CDC50969206E}" {
+    m_iDynamicDespawnRange 300
+   }
+  }
+  coords 2074.521 89.122 2274.912
+  {
+   GenericEntity Kill_FIA1 : "{5AF3BFDA2EAE56EA}Prefabs/Systems/ScenarioFramework/Components/LayerTask.et" {
+    components {
+     SCR_ScenarioFrameworkLayerBase "{5A2283E9F84958A1}" {
+      m_SpawnChildren RANDOM_ONE
+     }
+    }
+    coords 0 0 0
+    {
+     $grp GenericEntity : "{2008B4EE6C4D528E}Prefabs/Systems/ScenarioFramework/Components/LayerTaskKill.et" {
+      Arleville_2 {
+       components {
+        SCR_ScenarioFrameworkLayerTaskKill "{5B02763B6A6D6C4B}" {
+         m_sTaskTitle "Eliminate FIA Leader"
+         m_bProgressBar 1
+         m_EntityToAttachGetter SCR_ScenarioFrameworkGetSpawnedEntity "{68C2502045CE4A60}" {
+          m_sLayerName "SlotKill6"
+         }
+         m_fMarkerUpdateInterval 3
+        }
+       }
+       coords 657.347 -11.59 -628.645
+       {
+        GenericEntity Arleville_2_WPS : "{5F9FFF4BF027B3A3}Prefabs/Systems/ScenarioFramework/Components/Layer.et" {
+         coords -657.347 11.59 628.645
+         {
+          $grp GenericEntity : "{EBD91177954E8236}Prefabs/Systems/ScenarioFramework/Components/SlotWaypoint.et" {
+           SlotWaypoint156 {
+            components {
+             SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+              m_bShowDebugShapesInWorkbench 0
+              m_Waypoint SCR_ScenarioFrameworkWaypointObservationPost "{68EB46215B703DCF}" {
+              }
+             }
+            }
+            coords 587.637 -10.912 -536.311
+           }
+           SlotWaypoint157 {
+            components {
+             SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+              m_bShowDebugShapesInWorkbench 0
+              m_Waypoint SCR_ScenarioFrameworkWaypointObservationPost "{68EB46215B703DCF}" {
+              }
+             }
+            }
+            coords 521.598 -13.239 -517.247
+           }
+           SlotWaypoint158 {
+            components {
+             SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+              m_bShowDebugShapesInWorkbench 0
+              m_Waypoint SCR_ScenarioFrameworkWaypointObservationPost "{68EB46215B703DCF}" {
+              }
+             }
+            }
+            coords 613.476 -11.597 -623.08
+           }
+           SlotWaypoint159 {
+            components {
+             SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+              m_bShowDebugShapesInWorkbench 0
+              m_Waypoint SCR_ScenarioFrameworkWaypointObservationPost "{68EB46215B703DCF}" {
+              }
+             }
+            }
+            coords 706.57 -15.703 -571.748
+           }
+           SlotWaypoint160 {
+            components {
+             SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+              m_bShowDebugShapesInWorkbench 0
+              m_Waypoint SCR_ScenarioFrameworkWaypointObservationPost "{68EB46215B703DCF}" {
+              }
+             }
+            }
+            coords 781.698 -17.119 -578.545
+           }
+           SlotWaypoint161 {
+            components {
+             SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+              m_bShowDebugShapesInWorkbench 0
+              m_Waypoint SCR_ScenarioFrameworkWaypointObservationPost "{68EB46215B703DCF}" {
+              }
+             }
+            }
+            coords 925.033 -30.582 -478.211
+           }
+           SlotWaypoint162 {
+            components {
+             SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+              m_bShowDebugShapesInWorkbench 0
+              m_Waypoint SCR_ScenarioFrameworkWaypointObservationPost "{68EB46215B703DCF}" {
+              }
+             }
+            }
+            coords 871.659 -21.512 -698.191
+           }
+           SlotWaypoint163 {
+            components {
+             SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+              m_bShowDebugShapesInWorkbench 0
+              m_Waypoint SCR_ScenarioFrameworkWaypointObservationPost "{68EB46215B703DCF}" {
+              }
+             }
+            }
+            coords 718.188 -26.831 -778.011
+           }
+           SlotWaypoint164 {
+            components {
+             SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+              m_bShowDebugShapesInWorkbench 0
+              m_Waypoint SCR_ScenarioFrameworkWaypointObservationPost "{68EB46215B703DCF}" {
+              }
+             }
+            }
+            coords 986.357 -16.229 -695.013
+           }
+           SlotWaypoint165 {
+            components {
+             SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+              m_bShowDebugShapesInWorkbench 0
+              m_Waypoint SCR_ScenarioFrameworkWaypointCycle "{68EB46216D2ED8C4}" {
+               m_aLayersWithWaypointsToCycle {
+                "Arleville_2_WPS"
+               }
+               m_bUseRandomOrder 1
+              }
+             }
+            }
+            coords 625.726 -11.654 -610.586
+           }
+          }
+         }
+        }
+        GenericEntity SlotKill6 : "{C70DC6CBD1AAEC9A}Prefabs/Systems/ScenarioFramework/Components/SlotKill.et" {
+         components {
+          SCR_ScenarioFrameworkSlotKill "{5B02763C1EAA0BF1}" {
+           m_sFactionKey "FIA"
+           m_bShowDebugShapesInWorkbench 0
+           m_sObjectToSpawn "{854C04F0EA2129CC}Prefabs/Characters/Factions/INDFOR/FIA/Character_FIA_Unarmed.et"
+           m_sOverrideObjectDisplayName "FIA Officer"
+           m_sTaskTitle "Terminate the FIA Leader"
+           m_sTaskDescription "Likes to take long walks around Beauregard. Usually unarmed. Normally has a guard detachment. "
+           m_sTaskIconName "Terminate the FIA Leader"
+           m_sTaskExecutionBriefing "Terminate the %1. Identified by field cap and lack of armament. Positive dead check. Coordinates will be updated as necessary."
+           m_aActionsOnFinished {
+            SCR_ScenarioFrameworkActionSpawnObjects "{68E2061FB0E067B6}" {
+             m_aNameOfObjectsToSpawnOnActivation {
+              "Offensive_FIA_1"
+             }
+            }
+            SCR_ScenarioFrameworkActionSpawnObjects "{695D3387AEAAC05E}" {
+             m_aNameOfObjectsToSpawnOnActivation {
+              "EXFIL_1"
+             }
+            }
+            SCR_ScenarioFrameworkActionIncrementCounter "{69605452BB1E7C30}" {
+             m_sCounterName "KillTaskCounter_1"
+            }
+           }
+           m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{68EB4621E0FFFDCA}" {
+            m_aLayerName {
+             "SlotWaypoint165"
+            }
+           }
+           m_bSpawnAIOnWPPos 0
+           m_sWPToSpawn "{22A875E30470BD4F}Prefabs/AI/Waypoints/AIWaypoint_Patrol.et"
+          }
+         }
+         coords -36.863 -0.009 6.293
+        }
+       }
+      }
+      Arleville_3 {
+       components {
+        SCR_ScenarioFrameworkLayerTaskKill "{5B02763B6A6D6C4B}" {
+         m_sTaskTitle "Eliminate FIA Leader"
+         m_bProgressBar 1
+         m_EntityToAttachGetter SCR_ScenarioFrameworkGetSpawnedEntity "{68C25020519FCB3B}" {
+          m_sLayerName "SlotKill7"
+         }
+         m_fMarkerUpdateInterval 3
+        }
+       }
+       coords 986.802 -16.122 -700.466
+       {
+        GenericEntity SlotAI64 : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
+         components {
+          SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+           m_sObjectToSpawn "{BF1E43FF39AA526B}Prefabs/Characters/Factions/INDFOR/FIA/Character_FIA_Scout.et"
+          }
+         }
+         coords 138.179 -8.14 -73.839
+        }
+        GenericEntity SlotKill7 : "{C70DC6CBD1AAEC9A}Prefabs/Systems/ScenarioFramework/Components/SlotKill.et" {
+         components {
+          SCR_ScenarioFrameworkSlotKill "{5B02763C1EAA0BF1}" {
+           m_sFactionKey "FIA"
+           m_bShowDebugShapesInWorkbench 0
+           m_sObjectToSpawn "{854C04F0EA2129CC}Prefabs/Characters/Factions/INDFOR/FIA/Character_FIA_Unarmed.et"
+           m_sOverrideObjectDisplayName "FIA Officer"
+           m_sTaskTitle "Terminate the FIA Leader"
+           m_sTaskDescription "Likes to take long walks around Beauregard. Usually unarmed. Normally has a guard detachment. "
+           m_sTaskIconName "Terminate the FIA Leader"
+           m_sTaskExecutionBriefing "Terminate the %1. Identified by field cap and lack of armament. Positive dead check. Coordinates will be updated as necessary."
+           m_aActionsOnFinished {
+            SCR_ScenarioFrameworkActionSpawnObjects "{68E2061FB0E067B6}" {
+             m_aNameOfObjectsToSpawnOnActivation {
+              "Offensive_FIA_1"
+             }
+            }
+            SCR_ScenarioFrameworkActionSpawnObjects "{695D3387AEAAC05E}" {
+             m_aNameOfObjectsToSpawnOnActivation {
+              "EXFIL_1"
+             }
+            }
+            SCR_ScenarioFrameworkActionIncrementCounter "{69605452BB1E7C30}" {
+             m_sCounterName "KillTaskCounter_1"
+            }
+           }
+           m_bSpawnAIOnWPPos 0
+           m_sWPToSpawn "{4ECD14650D82F5CA}Prefabs/AI/Waypoints/AIWaypoint_Loiter_CO.et"
+          }
+         }
+         coords 146.165 -9.56 -89.503
+        }
+       }
+      }
+      Church_1 {
+       components {
+        SCR_ScenarioFrameworkLayerTaskKill "{5B02763B6A6D6C4B}" {
+         m_sTaskTitle "Eliminate FIA Leader"
+         m_bProgressBar 1
+         m_EntityToAttachGetter SCR_ScenarioFrameworkGetSpawnedEntity "{68C250206AA2D45C}" {
+          m_sLayerName "SlotKill8"
+         }
+         m_fMarkerUpdateInterval 3
+        }
+       }
+       coords 1038.175 -73.112 446.452
+       {
+        GenericEntity SlotKill8 : "{C70DC6CBD1AAEC9A}Prefabs/Systems/ScenarioFramework/Components/SlotKill.et" {
+         components {
+          SCR_ScenarioFrameworkSlotKill "{5B02763C1EAA0BF1}" {
+           m_bShowDebugShapesInWorkbench 0
+           m_sObjectToSpawn "{854C04F0EA2129CC}Prefabs/Characters/Factions/INDFOR/FIA/Character_FIA_Unarmed.et"
+           m_sOverrideObjectDisplayName "FIA Officer"
+           m_sTaskTitle "Terminate the FIA Leader"
+           m_sTaskDescription "Likes to take long walks around Beauregard. Usually unarmed. Normally has a guard detachment. "
+           m_sTaskIconName "Terminate the FIA Leader"
+           m_aActionsOnFinished {
+            SCR_ScenarioFrameworkActionSpawnObjects "{68E2061FB0E067B6}" {
+             m_aNameOfObjectsToSpawnOnActivation {
+              "Offensive_FIA_1"
+             }
+            }
+            SCR_ScenarioFrameworkActionSpawnObjects "{695D3387AEAAC05E}" {
+             m_aNameOfObjectsToSpawnOnActivation {
+              "EXFIL_1"
+             }
+            }
+            SCR_ScenarioFrameworkActionIncrementCounter "{69605452BB1E7C30}" {
+             m_sCounterName "KillTaskCounter_1"
+            }
+           }
+           m_bSpawnAIOnWPPos 0
+           m_sWPToSpawn "{4ECD14650D82F5CA}Prefabs/AI/Waypoints/AIWaypoint_Loiter_CO.et"
+          }
+         }
+         coords 0 0 0
+        }
+       }
+      }
+      Cemetary_4 {
+       components {
+        SCR_ScenarioFrameworkLayerTaskKill "{5B02763B6A6D6C4B}" {
+         m_sTaskTitle "Eliminate FIA Leader"
+         m_bProgressBar 1
+         m_EntityToAttachGetter SCR_ScenarioFrameworkGetSpawnedEntity "{68C25020627F44A9}" {
+          m_sLayerName "SlotKill9"
+         }
+         m_fMarkerUpdateInterval 3
+        }
+       }
+       coords 995.311 -51.511 267.96
+       {
+        GenericEntity Cemetary_4_WPS : "{5F9FFF4BF027B3A3}Prefabs/Systems/ScenarioFramework/Components/Layer.et" {
+         coords -995.311 51.511 -267.96
+         {
+          $grp GenericEntity : "{EBD91177954E8236}Prefabs/Systems/ScenarioFramework/Components/SlotWaypoint.et" {
+           SlotWaypoint177 {
+            components {
+             SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+              m_bShowDebugShapesInWorkbench 0
+              m_Waypoint SCR_ScenarioFrameworkWaypointCycle "{69037E88BC17107D}" {
+               m_bUseRandomOrder 1
+              }
+             }
+            }
+            coords 986.909 -54.827 255.095
+           }
+           SlotWaypoint178 {
+            components {
+             SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+              m_bShowDebugShapesInWorkbench 0
+              m_Waypoint SCR_ScenarioFrameworkWaypointLoiterCO "{69037E8859773C5D}" {
+               m_fCompletionRadius 25
+               m_sWaypointPrefab "{97FB527ECC7CA49E}Prefabs/AI/Waypoints/AIWaypoint_ObservationPost.et"
+              }
+             }
+            }
+            coords 967.747 -57.376 278.21
+           }
+           SlotWaypoint179 {
+            components {
+             SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+              m_bShowDebugShapesInWorkbench 0
+              m_Waypoint SCR_ScenarioFrameworkWaypointLoiterCO "{69037E8859773C5D}" {
+               m_fCompletionRadius 25
+               m_sWaypointPrefab "{97FB527ECC7CA49E}Prefabs/AI/Waypoints/AIWaypoint_ObservationPost.et"
+              }
+             }
+            }
+            coords 1038.487 -45.132 144.889
+           }
+           SlotWaypoint180 {
+            components {
+             SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+              m_bShowDebugShapesInWorkbench 0
+              m_Waypoint SCR_ScenarioFrameworkWaypointLoiterCO "{69037E8859773C5D}" {
+               m_fCompletionRadius 25
+               m_sWaypointPrefab "{97FB527ECC7CA49E}Prefabs/AI/Waypoints/AIWaypoint_ObservationPost.et"
+              }
+             }
+            }
+            coords 981.79 -41.904 126.574
+           }
+           SlotWaypoint181 {
+            components {
+             SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+              m_bShowDebugShapesInWorkbench 0
+              m_Waypoint SCR_ScenarioFrameworkWaypointLoiterCO "{69037E8859773C5D}" {
+               m_fCompletionRadius 25
+               m_sWaypointPrefab "{97FB527ECC7CA49E}Prefabs/AI/Waypoints/AIWaypoint_ObservationPost.et"
+              }
+             }
+            }
+            coords 935.504 -44.22 172.27
+           }
+           SlotWaypoint182 {
+            components {
+             SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+              m_bShowDebugShapesInWorkbench 0
+              m_Waypoint SCR_ScenarioFrameworkWaypointLoiterCO "{69037E8859773C5D}" {
+               m_fCompletionRadius 25
+               m_sWaypointPrefab "{97FB527ECC7CA49E}Prefabs/AI/Waypoints/AIWaypoint_ObservationPost.et"
+              }
+             }
+            }
+            coords 1036.75 -73.122 469.073
+           }
+           SlotWaypoint183 {
+            components {
+             SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+              m_bShowDebugShapesInWorkbench 0
+              m_Waypoint SCR_ScenarioFrameworkWaypointLoiterCO "{69037E8859773C5D}" {
+               m_fCompletionRadius 25
+               m_sWaypointPrefab "{97FB527ECC7CA49E}Prefabs/AI/Waypoints/AIWaypoint_ObservationPost.et"
+              }
+             }
+            }
+            coords 1245.394 -87.182 626.789
+           }
+          }
+         }
+        }
+        GenericEntity SlotKill9 : "{C70DC6CBD1AAEC9A}Prefabs/Systems/ScenarioFramework/Components/SlotKill.et" {
+         components {
+          SCR_ScenarioFrameworkSlotKill "{5B02763C1EAA0BF1}" {
+           m_sFactionKey "FIA"
+           m_bShowDebugShapesInWorkbench 0
+           m_sObjectToSpawn "{854C04F0EA2129CC}Prefabs/Characters/Factions/INDFOR/FIA/Character_FIA_Unarmed.et"
+           m_sOverrideObjectDisplayName "FIA Officer"
+           m_sTaskTitle "Terminate the FIA Leader"
+           m_sTaskDescription "Likes to take long walks around Beauregard. Usually unarmed. Normally has a guard detachment. "
+           m_sTaskIconName "Terminate the FIA Leader"
+           m_sTaskExecutionBriefing "Terminate the %1. Identified by field cap and lack of armament. Positive dead check. Coordinates will be updated as necessary."
+           m_aActionsOnFinished {
+            SCR_ScenarioFrameworkActionSpawnObjects "{68E2061FB0E067B6}" {
+             m_aNameOfObjectsToSpawnOnActivation {
+              "Offensive_FIA_1"
+             }
+            }
+            SCR_ScenarioFrameworkActionSpawnObjects "{695D3387AEAAC05E}" {
+             m_aNameOfObjectsToSpawnOnActivation {
+              "EXFIL_1"
+             }
+            }
+            SCR_ScenarioFrameworkActionIncrementCounter "{69605452BB1E7C30}" {
+             m_sCounterName "KillTaskCounter_1"
+            }
+           }
+           m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{69037E883776565A}" {
+            m_aLayerName {
+             "SlotWaypoint177"
+            }
+           }
+           m_bSpawnAIOnWPPos 0
+           m_sWPToSpawn "{22A875E30470BD4F}Prefabs/AI/Waypoints/AIWaypoint_Patrol.et"
+          }
+         }
+         coords 0 0 0
+        }
+        GenericEntity SlotDefend36 : "{E123BAC59A9B3D5F}Prefabs/Systems/ScenarioFramework/Components/SlotDefend.et" {
+         components {
+          SCR_ScenarioFrameworkSlotAI "{5C52E161597D867A}" {
+           m_bShowDebugShapesInWorkbench 0
+           m_sObjectToSpawn "{6E725D44CA973C24}Prefabs/Groups/INDFOR/Group_FIA_SentryTeam.et"
+           m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{69037E8838F422E6}" {
+            m_aLayerName {
+             "SlotWaypoint177"
+            }
+           }
+           m_bSpawnAIOnWPPos 0
+          }
+         }
+         coords 2.068 -3.459 -3.809
+        }
+       }
+      }
+      Harbor_1 {
+       components {
+        SCR_ScenarioFrameworkLayerTaskKill "{5B02763B6A6D6C4B}" {
+         m_sTaskTitle "Eliminate FIA Leader"
+         m_bProgressBar 1
+         m_EntityToAttachGetter SCR_ScenarioFrameworkGetSpawnedEntity "{68C25020FB7D8B6B}" {
+          m_sLayerName "SlotKill10"
+         }
+         m_fMarkerUpdateInterval 3
+        }
+       }
+       coords 1180.585 -86.958 608.299
+       {
+        GenericEntity Slot97 : "{AA01691FDC4E9167}Prefabs/Systems/ScenarioFramework/Components/Slot.et" {
+         components {
+          SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+           m_bShowDebugShapesInWorkbench 0
+          }
+         }
+         coords -4.613 0.094 -3.726
+         angles -0.739 -34.301 0.504
+        }
+        GenericEntity SlotKill10 : "{C70DC6CBD1AAEC9A}Prefabs/Systems/ScenarioFramework/Components/SlotKill.et" {
+         components {
+          SCR_ScenarioFrameworkSlotKill "{5B02763C1EAA0BF1}" {
+           m_sFactionKey "FIA"
+           m_bShowDebugShapesInWorkbench 0
+           m_sObjectToSpawn "{854C04F0EA2129CC}Prefabs/Characters/Factions/INDFOR/FIA/Character_FIA_Unarmed.et"
+           m_sOverrideObjectDisplayName "FIA Officer"
+           m_sTaskTitle "Terminate the FIA Leader"
+           m_sTaskDescription "Likes to take long walks around Beauregard. Usually unarmed. Normally has a guard detachment. "
+           m_sTaskIconName "Terminate the FIA Leader"
+           m_sTaskExecutionBriefing "Terminate the %1. Identified by field cap and lack of armament. Positive dead check. Coordinates will be updated as necessary."
+           m_aActionsOnFinished {
+            SCR_ScenarioFrameworkActionSpawnObjects "{68E2061FB0E067B6}" {
+             m_aNameOfObjectsToSpawnOnActivation {
+              "Offensive_FIA_1"
+             }
+            }
+            SCR_ScenarioFrameworkActionSpawnObjects "{695D3387AEAAC05E}" {
+             m_aNameOfObjectsToSpawnOnActivation {
+              "EXFIL_1"
+             }
+            }
+            SCR_ScenarioFrameworkActionIncrementCounter "{69605452BB1E7C30}" {
+             m_sCounterName "KillTaskCounter_1"
+            }
+           }
+           m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{68D277CE82200C60}" {
+            m_aLayerName {
+             "SlotWaypoint148"
+            }
+           }
+           m_bSpawnAIOnWPPos 0
+           m_sWPToSpawn "{4ECD14650D82F5CA}Prefabs/AI/Waypoints/AIWaypoint_Loiter_CO.et"
+          }
+         }
+         coords 36.297 -0.164 -7.699
+        }
+        GenericEntity SlotDefend37 : "{E123BAC59A9B3D5F}Prefabs/Systems/ScenarioFramework/Components/SlotDefend.et" {
+         components {
+          SCR_ScenarioFrameworkSlotAI "{5C52E161597D867A}" {
+           m_bShowDebugShapesInWorkbench 0
+           m_sObjectToSpawn "{6E725D44CA973C24}Prefabs/Groups/INDFOR/Group_FIA_SentryTeam.et"
+          }
+         }
+         coords 28.595 -0.164 -0.647
+        }
+        GenericEntity SlotWaypoint148 : "{EBD91177954E8236}Prefabs/Systems/ScenarioFramework/Components/SlotWaypoint.et" {
+         components {
+          SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+           m_bShowDebugShapesInWorkbench 0
+           m_Waypoint SCR_ScenarioFrameworkWaypointDefend "{68D247C51A4ED28C}" {
+            m_sWaypointPrefab "{4ECD14650D82F5CA}Prefabs/AI/Waypoints/AIWaypoint_Loiter_CO.et"
+           }
+          }
+         }
+         coords 24.903 -0.164 0.425
+        }
+       }
+      }
+      GullBay_1 {
+       components {
+        SCR_ScenarioFrameworkLayerTaskKill "{5B02763B6A6D6C4B}" {
+         m_sTaskTitle "Eliminate FIA Leader"
+         m_bProgressBar 1
+         m_EntityToAttachGetter SCR_ScenarioFrameworkGetSpawnedEntity "{68C25020A1582786}" {
+          m_sLayerName "SlotKill16"
+         }
+         m_fMarkerUpdateInterval 3
+        }
+       }
+       coords -190.596 -88.833 -729.879
+       angles 0 -72.814 0
+       {
+        GenericEntity Slot96 : "{AA01691FDC4E9167}Prefabs/Systems/ScenarioFramework/Components/Slot.et" {
+         components {
+          SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+           m_bShowDebugShapesInWorkbench 0
+           m_sObjectToSpawn "{F7E9AA0C813EABDA}Prefabs/Vehicles/Wheeled/UAZ469/UAZ469_FIA.et"
+          }
+         }
+         coords 3.492 2.368 -17.499
+         angles 8.109 -60.324 2.143
+        }
+        GenericEntity SlotKill16 : "{C70DC6CBD1AAEC9A}Prefabs/Systems/ScenarioFramework/Components/SlotKill.et" {
+         components {
+          SCR_ScenarioFrameworkSlotKill "{5B02763C1EAA0BF1}" {
+           m_sFactionKey "FIA"
+           m_bShowDebugShapesInWorkbench 0
+           m_sObjectToSpawn "{854C04F0EA2129CC}Prefabs/Characters/Factions/INDFOR/FIA/Character_FIA_Unarmed.et"
+           m_sOverrideObjectDisplayName "FIA Officer"
+           m_sTaskTitle "Terminate the FIA Leader"
+           m_sTaskDescription "Likes to take long walks around Beauregard. Usually unarmed. Normally has a guard detachment. "
+           m_sTaskIconName "Terminate the FIA Leader"
+           m_sTaskExecutionBriefing "Terminate the %1. Identified by field cap and lack of armament. Positive dead check. Coordinates will be updated as necessary."
+           m_aActionsOnFinished {
+            SCR_ScenarioFrameworkActionSpawnObjects "{68E2061FB0E067B6}" {
+             m_aNameOfObjectsToSpawnOnActivation {
+              "Offensive_FIA_1"
+             }
+            }
+            SCR_ScenarioFrameworkActionSpawnObjects "{695D3387AEAAC05E}" {
+             m_aNameOfObjectsToSpawnOnActivation {
+              "EXFIL_1"
+             }
+            }
+            SCR_ScenarioFrameworkActionIncrementCounter "{69605452BB1E7C30}" {
+             m_sCounterName "KillTaskCounter_1"
+            }
+           }
+           m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{68D247CB9E303BFD}" {
+            m_aLayerName {
+             "SlotWaypoint147"
+            }
+           }
+           m_bSpawnAIOnWPPos 0
+           m_sWPToSpawn "{22A875E30470BD4F}Prefabs/AI/Waypoints/AIWaypoint_Patrol.et"
+          }
+         }
+         coords 26.214 2.407 -18.714
+        }
+        GenericEntity SlotDefend32 : "{E123BAC59A9B3D5F}Prefabs/Systems/ScenarioFramework/Components/SlotDefend.et" {
+         components {
+          SCR_ScenarioFrameworkSlotAI "{5C52E161597D867A}" {
+           m_bShowDebugShapesInWorkbench 0
+           m_sObjectToSpawn "{6E725D44CA973C24}Prefabs/Groups/INDFOR/Group_FIA_SentryTeam.et"
+          }
+         }
+         coords 25.189 2.517 -20.432
+         angles 0 72.814 0
+        }
+        GenericEntity SlotWaypoint147 : "{EBD91177954E8236}Prefabs/Systems/ScenarioFramework/Components/SlotWaypoint.et" {
+         components {
+          SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+           m_bShowDebugShapesInWorkbench 0
+           m_Waypoint SCR_ScenarioFrameworkWaypointDefend "{68D247C9186B790F}" {
+            m_sWaypointPrefab "{4ECD14650D82F5CA}Prefabs/AI/Waypoints/AIWaypoint_Loiter_CO.et"
+           }
+          }
+         }
+         coords 25.044 2.545 -21.444
+         angles 0 -100.534 0
+        }
+       }
+      }
+      Highfield_1 {
+       components {
+        SCR_ScenarioFrameworkLayerTaskKill "{5B02763B6A6D6C4B}" {
+         m_sTaskTitle "Eliminate FIA Leader"
+         m_bProgressBar 1
+         m_EntityToAttachGetter SCR_ScenarioFrameworkGetSpawnedEntity "{68C25020BFE0BF23}" {
+          m_sLayerName "SlotKill17"
+         }
+         m_fMarkerUpdateInterval 3
+        }
+       }
+       coords 273.491 -23.123 -552.098
+       angles 0 173.348 0
+       {
+        GenericEntity Slot94 : "{AA01691FDC4E9167}Prefabs/Systems/ScenarioFramework/Components/Slot.et" {
+         components {
+          SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+           m_bShowDebugShapesInWorkbench 0
+           m_sObjectToSpawn "{F7E9AA0C813EABDA}Prefabs/Vehicles/Wheeled/UAZ469/UAZ469_FIA.et"
+          }
+         }
+         coords 19.1 0.001 6.328
+         angles 0 -133.44 0
+        }
+        GenericEntity SlotKill17 : "{C70DC6CBD1AAEC9A}Prefabs/Systems/ScenarioFramework/Components/SlotKill.et" {
+         components {
+          SCR_ScenarioFrameworkSlotKill "{5B02763C1EAA0BF1}" {
+           m_sFactionKey "FIA"
+           m_bShowDebugShapesInWorkbench 0
+           m_sObjectToSpawn "{854C04F0EA2129CC}Prefabs/Characters/Factions/INDFOR/FIA/Character_FIA_Unarmed.et"
+           m_sOverrideObjectDisplayName "FIA Officer"
+           m_sTaskTitle "Terminate the FIA Leader"
+           m_sTaskDescription "Likes to take long walks around Beauregard. Usually unarmed. Normally has a guard detachment. "
+           m_sTaskIconName "Terminate the FIA Leader"
+           m_sTaskExecutionBriefing "Terminate the %1. Identified by field cap and lack of armament. Positive dead check. Coordinates will be updated as necessary."
+           m_aActionsOnFinished {
+            SCR_ScenarioFrameworkActionSpawnObjects "{68E2061FB0E067B6}" {
+             m_aNameOfObjectsToSpawnOnActivation {
+              "Offensive_FIA_1"
+             }
+            }
+            SCR_ScenarioFrameworkActionSpawnObjects "{695D3387AEAAC05E}" {
+             m_aNameOfObjectsToSpawnOnActivation {
+              "EXFIL_1"
+             }
+            }
+            SCR_ScenarioFrameworkActionIncrementCounter "{69605452BB1E7C30}" {
+             m_sCounterName "KillTaskCounter_1"
+            }
+           }
+           m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{68D247C86CE46A6F}" {
+            m_aLayerName {
+             "SlotWaypoint144"
+            }
+           }
+           m_bSpawnAIOnWPPos 0
+           m_sWPToSpawn "{22A875E30470BD4F}Prefabs/AI/Waypoints/AIWaypoint_Patrol.et"
+          }
+         }
+         coords 0 0 0
+        }
+        GenericEntity SlotDefend35 : "{E123BAC59A9B3D5F}Prefabs/Systems/ScenarioFramework/Components/SlotDefend.et" {
+         components {
+          SCR_ScenarioFrameworkSlotAI "{5C52E161597D867A}" {
+           m_bShowDebugShapesInWorkbench 0
+           m_sObjectToSpawn "{6E725D44CA973C24}Prefabs/Groups/INDFOR/Group_FIA_SentryTeam.et"
+          }
+         }
+         coords -8.485 0.001 6.214
+         angles 0 -100.534 0
+        }
+        GenericEntity SlotWaypoint145 : "{EBD91177954E8236}Prefabs/Systems/ScenarioFramework/Components/SlotWaypoint.et" {
+         components {
+          SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+           m_bShowDebugShapesInWorkbench 0
+           m_Waypoint SCR_ScenarioFrameworkWaypointDefend "{68D247C9186B790F}" {
+            m_sWaypointPrefab "{4ECD14650D82F5CA}Prefabs/AI/Waypoints/AIWaypoint_Loiter_CO.et"
+           }
+          }
+         }
+         coords -3.222 0.001 11.54
+         angles 0 -173.348 0
+        }
+       }
+      }
+      MossHill_1 {
+       components {
+        SCR_ScenarioFrameworkLayerTaskKill "{5B02763B6A6D6C4B}" {
+         m_sTaskTitle "Eliminate FIA Leader"
+         m_bProgressBar 1
+         m_EntityToAttachGetter SCR_ScenarioFrameworkGetSpawnedEntity "{68C250204ACFE679}" {
+          m_sLayerName "SlotKill18"
+         }
+         m_fMarkerUpdateInterval 3
+        }
+       }
+       coords 223.756 1.007 -1022.104
+       {
+        GenericEntity Slot95 : "{AA01691FDC4E9167}Prefabs/Systems/ScenarioFramework/Components/Slot.et" {
+         components {
+          SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+           m_bShowDebugShapesInWorkbench 0
+           m_sObjectToSpawn "{BDE16A6AE9942D44}Prefabs/Vehicles/Wheeled/UAZ452/UAZ452_transport_FIA.et"
+          }
+         }
+         coords 20.133 0.811 16.951
+         angles 29.87 -2.212 -4.435
+        }
+        GenericEntity SlotKill18 : "{C70DC6CBD1AAEC9A}Prefabs/Systems/ScenarioFramework/Components/SlotKill.et" {
+         components {
+          SCR_ScenarioFrameworkSlotKill "{5B02763C1EAA0BF1}" {
+           m_sFactionKey "FIA"
+           m_bShowDebugShapesInWorkbench 0
+           m_sObjectToSpawn "{854C04F0EA2129CC}Prefabs/Characters/Factions/INDFOR/FIA/Character_FIA_Unarmed.et"
+           m_sOverrideObjectDisplayName "FIA Officer"
+           m_sTaskTitle "Terminate the FIA Leader"
+           m_sTaskDescription "Likes to take long walks around Beauregard. Usually unarmed. Normally has a guard detachment. "
+           m_sTaskIconName "Terminate the FIA Leader"
+           m_sTaskExecutionBriefing "Terminate the %1. Identified by field cap and lack of armament. Positive dead check. Coordinates will be updated as necessary."
+           m_aActionsOnFinished {
+            SCR_ScenarioFrameworkActionSpawnObjects "{68E2061FB0E067B6}" {
+             m_aNameOfObjectsToSpawnOnActivation {
+              "Offensive_FIA_1"
+             }
+            }
+            SCR_ScenarioFrameworkActionSpawnObjects "{695D3387AEAAC05E}" {
+             m_aNameOfObjectsToSpawnOnActivation {
+              "EXFIL_1"
+             }
+            }
+            SCR_ScenarioFrameworkActionIncrementCounter "{69605452BB1E7C30}" {
+             m_sCounterName "KillTaskCounter_1"
+            }
+           }
+           m_bSpawnAIOnWPPos 0
+           m_sWPToSpawn "{22A875E30470BD4F}Prefabs/AI/Waypoints/AIWaypoint_Patrol.et"
+          }
+         }
+         coords 0 0 0
+        }
+        GenericEntity SlotDefend34 : "{E123BAC59A9B3D5F}Prefabs/Systems/ScenarioFramework/Components/SlotDefend.et" {
+         components {
+          SCR_ScenarioFrameworkSlotAI "{5C52E161597D867A}" {
+           m_bShowDebugShapesInWorkbench 0
+           m_sObjectToSpawn "{6E725D44CA973C24}Prefabs/Groups/INDFOR/Group_FIA_SentryTeam.et"
+           m_bSpawnAIOnWPPos 0
+          }
+         }
+         coords 12.118 0.139 6.577
+        }
+        GenericEntity SlotWaypoint146 : "{EBD91177954E8236}Prefabs/Systems/ScenarioFramework/Components/SlotWaypoint.et" {
+         components {
+          SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+           m_bShowDebugShapesInWorkbench 0
+          }
+         }
+         coords 8.373 -0.257 -4.258
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+ Tasks_US_A5 {
+  components {
+   SCR_ScenarioFrameworkArea "{59E8CDC50969206E}" {
+    m_bDynamicDespawn 1
+    m_iDynamicDespawnRange 300
+   }
+  }
+  coords 2074.521 89.122 2274.912
+  {
+   $grp GenericEntity : "{5AF3BFDA2EAE56EA}Prefabs/Systems/ScenarioFramework/Components/LayerTask.et" {
+    Secondary_2 {
+     components {
+      SCR_ScenarioFrameworkLayerBase "{5A2283E9F84958A1}" {
+       m_SpawnChildren RANDOM_MULTIPLE
+       m_sFactionKey "US"
+       m_iRandomPercent 60
+       m_eActivationType ON_INIT
+       m_bDynamicDespawn 1
+       m_iDynamicDespawnRange 250
+      }
+     }
+     {
+      $grp GenericEntity : "{5EDF39860639027D}Prefabs/Systems/ScenarioFramework/Components/LayerTaskDestroy.et" {
+       LayerTaskDestroy1 {
+        components {
+         SCR_ScenarioFrameworkLayerTaskDestroy "{5A6513F41BA457C8}" {
+          m_bDynamicDespawn 1
+          m_iDynamicDespawnRange 300
+          m_bCalculateProgressBarOnCompletedTasks 0
+          m_eTaskNotificationSettings 0
+          m_bIsOptional 1
+          m_sParentLayerTask "Secondary_2"
+         }
+        }
+        coords -726 -80.729 -419.793
+        {
+         GenericEntity SlotDestroy1 : "{7586595959BA2D99}Prefabs/Systems/ScenarioFramework/Components/SlotDestroy.et" {
+          components {
+           SCR_ScenarioFrameworkSlotDestroy "{5A22E1D6276BD209}" {
+            m_bShowDebugShapesInWorkbench 0
+            m_bDynamicDespawn 1
+            m_bExcludeFromDynamicDespawn 1
+            m_sObjectToSpawn "{98225ED6D5F724D7}Prefabs/Vehicles/Helicopters/Mi8MT/Mi8MT_armed_gunship_empty.et"
+            m_aActionsOnFinished {
+             SCR_ScenarioFrameworkActionIncrementCounter "{696054518531392E}" {
+              m_sCounterName "DestroyTaskCounter_1"
+             }
+            }
+           }
+          }
+          coords 0 0 0
+         }
+        }
+       }
+       LayerTaskDestroy2 {
+        components {
+         SCR_ScenarioFrameworkLayerTaskDestroy "{5A6513F41BA457C8}" {
+          m_bDynamicDespawn 1
+          m_iDynamicDespawnRange 300
+          m_bCalculateProgressBarOnCompletedTasks 0
+          m_eTaskNotificationSettings 0
+          m_bIsOptional 1
+          m_sParentLayerTask "Secondary_2"
+         }
+        }
+        coords -134.169 -31.904 1007.084
+        {
+         GenericEntity SlotDestroy2 : "{7586595959BA2D99}Prefabs/Systems/ScenarioFramework/Components/SlotDestroy.et" {
+          components {
+           SCR_ScenarioFrameworkSlotDestroy "{5A22E1D6276BD209}" {
+            m_sFactionKey "USSR"
+            m_bShowDebugShapesInWorkbench 0
+            m_bDynamicDespawn 1
+            m_bExcludeFromDynamicDespawn 1
+            m_bRandomizePerFaction 1
+            m_eEntityCatalogType VEHICLE
+            m_aIncludedEditableEntityLabels {
+             VEHICLE_TRUCK
+            }
+            m_aActionsOnFinished {
+             SCR_ScenarioFrameworkActionIncrementCounter "{696054518531392E}" {
+              m_sCounterName "DestroyTaskCounter_1"
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+       LayerTaskDestroy3 {
+        components {
+         SCR_ScenarioFrameworkLayerTaskDestroy "{5A6513F41BA457C8}" {
+          m_bDynamicDespawn 1
+          m_iDynamicDespawnRange 300
+          m_bCalculateProgressBarOnCompletedTasks 0
+          m_eTaskNotificationSettings 0
+          m_bIsOptional 1
+          m_sParentLayerTask "Secondary_2"
+         }
+        }
+        coords -852.957 -88.191 1002.84
+        {
+         GenericEntity SlotDestroy3 : "{7586595959BA2D99}Prefabs/Systems/ScenarioFramework/Components/SlotDestroy.et" {
+          components {
+           SCR_ScenarioFrameworkSlotDestroy "{5A22E1D6276BD209}" {
+            m_sFactionKey "USSR"
+            m_bShowDebugShapesInWorkbench 0
+            m_bDynamicDespawn 1
+            m_bExcludeFromDynamicDespawn 1
+            m_bRandomizePerFaction 1
+            m_eEntityCatalogType VEHICLE
+            m_aActionsOnFinished {
+             SCR_ScenarioFrameworkActionIncrementCounter "{696054518531392E}" {
+              m_sCounterName "DestroyTaskCounter_1"
+             }
+            }
+           }
+          }
+          coords 0 0 0
+         }
+        }
+       }
+       LayerTaskDestroy4 {
+        components {
+         SCR_ScenarioFrameworkLayerTaskDestroy "{5A6513F41BA457C8}" {
+          m_bDynamicDespawn 1
+          m_iDynamicDespawnRange 300
+          m_bCalculateProgressBarOnCompletedTasks 0
+          m_eTaskNotificationSettings 0
+          m_bIsOptional 1
+          m_sParentLayerTask "Secondary_2"
+         }
+        }
+        coords 1014.253 -75.973 665.015
+        {
+         GenericEntity SlotDestroy4 : "{7586595959BA2D99}Prefabs/Systems/ScenarioFramework/Components/SlotDestroy.et" {
+          components {
+           SCR_ScenarioFrameworkSlotDestroy "{5A22E1D6276BD209}" {
+            m_sFactionKey "FIA"
+            m_bShowDebugShapesInWorkbench 0
+            m_bDynamicDespawn 1
+            m_bExcludeFromDynamicDespawn 1
+            m_bRandomizePerFaction 1
+            m_eEntityCatalogType VEHICLE
+            m_aIncludedEditableEntityLabels {
+             VEHICLE_HELICOPTER
+             VEHICLE_TRUCK
+             VEHICLE_APC
+            }
+            m_aActionsOnFinished {
+             SCR_ScenarioFrameworkActionIncrementCounter "{696054518531392E}" {
+              m_sCounterName "DestroyTaskCounter_1"
+             }
+            }
+           }
+          }
+          coords 0 0 0
+         }
+        }
+       }
+       LayerTaskDestroy5 {
+        components {
+         SCR_ScenarioFrameworkLayerTaskDestroy "{5A6513F41BA457C8}" {
+          m_bDynamicDespawn 1
+          m_iDynamicDespawnRange 300
+          m_bCalculateProgressBarOnCompletedTasks 0
+          m_eTaskNotificationSettings 0
+          m_bIsOptional 1
+          m_sParentLayerTask "Secondary_2"
+         }
+        }
+        coords 557.49 -6.723 -458.689
+        {
+         GenericEntity SlotDestroy5 : "{7586595959BA2D99}Prefabs/Systems/ScenarioFramework/Components/SlotDestroy.et" {
+          components {
+           SCR_ScenarioFrameworkSlotDestroy "{5A22E1D6276BD209}" {
+            m_sFactionKey "FIA"
+            m_bShowDebugShapesInWorkbench 0
+            m_bDynamicDespawn 1
+            m_bExcludeFromDynamicDespawn 1
+            m_bRandomizePerFaction 1
+            m_eEntityCatalogType VEHICLE
+            m_aIncludedEditableEntityLabels {
+             VEHICLE_HELICOPTER
+             VEHICLE_TRUCK
+             VEHICLE_APC
+            }
+            m_aActionsOnFinished {
+             SCR_ScenarioFrameworkActionIncrementCounter "{696054518531392E}" {
+              m_sCounterName "DestroyTaskCounter_1"
+             }
+            }
+           }
+          }
+          coords 0 0 0
+         }
+        }
+       }
+       LayerTaskDestroy6 {
+        components {
+         SCR_ScenarioFrameworkLayerTaskDestroy "{5A6513F41BA457C8}" {
+          m_bDynamicDespawn 1
+          m_iDynamicDespawnRange 300
+          m_bCalculateProgressBarOnCompletedTasks 0
+          m_eTaskNotificationSettings 0
+          m_bIsOptional 1
+          m_sParentLayerTask "Secondary_2"
+         }
+        }
+        coords 604.508 -10.322 -454.676
+        angles 0 34.773 0
+        {
+         GenericEntity SlotDestroy6 : "{7586595959BA2D99}Prefabs/Systems/ScenarioFramework/Components/SlotDestroy.et" {
+          components {
+           SCR_ScenarioFrameworkSlotDestroy "{5A22E1D6276BD209}" {
+            m_sFactionKey "FIA"
+            m_bShowDebugShapesInWorkbench 0
+            m_bDynamicDespawn 1
+            m_bExcludeFromDynamicDespawn 1
+            m_bRandomizePerFaction 1
+            m_eEntityCatalogType VEHICLE
+            m_aIncludedEditableEntityLabels {
+             VEHICLE_HELICOPTER
+             VEHICLE_TRUCK
+             VEHICLE_APC
+            }
+            m_aActionsOnFinished {
+             SCR_ScenarioFrameworkActionIncrementCounter "{696054518531392E}" {
+              m_sCounterName "DestroyTaskCounter_1"
+             }
+            }
+           }
+          }
+          coords 0 0 0
+         }
+        }
+       }
+       LayerTaskDestroy7 {
+        components {
+         SCR_ScenarioFrameworkLayerTaskDestroy "{5A6513F41BA457C8}" {
+          m_bDynamicDespawn 1
+          m_iDynamicDespawnRange 300
+          m_bCalculateProgressBarOnCompletedTasks 0
+          m_eTaskNotificationSettings 0
+          m_bIsOptional 1
+          m_sParentLayerTask "Secondary_2"
+         }
+        }
+        coords -786.864 -50.123 85.07
+        {
+         GenericEntity SlotDestroy7 : "{7586595959BA2D99}Prefabs/Systems/ScenarioFramework/Components/SlotDestroy.et" {
+          components {
+           SCR_ScenarioFrameworkSlotDestroy "{5A22E1D6276BD209}" {
+            m_sFactionKey "USSR"
+            m_bShowDebugShapesInWorkbench 0
+            m_bDynamicDespawn 1
+            m_bExcludeFromDynamicDespawn 1
+            m_bRandomizePerFaction 1
+            m_eEntityCatalogType VEHICLE
+            m_aIncludedEditableEntityLabels {
+             VEHICLE_HELICOPTER
+             VEHICLE_TRUCK
+             VEHICLE_APC
+            }
+            m_aActionsOnFinished {
+             SCR_ScenarioFrameworkActionIncrementCounter "{696054518531392E}" {
+              m_sCounterName "DestroyTaskCounter_1"
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+       LayerTaskDestroy8 {
+        components {
+         SCR_ScenarioFrameworkLayerTaskDestroy "{5A6513F41BA457C8}" {
+          m_bDynamicDespawn 1
+          m_iDynamicDespawnRange 300
+          m_bCalculateProgressBarOnCompletedTasks 0
+          m_eTaskNotificationSettings 0
+          m_bIsOptional 1
+          m_sParentLayerTask "Secondary_2"
+         }
+        }
+        coords -684.956 -52.952 96.044
+        {
+         GenericEntity SlotDestroy8 : "{7586595959BA2D99}Prefabs/Systems/ScenarioFramework/Components/SlotDestroy.et" {
+          components {
+           SCR_ScenarioFrameworkSlotDestroy "{5A22E1D6276BD209}" {
+            m_sFactionKey "USSR"
+            m_bShowDebugShapesInWorkbench 0
+            m_bDynamicDespawn 1
+            m_bExcludeFromDynamicDespawn 1
+            m_bRandomizePerFaction 1
+            m_eEntityCatalogType VEHICLE
+            m_aIncludedEditableEntityLabels {
+             VEHICLE_TRUCK
+             VEHICLE_APC
+            }
+            m_aActionsOnFinished {
+             SCR_ScenarioFrameworkActionIncrementCounter "{696054518531392E}" {
+              m_sCounterName "DestroyTaskCounter_1"
+             }
+            }
+           }
+          }
+          coords 38.493 0.59 -73.688
+          angles 0 -33.678 0
+         }
+        }
+       }
+       LayerTaskDestroy9 {
+        components {
+         SCR_ScenarioFrameworkLayerTaskDestroy "{5A6513F41BA457C8}" {
+          m_bDynamicDespawn 1
+          m_iDynamicDespawnRange 300
+          m_bCalculateProgressBarOnCompletedTasks 0
+          m_eTaskNotificationSettings 0
+          m_bIsOptional 1
+          m_sParentLayerTask "Secondary_2"
+         }
+        }
+        coords 243.358 -25.051 688.134
+        angles 0 132.79 0
+        {
+         GenericEntity SlotDestroy9 : "{7586595959BA2D99}Prefabs/Systems/ScenarioFramework/Components/SlotDestroy.et" {
+          components {
+           SCR_ScenarioFrameworkSlotDestroy "{5A22E1D6276BD209}" {
+            m_sFactionKey "USSR"
+            m_bShowDebugShapesInWorkbench 0
+            m_bDynamicDespawn 1
+            m_bExcludeFromDynamicDespawn 1
+            m_bRandomizePerFaction 1
+            m_eEntityCatalogType VEHICLE
+            m_aIncludedEditableEntityLabels {
+             VEHICLE_HELICOPTER
+             VEHICLE_TRUCK
+             VEHICLE_APC
+            }
+            m_aActionsOnFinished {
+             SCR_ScenarioFrameworkActionIncrementCounter "{696054518531392E}" {
+              m_sCounterName "DestroyTaskCounter_1"
+             }
+            }
+           }
+          }
+          coords 0 0 0
+         }
+        }
+       }
+      }
+     }
+    }
+    Secondary_3 {
+     components {
+      SCR_ScenarioFrameworkLayerBase "{5A2283E9F84958A1}" {
+       m_SpawnChildren RANDOM_MULTIPLE
+       m_sFactionKey "US"
+       m_iRandomPercent 60
+       m_eActivationType ON_INIT
+       m_bDynamicDespawn 1
+       m_iDynamicDespawnRange 250
+      }
+     }
+     {
+      $grp GenericEntity : "{5EDF39860639027D}Prefabs/Systems/ScenarioFramework/Components/LayerTaskDestroy.et" {
+       LayerTaskDestroy10 {
+        components {
+         SCR_ScenarioFrameworkLayerTaskDestroy "{5A6513F41BA457C8}" {
+          m_bDynamicDespawn 1
+          m_iDynamicDespawnRange 300
+          m_bCalculateProgressBarOnCompletedTasks 0
+          m_eTaskNotificationSettings 0
+          m_bIsOptional 1
+          m_sParentLayerTask "Secondary_3"
+         }
+        }
+        coords -996.839 -88.155 -455.956
+       }
+       LayerTaskDestroy11 {
+        components {
+         SCR_ScenarioFrameworkLayerTaskDestroy "{5A6513F41BA457C8}" {
+          m_bDynamicDespawn 1
+          m_iDynamicDespawnRange 300
+          m_bCalculateProgressBarOnCompletedTasks 0
+          m_eTaskNotificationSettings 0
+          m_bIsOptional 1
+          m_sParentLayerTask "Secondary_3"
+         }
+        }
+        coords -91.392 -31.642 1022.057
+        {
+         GenericEntity SlotDestroy11 : "{7586595959BA2D99}Prefabs/Systems/ScenarioFramework/Components/SlotDestroy.et" {
+          components {
+           SCR_ScenarioFrameworkSlotDestroy "{5A22E1D6276BD209}" {
+            m_sFactionKey "USSR"
+            m_bShowDebugShapesInWorkbench 0
+            m_bDynamicDespawn 1
+            m_bExcludeFromDynamicDespawn 1
+            m_bRandomizePerFaction 1
+            m_eEntityCatalogType VEHICLE
+            m_aIncludedEditableEntityLabels {
+             VEHICLE_TRUCK
+            }
+            m_aActionsOnFinished {
+             SCR_ScenarioFrameworkActionIncrementCounter "{69605451A17EE0D9}" {
+              m_sCounterName "DestroyTaskCounter_2"
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+       LayerTaskDestroy12 {
+        components {
+         SCR_ScenarioFrameworkLayerTaskDestroy "{5A6513F41BA457C8}" {
+          m_bDynamicDespawn 1
+          m_iDynamicDespawnRange 300
+          m_bCalculateProgressBarOnCompletedTasks 0
+          m_eTaskNotificationSettings 0
+          m_bIsOptional 1
+          m_sParentLayerTask "Secondary_3"
+         }
+        }
+        coords -919.608 -87.966 1032.534
+        {
+         GenericEntity SlotDestroy12 : "{7586595959BA2D99}Prefabs/Systems/ScenarioFramework/Components/SlotDestroy.et" {
+          components {
+           SCR_ScenarioFrameworkSlotDestroy "{5A22E1D6276BD209}" {
+            m_sFactionKey "USSR"
+            m_bShowDebugShapesInWorkbench 0
+            m_bDynamicDespawn 1
+            m_bExcludeFromDynamicDespawn 1
+            m_bRandomizePerFaction 1
+            m_eEntityCatalogType VEHICLE
+            m_aActionsOnFinished {
+             SCR_ScenarioFrameworkActionIncrementCounter "{69605451A17EE0D9}" {
+              m_sCounterName "DestroyTaskCounter_2"
+             }
+            }
+           }
+          }
+          coords 0 0 0
+         }
+        }
+       }
+       LayerTaskDestroy13 {
+        components {
+         SCR_ScenarioFrameworkLayerTaskDestroy "{5A6513F41BA457C8}" {
+          m_bDynamicDespawn 1
+          m_iDynamicDespawnRange 300
+          m_bCalculateProgressBarOnCompletedTasks 0
+          m_eTaskNotificationSettings 0
+          m_bIsOptional 1
+          m_sParentLayerTask "Secondary_3"
+         }
+        }
+        coords 984.583 -77.457 618.36
+        angles 0 -49.167 0
+        {
+         GenericEntity SlotDestroy13 : "{7586595959BA2D99}Prefabs/Systems/ScenarioFramework/Components/SlotDestroy.et" {
+          components {
+           SCR_ScenarioFrameworkSlotDestroy "{5A22E1D6276BD209}" {
+            m_sFactionKey "FIA"
+            m_bShowDebugShapesInWorkbench 0
+            m_bDynamicDespawn 1
+            m_bExcludeFromDynamicDespawn 1
+            m_bRandomizePerFaction 1
+            m_eEntityCatalogType VEHICLE
+            m_aIncludedEditableEntityLabels {
+             VEHICLE_TRUCK
+             VEHICLE_APC
+            }
+            m_aActionsOnFinished {
+             SCR_ScenarioFrameworkActionIncrementCounter "{69605451A17EE0D9}" {
+              m_sCounterName "DestroyTaskCounter_2"
+             }
+            }
+           }
+          }
+          coords 0 0 0
+         }
+        }
+       }
+       LayerTaskDestroy14 {
+        components {
+         SCR_ScenarioFrameworkLayerTaskDestroy "{5A6513F41BA457C8}" {
+          m_bDynamicDespawn 1
+          m_iDynamicDespawnRange 300
+          m_bCalculateProgressBarOnCompletedTasks 0
+          m_eTaskNotificationSettings 0
+          m_bIsOptional 1
+          m_sParentLayerTask "Secondary_3"
+         }
+        }
+        coords 527.373 -4.254 -462.127
+        angles 0 -44.895 0
+        {
+         GenericEntity SlotDestroy14 : "{7586595959BA2D99}Prefabs/Systems/ScenarioFramework/Components/SlotDestroy.et" {
+          components {
+           SCR_ScenarioFrameworkSlotDestroy "{5A22E1D6276BD209}" {
+            m_sFactionKey "FIA"
+            m_bShowDebugShapesInWorkbench 0
+            m_bDynamicDespawn 1
+            m_bExcludeFromDynamicDespawn 1
+            m_bRandomizePerFaction 1
+            m_eEntityCatalogType VEHICLE
+            m_aIncludedEditableEntityLabels {
+             VEHICLE_HELICOPTER
+             VEHICLE_TRUCK
+             VEHICLE_APC
+            }
+            m_aActionsOnFinished {
+             SCR_ScenarioFrameworkActionIncrementCounter "{69605451A17EE0D9}" {
+              m_sCounterName "DestroyTaskCounter_2"
+             }
+            }
+           }
+          }
+          coords 0 0 0
+         }
+        }
+       }
+       LayerTaskDestroy15 {
+        components {
+         SCR_ScenarioFrameworkLayerTaskDestroy "{5A6513F41BA457C8}" {
+          m_bDynamicDespawn 1
+          m_iDynamicDespawnRange 300
+          m_bCalculateProgressBarOnCompletedTasks 0
+          m_eTaskNotificationSettings 0
+          m_bIsOptional 1
+          m_sParentLayerTask "Secondary_3"
+         }
+        }
+        coords 628.406 -11.022 -504.867
+        angles 0 122.878 0
+        {
+         GenericEntity SlotDestroy15 : "{7586595959BA2D99}Prefabs/Systems/ScenarioFramework/Components/SlotDestroy.et" {
+          components {
+           SCR_ScenarioFrameworkSlotDestroy "{5A22E1D6276BD209}" {
+            m_sFactionKey "FIA"
+            m_bShowDebugShapesInWorkbench 0
+            m_bDynamicDespawn 1
+            m_bExcludeFromDynamicDespawn 1
+            m_bRandomizePerFaction 1
+            m_eEntityCatalogType VEHICLE
+            m_aIncludedEditableEntityLabels {
+             VEHICLE_HELICOPTER
+             VEHICLE_TRUCK
+             VEHICLE_APC
+            }
+            m_aActionsOnFinished {
+             SCR_ScenarioFrameworkActionIncrementCounter "{69605451A17EE0D9}" {
+              m_sCounterName "DestroyTaskCounter_2"
+             }
+            }
+           }
+          }
+          coords 0 0 0
+         }
+        }
+       }
+       LayerTaskDestroy16 {
+        components {
+         SCR_ScenarioFrameworkLayerTaskDestroy "{5A6513F41BA457C8}" {
+          m_bDynamicDespawn 1
+          m_iDynamicDespawnRange 300
+          m_bCalculateProgressBarOnCompletedTasks 0
+          m_eTaskNotificationSettings 0
+          m_bIsOptional 1
+          m_sParentLayerTask "Secondary_3"
+         }
+        }
+        coords -805.669 -50.123 40.78
+        {
+         GenericEntity SlotDestroy16 : "{7586595959BA2D99}Prefabs/Systems/ScenarioFramework/Components/SlotDestroy.et" {
+          components {
+           SCR_ScenarioFrameworkSlotDestroy "{5A22E1D6276BD209}" {
+            m_sFactionKey "USSR"
+            m_bShowDebugShapesInWorkbench 0
+            m_bDynamicDespawn 1
+            m_bExcludeFromDynamicDespawn 1
+            m_bRandomizePerFaction 1
+            m_eEntityCatalogType VEHICLE
+            m_aIncludedEditableEntityLabels {
+             VEHICLE_HELICOPTER
+             VEHICLE_TRUCK
+             VEHICLE_APC
+            }
+            m_aActionsOnFinished {
+             SCR_ScenarioFrameworkActionIncrementCounter "{69605451A17EE0D9}" {
+              m_sCounterName "DestroyTaskCounter_2"
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+       LayerTaskDestroy17 {
+        components {
+         SCR_ScenarioFrameworkLayerTaskDestroy "{5A6513F41BA457C8}" {
+          m_bDynamicDespawn 1
+          m_iDynamicDespawnRange 300
+          m_bCalculateProgressBarOnCompletedTasks 0
+          m_eTaskNotificationSettings 0
+          m_bIsOptional 1
+          m_sParentLayerTask "Secondary_3"
+         }
+        }
+        coords -648.024 -52.178 18.52
+        angles 0 137.209 0
+        {
+         GenericEntity SlotDestroy17 : "{7586595959BA2D99}Prefabs/Systems/ScenarioFramework/Components/SlotDestroy.et" {
+          components {
+           SCR_ScenarioFrameworkSlotDestroy "{5A22E1D6276BD209}" {
+            m_sFactionKey "USSR"
+            m_bShowDebugShapesInWorkbench 0
+            m_bDynamicDespawn 1
+            m_bExcludeFromDynamicDespawn 1
+            m_bRandomizePerFaction 1
+            m_eEntityCatalogType VEHICLE
+            m_aIncludedEditableEntityLabels {
+             VEHICLE_TRUCK
+             VEHICLE_APC
+            }
+            m_aActionsOnFinished {
+             SCR_ScenarioFrameworkActionIncrementCounter "{69605451A17EE0D9}" {
+              m_sCounterName "DestroyTaskCounter_2"
+             }
+            }
+           }
+          }
+          angles 0 -33.678 0
+         }
+        }
+       }
+       LayerTaskDestroy18 {
+        components {
+         SCR_ScenarioFrameworkLayerTaskDestroy "{5A6513F41BA457C8}" {
+          m_bDynamicDespawn 1
+          m_iDynamicDespawnRange 300
+          m_bCalculateProgressBarOnCompletedTasks 0
+          m_eTaskNotificationSettings 0
+          m_bIsOptional 1
+          m_sParentLayerTask "Secondary_3"
+         }
+        }
+        coords 188.811 -32.485 646.906
+        angles 0 69.895 0
+        {
+         GenericEntity SlotDestroy18 : "{7586595959BA2D99}Prefabs/Systems/ScenarioFramework/Components/SlotDestroy.et" {
+          components {
+           SCR_ScenarioFrameworkSlotDestroy "{5A22E1D6276BD209}" {
+            m_sFactionKey "CIV"
+            m_bShowDebugShapesInWorkbench 0
+            m_bDynamicDespawn 1
+            m_bExcludeFromDynamicDespawn 1
+            m_bRandomizePerFaction 1
+            m_eEntityCatalogType VEHICLE
+            m_aIncludedEditableEntityLabels {
+             VEHICLE_HELICOPTER
+             VEHICLE_TRUCK
+             VEHICLE_APC
+            }
+            m_aActionsOnFinished {
+             SCR_ScenarioFrameworkActionIncrementCounter "{69605451A17EE0D9}" {
+              m_sCounterName "DestroyTaskCounter_2"
+             }
+            }
+           }
+          }
+          coords 0 0 0
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+ Tasks_US_A3 {
+  components {
+   SCR_ScenarioFrameworkArea "{59E8CDC50969206E}" {
+    m_iDynamicDespawnRange 300
+   }
+  }
+  coords 2616.198 70.279 1448.579
+  {
+   GenericEntity Kill_FIA2 : "{5AF3BFDA2EAE56EA}Prefabs/Systems/ScenarioFramework/Components/LayerTask.et" {
+    components {
+     SCR_ScenarioFrameworkLayerBase "{5A2283E9F84958A1}" {
+     }
+    }
+    coords 0 0 0
+    {
+     GenericEntity MobileTask_WPS1 : "{246BEC080F393398}Prefabs/Systems/ScenarioFramework/Components/LayerTaskMove.et" {
+      components {
+       SCR_ScenarioFrameworkLayerBase "{5A2283E9F84958A1}" {
+       }
+      }
+      coords 926.297 -25.365 1191.949
+      angles 0 70.33 0
+      {
+       $grp GenericEntity : "{EBD91177954E8236}Prefabs/Systems/ScenarioFramework/Components/SlotWaypoint.et" {
+        SlotWaypoint120 {
+         components {
+          SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+           m_bShowDebugShapesInWorkbench 0
+           m_Waypoint SCR_ScenarioFrameworkWaypointCycle "{689804E79CD44342}" {
+            m_bUseRandomOrder 1
+           }
+          }
+         }
+         coords -30.617 -7.852 -210.284
+         angles 0 -70.33 0
+        }
+        SlotWaypoint121 {
+         components {
+          SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+           m_bShowDebugShapesInWorkbench 0
+           m_Waypoint SCR_ScenarioFrameworkWaypointMove "{6943506C7B437BE8}" {
+           }
+          }
+         }
+         coords -1.14 -9.533 -373.269
+         angles 0 -70.33 0
+        }
+        SlotWaypoint122 {
+         components {
+          SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+           m_bShowDebugShapesInWorkbench 0
+           m_Waypoint SCR_ScenarioFrameworkWaypointMove "{6943506C7B437BE8}" {
+           }
+          }
+         }
+         coords -123.674 -18.834 -481.858
+         angles 0 -70.33 0
+        }
+        SlotWaypoint123 {
+         components {
+          SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+           m_bShowDebugShapesInWorkbench 0
+           m_Waypoint SCR_ScenarioFrameworkWaypointMove "{6943506C7B437BE8}" {
+           }
+          }
+         }
+         coords -270.691 -33.352 -302.853
+         angles 0 -70.33 0
+        }
+        SlotWaypoint124 {
+         components {
+          SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+           m_bShowDebugShapesInWorkbench 0
+           m_Waypoint SCR_ScenarioFrameworkWaypointMove "{6943506C7B437BE8}" {
+           }
+          }
+         }
+         coords -372.191 -33.208 -363.76
+         angles 0 -70.33 0
+        }
+        SlotWaypoint125 {
+         components {
+          SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+           m_bShowDebugShapesInWorkbench 0
+           m_Waypoint SCR_ScenarioFrameworkWaypointMove "{6943506C7B437BE8}" {
+           }
+          }
+         }
+         coords -268.072 -24.455 -478.668
+         angles 0 -70.33 0
+        }
+        SlotWaypoint126 {
+         components {
+          SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+           m_bShowDebugShapesInWorkbench 0
+           m_Waypoint SCR_ScenarioFrameworkWaypointMove "{6943506C7B437BE8}" {
+           }
+          }
+         }
+         coords -309.426 -3.345 -559.582
+         angles 0 -70.33 0
+        }
+        SlotWaypoint127 {
+         components {
+          SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+           m_bShowDebugShapesInWorkbench 0
+           m_Waypoint SCR_ScenarioFrameworkWaypointMove "{6943506C7B437BE8}" {
+           }
+          }
+         }
+         coords -58.909 8.622 -700.37
+         angles 0 -70.33 0
+        }
+        SlotWaypoint128 {
+         components {
+          SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+           m_bShowDebugShapesInWorkbench 0
+           m_Waypoint SCR_ScenarioFrameworkWaypointMove "{6943506C7B437BE8}" {
+           }
+          }
+         }
+         coords 16.337 1.52 -568.24
+         angles 0 -70.33 0
+        }
+        SlotWaypoint129 {
+         components {
+          SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+           m_bShowDebugShapesInWorkbench 0
+           m_Waypoint SCR_ScenarioFrameworkWaypointMove "{6943506C7B437BE8}" {
+           }
+          }
+         }
+         coords -45.883 -7.695 -203.846
+         angles 0 -70.33 0
+        }
+       }
+      }
+     }
+     GenericEntity MobileTask_A1 : "{5AF3BFDA2EAE56EA}Prefabs/Systems/ScenarioFramework/Components/LayerTask.et" {
+      components {
+       SCR_ScenarioFrameworkLayerTaskKill "{5A2283E9F84958A1}" {
+        m_sTaskTitle "Eliminate FIA Leader"
+        m_sTaskDescription "#AR-CombatScenario_Kill_Description"
+        m_eTypeOfTask KILL
+        m_sTaskPrefab "{CD66837DD5606573}Prefabs/Systems/ScenarioFramework/Tasks/TaskKill.et"
+        m_sTaskIconName "Eliminate FIA Leader"
+        m_bCalculateProgressBarOnCompletedTasks 0
+        m_EntityToAttachGetter SCR_ScenarioFrameworkGetSpawnedEntity "{68B02A7DCEF3DF3C}" {
+         m_sLayerName "SlotKill38"
+        }
+        m_fMarkerUpdateInterval 3
+       }
+      }
+      coords 922.111 -38.78 1191.774
+      angles 0 70.33 0
+      {
+       GenericEntity Slot84 : "{AA01691FDC4E9167}Prefabs/Systems/ScenarioFramework/Components/Slot.et" {
+        components {
+         SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+          m_sFactionKey "FIA"
+          m_bShowDebugShapesInWorkbench 0
+          m_aActivationActions {
+           SCR_ScenarioFrameworkActionSetFuelConsumption "{689804D78634595A}" {
+            m_fFuelConsumption 0
+            m_fFuelConsumptionIdle 0
+           }
+           SCR_ScenarioFrameworkActionSetVehicleCruiseSpeed "{689804D7A1F2E8CF}" {
+            m_fMaxCruiseSpeed 22
+           }
+          }
+          m_bRandomizePerFaction 1
+          m_eEntityCatalogType VEHICLE
+          m_aIncludedEditableEntityLabels {
+           VEHICLE_CAR
+          }
+          m_aExcludedEditableEntityLabels {
+          }
+         }
+        }
+        coords -0.499 13.385 -1.624
+        angles 0 -94.474 0
+       }
+       GenericEntity SlotKill38 : "{C70DC6CBD1AAEC9A}Prefabs/Systems/ScenarioFramework/Components/SlotKill.et" {
+        components {
+         SCR_ScenarioFrameworkSlotKill "{5B02763C1EAA0BF1}" {
+          m_sFactionKey "FIA"
+          m_bShowDebugShapesInWorkbench 0
+          m_aActivationActions {
+           SCR_ScenarioFrameworkActionAI "{69123A478C424497}" {
+            m_aAIActions {
+             SCR_ScenarioFrameworkAIActionDisableLOD "{69123A4782D788C7}" {
+             }
+            }
+           }
+          }
+          m_sObjectToSpawn "{677B515F119222C2}Prefabs/Characters/Factions/INDFOR/FIA/Character_FIA_SL.et"
+          m_sID "FIA_Leader_Mobile1"
+          m_sOverrideObjectDisplayName "FIA NCO"
+          m_sTaskTitle "Terminate the FIA NCO"
+          m_sTaskDescription "Can usually be found visiting troops in the field or just having a drive."
+          m_sTaskIconName "Terminate FIA NCO"
+          m_sTaskExecutionBriefing "Terminate the %1. Positive dead check. Target is typically seen touring the are via vehicle. Coordinates will be updated as necessary."
+          m_aActionsOnFinished {
+           SCR_ScenarioFrameworkActionSpawnObjects "{68E2061FB0E067B6}" {
+            m_aNameOfObjectsToSpawnOnActivation {
+             "Offensive_FIA_2"
+            }
+           }
+           SCR_ScenarioFrameworkActionSpawnObjects "{695D338747ECFCD2}" {
+            m_aNameOfObjectsToSpawnOnActivation {
+             "EXFIL_2"
+            }
+           }
+           SCR_ScenarioFrameworkActionIncrementCounter "{6960545324388C64}" {
+            m_sCounterName "KillTaskCounter_1"
+           }
+          }
+          m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{68B02A6D315D1FE7}" {
+           m_aLayerName {
+            "SlotWaypoint35"
+            "SlotWaypoint130"
+            "SlotWaypoint120"
+           }
+          }
+          m_bSpawnAIOnWPPos 0
+          m_sWPToSpawn "{B049D4C74FBC0C4D}Prefabs/AI/Waypoints/AIWaypoint_GetInNearest.et"
+         }
+        }
+        coords -2.197 13.581 16.451
+       }
+       $grp GenericEntity : "{EBD91177954E8236}Prefabs/Systems/ScenarioFramework/Components/SlotWaypoint.et" {
+        SlotWaypoint130 {
+         components {
+          SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+           m_bShowDebugShapesInWorkbench 0
+           m_Waypoint SCR_ScenarioFrameworkWaypointGetInNearest "{689804E7B01A6C70}" {
+           }
+          }
+         }
+         coords 0 13.328 0
+        }
+        SlotWaypoint35 {
+         components {
+          SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+           m_bShowDebugShapesInWorkbench 0
+           m_Waypoint SCR_ScenarioFrameworkWaypointWait "{68C71DB19B368658}" {
+            m_aSettings {
+             SCR_AIGroupCombatModeSetting "{68C71DB1AC1EFF53}" {
+              m_eCombatMode RETURN_FIRE
+             }
+            }
+            m_fCompletionRadius 25
+            m_sWaypointPrefab "{A88F0B6CF25BD1DE}Prefabs/AI/Waypoints/AIWaypoint_Scout.et"
+           }
+          }
+         }
+         coords 0 13.328 0
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+ Tasks_US_A4 {
+  components {
+   SCR_ScenarioFrameworkArea "{59E8CDC50969206E}" {
+    m_iDynamicDespawnRange 300
+   }
+  }
+  coords 2616.198 70.279 1448.579
+  {
+   GenericEntity Kill_USSR1 : "{5AF3BFDA2EAE56EA}Prefabs/Systems/ScenarioFramework/Components/LayerTask.et" {
+    components {
+     SCR_ScenarioFrameworkLayerBase "{5A2283E9F84958A1}" {
+      m_SpawnChildren RANDOM_ONE
+     }
+    }
+    coords 0 0 0
+    {
+     $grp GenericEntity : "{2008B4EE6C4D528E}Prefabs/Systems/ScenarioFramework/Components/LayerTaskKill.et" {
+      AnglersBluff1 {
+       components {
+        SCR_ScenarioFrameworkLayerTaskKill "{5B02763B6A6D6C4B}" {
+         m_sTaskTitle "Eliminate Soviet Officer"
+         m_bCalculateProgressBarOnCompletedTasks 0
+         m_EntityToAttachGetter SCR_ScenarioFrameworkGetSpawnedEntity "{68C250202EA0CAA7}" {
+          m_sLayerName "SlotKill1"
+         }
+         m_fMarkerUpdateInterval 3
+        }
+       }
+       coords -1201.446 -59.283 418.365
+       {
+        GenericEntity SlotKill1 : "{C70DC6CBD1AAEC9A}Prefabs/Systems/ScenarioFramework/Components/SlotKill.et" {
+         components {
+          SCR_ScenarioFrameworkSlotKill "{5B02763C1EAA0BF1}" {
+           m_bShowDebugShapesInWorkbench 0
+           m_sObjectToSpawn "{5117311FB822FD1F}Prefabs/Characters/Factions/OPFOR/USSR_Army/Character_USSR_Officer.et"
+           m_sTaskTitle "Terminate the Soviet Officer"
+           m_sTaskDescription "There is at one known Soviet Officer on the island. He is usually located somewhere near the airfield."
+           m_sTaskIconName "Terminate the Soviet Officer"
+           m_sTaskExecutionBriefing "Terminate the %1. Identified by field cap and lack of armament. Positive dead check. Coordinates will be updated as necessary."
+           m_aActionsOnFinished {
+            SCR_ScenarioFrameworkActionSpawnObjects "{68E206101BCC19A1}" {
+             m_aNameOfObjectsToSpawnOnActivation {
+              "Offensive_USSR_1"
+             }
+            }
+            SCR_ScenarioFrameworkActionSpawnObjects "{695D338771C8DF58}" {
+             m_aNameOfObjectsToSpawnOnActivation {
+              "EXFIL_3"
+             }
+            }
+            SCR_ScenarioFrameworkActionIncrementCounter "{69605452E27C9391}" {
+             m_sCounterName "KillTaskCounter_1"
+            }
+           }
+           m_sWPToSpawn "{4ECD14650D82F5CA}Prefabs/AI/Waypoints/AIWaypoint_Loiter_CO.et"
+          }
+         }
+         coords -1.475 -0.012 0.033
+        }
+       }
+      }
+      AnglersBluff2 {
+       components {
+        SCR_ScenarioFrameworkLayerTaskKill "{5B02763B6A6D6C4B}" {
+         m_sTaskTitle "Eliminate Soviet Officer"
+         m_bCalculateProgressBarOnCompletedTasks 0
+         m_EntityToAttachGetter SCR_ScenarioFrameworkGetSpawnedEntity "{68C25021EBDEFCF4}" {
+          m_sLayerName "SlotKill2"
+         }
+         m_fMarkerUpdateInterval 3
+        }
+       }
+       coords -1520.509 -68.896 302.347
+       {
+        GenericEntity SlotKill2 : "{C70DC6CBD1AAEC9A}Prefabs/Systems/ScenarioFramework/Components/SlotKill.et" {
+         components {
+          SCR_ScenarioFrameworkSlotKill "{5B02763C1EAA0BF1}" {
+           m_bShowDebugShapesInWorkbench 0
+           m_sObjectToSpawn "{5117311FB822FD1F}Prefabs/Characters/Factions/OPFOR/USSR_Army/Character_USSR_Officer.et"
+           m_sTaskTitle "Terminate the Soviet Officer"
+           m_sTaskDescription "There is at one known Soviet Officer on the island. He is usually located somewhere near the airfield."
+           m_sTaskIconName "Terminate the Soviet Officer"
+           m_sTaskExecutionBriefing "Terminate the %1. Identified by field cap and lack of armament. Positive dead check. Coordinates will be updated as necessary."
+           m_aActionsOnFinished {
+            SCR_ScenarioFrameworkActionSpawnObjects "{68E206101BCC19A1}" {
+             m_aNameOfObjectsToSpawnOnActivation {
+              "Offensive_USSR_1"
+             }
+            }
+            SCR_ScenarioFrameworkActionSpawnObjects "{695D338771C8DF58}" {
+             m_aNameOfObjectsToSpawnOnActivation {
+              "EXFIL_3"
+             }
+            }
+            SCR_ScenarioFrameworkActionIncrementCounter "{69605452E27C9391}" {
+             m_sCounterName "KillTaskCounter_1"
+            }
+           }
+           m_sWPToSpawn "{4ECD14650D82F5CA}Prefabs/AI/Waypoints/AIWaypoint_Loiter_CO.et"
+          }
+         }
+         coords 0 0.001 0
+        }
+       }
+      }
+      Airfield2 {
+       components {
+        SCR_ScenarioFrameworkLayerTaskKill "{5B02763B6A6D6C4B}" {
+         m_sTaskTitle "Eliminate Soviet Officer"
+         m_bCalculateProgressBarOnCompletedTasks 0
+         m_EntityToAttachGetter SCR_ScenarioFrameworkGetSpawnedEntity "{68C25021E498ADBE}" {
+          m_sLayerName "SlotKill3"
+         }
+         m_fMarkerUpdateInterval 3
+        }
+       }
+       coords -1267.401 -32.279 1490.586
+       {
+        GenericEntity SlotKill3 : "{C70DC6CBD1AAEC9A}Prefabs/Systems/ScenarioFramework/Components/SlotKill.et" {
+         components {
+          SCR_ScenarioFrameworkSlotKill "{5B02763C1EAA0BF1}" {
+           m_bShowDebugShapesInWorkbench 0
+           m_aActivationActions {
+            SCR_ScenarioFrameworkActionAI "{68EC0C1992043D14}" {
+             m_aAIActions {
+              SCR_ScenarioFrameworkAIActionDisableLOD "{68864D76EB9E8FB4}" {
+              }
+             }
+            }
+           }
+           m_sObjectToSpawn "{5117311FB822FD1F}Prefabs/Characters/Factions/OPFOR/USSR_Army/Character_USSR_Officer.et"
+           m_sTaskTitle "Terminate the Soviet Officer"
+           m_sTaskDescription "There is at one known Soviet Officer on the island. He is usually located somewhere near the airfield."
+           m_sTaskIconName "Terminate the Soviet Officer"
+           m_sTaskExecutionBriefing "Terminate the %1. Identified by field cap and lack of armament. Positive dead check. Coordinates will be updated as necessary."
+           m_aActionsOnFinished {
+            SCR_ScenarioFrameworkActionSpawnObjects "{68E206101BCC19A1}" {
+             m_aNameOfObjectsToSpawnOnActivation {
+              "Offensive_USSR_1"
+             }
+            }
+            SCR_ScenarioFrameworkActionSpawnObjects "{695D338771C8DF58}" {
+             m_aNameOfObjectsToSpawnOnActivation {
+              "EXFIL_3"
+             }
+            }
+            SCR_ScenarioFrameworkActionIncrementCounter "{69605452E27C9391}" {
+             m_sCounterName "KillTaskCounter_1"
+            }
+           }
+           m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{68EC0C1061400880}" {
+            m_aLayerName {
+             "SlotWaypoint166"
+            }
+           }
+           m_bSpawnAIOnWPPos 0
+           m_sWPToSpawn "{4ECD14650D82F5CA}Prefabs/AI/Waypoints/AIWaypoint_Loiter_CO.et"
+          }
+         }
+         coords 0 0 0
+        }
+       }
+      }
+      Airfield3 {
+       components {
+        SCR_ScenarioFrameworkLayerTaskKill "{5B02763B6A6D6C4B}" {
+         m_sTaskTitle "Eliminate Soviet Officer"
+         m_bCalculateProgressBarOnCompletedTasks 0
+         m_EntityToAttachGetter SCR_ScenarioFrameworkGetSpawnedEntity "{68C25021FE5F2D2B}" {
+          m_sLayerName "SlotKill4"
+         }
+         m_fMarkerUpdateInterval 3
+        }
+       }
+       coords -916.4 -32.217 1557.898
+       {
+        GenericEntity SlotKill4 : "{C70DC6CBD1AAEC9A}Prefabs/Systems/ScenarioFramework/Components/SlotKill.et" {
+         components {
+          SCR_ScenarioFrameworkSlotKill "{5B02763C1EAA0BF1}" {
+           m_bShowDebugShapesInWorkbench 0
+           m_aActivationActions {
+            SCR_ScenarioFrameworkActionAI "{68EC0C1992043D14}" {
+             m_aAIActions {
+              SCR_ScenarioFrameworkAIActionDisableLOD "{68864D76EB9E8FB4}" {
+              }
+             }
+            }
+           }
+           m_sObjectToSpawn "{5117311FB822FD1F}Prefabs/Characters/Factions/OPFOR/USSR_Army/Character_USSR_Officer.et"
+           m_sTaskTitle "Terminate the Soviet Officer"
+           m_sTaskDescription "There is at one known Soviet Officer on the island. He is usually located somewhere near the airfield."
+           m_sTaskIconName "Terminate the Soviet Officer"
+           m_sTaskExecutionBriefing "Terminate the %1. Identified by field cap and lack of armament. Positive dead check. Coordinates will be updated as necessary."
+           m_aActionsOnFinished {
+            SCR_ScenarioFrameworkActionSpawnObjects "{68E206101BCC19A1}" {
+             m_aNameOfObjectsToSpawnOnActivation {
+              "Offensive_USSR_1"
+             }
+            }
+            SCR_ScenarioFrameworkActionSpawnObjects "{695D338771C8DF58}" {
+             m_aNameOfObjectsToSpawnOnActivation {
+              "EXFIL_3"
+             }
+            }
+            SCR_ScenarioFrameworkActionIncrementCounter "{69605452E27C9391}" {
+             m_sCounterName "KillTaskCounter_1"
+            }
+           }
+           m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{68EC0C1079D694AA}" {
+            m_aLayerName {
+             "SlotWaypoint166"
+            }
+           }
+           m_bSpawnAIOnWPPos 0
+           m_sWPToSpawn "{4ECD14650D82F5CA}Prefabs/AI/Waypoints/AIWaypoint_Loiter_CO.et"
+          }
+         }
+         coords 0 0 0
+        }
+       }
+      }
+      Airfield1 {
+       components {
+        SCR_ScenarioFrameworkLayerTaskKill "{5B02763B6A6D6C4B}" {
+         m_sTaskTitle "Eliminate Soviet Officer"
+         m_bCalculateProgressBarOnCompletedTasks 0
+         m_EntityToAttachGetter SCR_ScenarioFrameworkGetSpawnedEntity "{68C2502003DDEBC5}" {
+          m_sLayerName "SlotKill0"
+         }
+         m_fMarkerUpdateInterval 3
+        }
+       }
+       coords -1611.452 -32.89 1401.808
+       {
+        GenericEntity SlotKill0 : "{C70DC6CBD1AAEC9A}Prefabs/Systems/ScenarioFramework/Components/SlotKill.et" {
+         components {
+          SCR_ScenarioFrameworkSlotKill "{5B02763C1EAA0BF1}" {
+           m_bShowDebugShapesInWorkbench 0
+           m_aActivationActions {
+            SCR_ScenarioFrameworkActionAI "{68EC0C1992043D14}" {
+             m_aAIActions {
+              SCR_ScenarioFrameworkAIActionDisableLOD "{68864D76EB9E8FB4}" {
+              }
+             }
+            }
+           }
+           m_sObjectToSpawn "{5117311FB822FD1F}Prefabs/Characters/Factions/OPFOR/USSR_Army/Character_USSR_Officer.et"
+           m_sTaskTitle "Terminate the Soviet Officer"
+           m_sTaskDescription "There is at one known Soviet Officer on the island. He is usually located somewhere near the airfield."
+           m_sTaskIconName "Terminate the Soviet Officer"
+           m_sTaskExecutionBriefing "Terminate the %1. Identified by field cap and lack of armament. Positive dead check. Coordinates will be updated as necessary."
+           m_aActionsOnFinished {
+            SCR_ScenarioFrameworkActionSpawnObjects "{68E206101BCC19A1}" {
+             m_aNameOfObjectsToSpawnOnActivation {
+              "Offensive_USSR_1"
+             }
+            }
+            SCR_ScenarioFrameworkActionSpawnObjects "{695D338771C8DF58}" {
+             m_aNameOfObjectsToSpawnOnActivation {
+              "EXFIL_3"
+             }
+            }
+            SCR_ScenarioFrameworkActionIncrementCounter "{69605452E27C9391}" {
+             m_sCounterName "KillTaskCounter_1"
+            }
+           }
+           m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{68EC0C10B74EB754}" {
+            m_aLayerName {
+             "SlotWaypoint166"
+            }
+           }
+           m_bSpawnAIOnWPPos 0
+           m_sWPToSpawn "{4ECD14650D82F5CA}Prefabs/AI/Waypoints/AIWaypoint_Loiter_CO.et"
+          }
+         }
+        }
+       }
+      }
+      Airfield4 {
+       components {
+        SCR_ScenarioFrameworkLayerTaskKill "{5B02763B6A6D6C4B}" {
+         m_sTaskTitle "Eliminate Soviet Officer"
+         m_bCalculateProgressBarOnCompletedTasks 0
+         m_EntityToAttachGetter SCR_ScenarioFrameworkGetSpawnedEntity "{68C2502188ED8F73}" {
+          m_sLayerName "SlotKill5"
+         }
+         m_fMarkerUpdateInterval 3
+        }
+       }
+       coords -1240.545 -33.929 919.099
+       {
+        GenericEntity SlotKill5 : "{C70DC6CBD1AAEC9A}Prefabs/Systems/ScenarioFramework/Components/SlotKill.et" {
+         components {
+          SCR_ScenarioFrameworkSlotKill "{5B02763C1EAA0BF1}" {
+           m_bShowDebugShapesInWorkbench 0
+           m_aActivationActions {
+            SCR_ScenarioFrameworkActionAI "{68EC0C1992043D14}" {
+             m_aAIActions {
+              SCR_ScenarioFrameworkAIActionDisableLOD "{68864D76EB9E8FB4}" {
+              }
+             }
+            }
+           }
+           m_sObjectToSpawn "{5117311FB822FD1F}Prefabs/Characters/Factions/OPFOR/USSR_Army/Character_USSR_Officer.et"
+           m_sTaskTitle "Terminate the Soviet Officer"
+           m_sTaskDescription "There is at one known Soviet Officer on the island. He is usually located somewhere near the airfield."
+           m_sTaskIconName "Terminate the Soviet Officer"
+           m_sTaskExecutionBriefing "Terminate the %1. Identified by field cap and lack of armament. Positive dead check. Coordinates will be updated as necessary."
+           m_aActionsOnFinished {
+            SCR_ScenarioFrameworkActionSpawnObjects "{68E206101BCC19A1}" {
+             m_aNameOfObjectsToSpawnOnActivation {
+              "Offensive_USSR_1"
+             }
+            }
+            SCR_ScenarioFrameworkActionSpawnObjects "{695D338771C8DF58}" {
+             m_aNameOfObjectsToSpawnOnActivation {
+              "EXFIL_3"
+             }
+            }
+            SCR_ScenarioFrameworkActionIncrementCounter "{69605452E27C9391}" {
+             m_sCounterName "KillTaskCounter_1"
+            }
+           }
+           m_sWPToSpawn "{4ECD14650D82F5CA}Prefabs/AI/Waypoints/AIWaypoint_Loiter_CO.et"
+          }
+         }
+         coords 0 0 0
+        }
+       }
+      }
+      Farm1 {
+       components {
+        SCR_ScenarioFrameworkLayerTaskKill "{5B02763B6A6D6C4B}" {
+         m_sTaskTitle "Eliminate Soviet Officer"
+         m_bCalculateProgressBarOnCompletedTasks 0
+         m_EntityToAttachGetter SCR_ScenarioFrameworkGetSpawnedEntity "{68C250203D37DEB8}" {
+          m_sLayerName "SlotKill12"
+         }
+         m_fMarkerUpdateInterval 3
+        }
+       }
+       coords -410.266 -16.81 1445.533
+       {
+        GenericEntity SlotKill12 : "{C70DC6CBD1AAEC9A}Prefabs/Systems/ScenarioFramework/Components/SlotKill.et" {
+         components {
+          SCR_ScenarioFrameworkSlotKill "{5B02763C1EAA0BF1}" {
+           m_bShowDebugShapesInWorkbench 0
+           m_sObjectToSpawn "{5117311FB822FD1F}Prefabs/Characters/Factions/OPFOR/USSR_Army/Character_USSR_Officer.et"
+           m_sTaskTitle "Terminate the Soviet Officer"
+           m_sTaskDescription "There is at one known Soviet Officer on the island. He is usually located somewhere near the airfield."
+           m_sTaskIconName "Terminate the Soviet Officer"
+           m_sTaskExecutionBriefing "Terminate the %1. Identified by field cap and lack of armament. Positive dead check. Coordinates will be updated as necessary."
+           m_aActionsOnFinished {
+            SCR_ScenarioFrameworkActionSpawnObjects "{68E206101BCC19A1}" {
+             m_aNameOfObjectsToSpawnOnActivation {
+              "Offensive_USSR_1"
+             }
+            }
+            SCR_ScenarioFrameworkActionSpawnObjects "{695D338771C8DF58}" {
+             m_aNameOfObjectsToSpawnOnActivation {
+              "EXFIL_3"
+             }
+            }
+            SCR_ScenarioFrameworkActionIncrementCounter "{69605452E27C9391}" {
+             m_sCounterName "KillTaskCounter_1"
+            }
+           }
+           m_sWPToSpawn "{4ECD14650D82F5CA}Prefabs/AI/Waypoints/AIWaypoint_Loiter_CO.et"
+          }
+         }
+         angles 0 -94.841 0
+        }
+       }
+      }
+      Harbor1 {
+       components {
+        SCR_ScenarioFrameworkLayerTaskKill "{5B02763B6A6D6C4B}" {
+         m_sTaskTitle "Eliminate Soviet Officer"
+         m_bCalculateProgressBarOnCompletedTasks 0
+         m_EntityToAttachGetter SCR_ScenarioFrameworkGetSpawnedEntity "{68C2502037663407}" {
+          m_sLayerName "SlotKill13"
+         }
+         m_fMarkerUpdateInterval 3
+        }
+       }
+       coords -1455.076 -69.123 1856.629
+       {
+        GenericEntity SlotKill13 : "{C70DC6CBD1AAEC9A}Prefabs/Systems/ScenarioFramework/Components/SlotKill.et" {
+         components {
+          SCR_ScenarioFrameworkSlotKill "{5B02763C1EAA0BF1}" {
+           m_bShowDebugShapesInWorkbench 0
+           m_sObjectToSpawn "{5117311FB822FD1F}Prefabs/Characters/Factions/OPFOR/USSR_Army/Character_USSR_Officer.et"
+           m_sTaskTitle "Terminate the Soviet Officer"
+           m_sTaskDescription "There is at one known Soviet Officer on the island. He is usually located somewhere near the airfield."
+           m_sTaskIconName "Terminate the Soviet Officer"
+           m_sTaskExecutionBriefing "Terminate the %1. Identified by field cap and lack of armament. Positive dead check. Coordinates will be updated as necessary."
+           m_aActionsOnFinished {
+            SCR_ScenarioFrameworkActionSpawnObjects "{68E206101BCC19A1}" {
+             m_aNameOfObjectsToSpawnOnActivation {
+              "Offensive_USSR_1"
+             }
+            }
+            SCR_ScenarioFrameworkActionSpawnObjects "{695D338771C8DF58}" {
+             m_aNameOfObjectsToSpawnOnActivation {
+              "EXFIL_3"
+             }
+            }
+            SCR_ScenarioFrameworkActionIncrementCounter "{69605452E27C9391}" {
+             m_sCounterName "KillTaskCounter_1"
+            }
+           }
+           m_sWPToSpawn "{4ECD14650D82F5CA}Prefabs/AI/Waypoints/AIWaypoint_Loiter_CO.et"
+          }
+         }
+         coords 0 0 0
+        }
+       }
+      }
+      NorthHead1 {
+       components {
+        SCR_ScenarioFrameworkLayerTaskKill "{5B02763B6A6D6C4B}" {
+         m_sTaskTitle "Eliminate Soviet Officer"
+         m_bCalculateProgressBarOnCompletedTasks 0
+         m_EntityToAttachGetter SCR_ScenarioFrameworkGetSpawnedEntity "{68C25021C44DF4BE}" {
+          m_sLayerName "SlotKill14"
+         }
+         m_fMarkerUpdateInterval 3
+        }
+       }
+       coords -672.109 -13.039 1836.672
+       {
+        GenericEntity SlotKill14 : "{C70DC6CBD1AAEC9A}Prefabs/Systems/ScenarioFramework/Components/SlotKill.et" {
+         components {
+          SCR_ScenarioFrameworkSlotKill "{5B02763C1EAA0BF1}" {
+           m_bShowDebugShapesInWorkbench 0
+           m_sObjectToSpawn "{5117311FB822FD1F}Prefabs/Characters/Factions/OPFOR/USSR_Army/Character_USSR_Officer.et"
+           m_sTaskTitle "Terminate the Soviet Officer"
+           m_sTaskDescription "There is at one known Soviet Officer on the island. He is usually located somewhere near the airfield."
+           m_sTaskIconName "Terminate the Soviet Officer"
+           m_sTaskExecutionBriefing "Terminate the %1. Identified by field cap and lack of armament. Positive dead check. Coordinates will be updated as necessary."
+           m_aActionsOnFinished {
+            SCR_ScenarioFrameworkActionSpawnObjects "{68E206101BCC19A1}" {
+             m_aNameOfObjectsToSpawnOnActivation {
+              "Offensive_USSR_1"
+             }
+            }
+            SCR_ScenarioFrameworkActionSpawnObjects "{695D338771C8DF58}" {
+             m_aNameOfObjectsToSpawnOnActivation {
+              "EXFIL_3"
+             }
+            }
+            SCR_ScenarioFrameworkActionIncrementCounter "{69605452E27C9391}" {
+             m_sCounterName "KillTaskCounter_1"
+            }
+           }
+           m_sWPToSpawn "{4ECD14650D82F5CA}Prefabs/AI/Waypoints/AIWaypoint_Loiter_CO.et"
+          }
+         }
+         coords 0 0 0
+        }
+       }
+      }
+      AdderHill1 {
+       components {
+        SCR_ScenarioFrameworkLayerTaskKill "{5B02763B6A6D6C4B}" {
+         m_sTaskTitle "Eliminate Soviet Officer"
+         m_bCalculateProgressBarOnCompletedTasks 0
+         m_EntityToAttachGetter SCR_ScenarioFrameworkGetSpawnedEntity "{68C25021D0831A50}" {
+          m_sLayerName "SlotKill15"
+         }
+         m_fMarkerUpdateInterval 3
+        }
+       }
+       coords -1412.118 -31.067 1979.418
+       angles 0 -122.956 0
+       {
+        GenericEntity SlotKill15 : "{C70DC6CBD1AAEC9A}Prefabs/Systems/ScenarioFramework/Components/SlotKill.et" {
+         components {
+          SCR_ScenarioFrameworkSlotKill "{5B02763C1EAA0BF1}" {
+           m_bShowDebugShapesInWorkbench 0
+           m_sObjectToSpawn "{5117311FB822FD1F}Prefabs/Characters/Factions/OPFOR/USSR_Army/Character_USSR_Officer.et"
+           m_sTaskTitle "Terminate the Soviet Officer"
+           m_sTaskDescription "There is at one known Soviet Officer on the island. He is usually located somewhere near the airfield."
+           m_sTaskIconName "Terminate the Soviet Officer"
+           m_sTaskExecutionBriefing "Terminate the %1. Identified by field cap and lack of armament. Positive dead check. Coordinates will be updated as necessary."
+           m_aActionsOnFinished {
+            SCR_ScenarioFrameworkActionSpawnObjects "{68E206101BCC19A1}" {
+             m_aNameOfObjectsToSpawnOnActivation {
+              "Offensive_USSR_1"
+             }
+            }
+            SCR_ScenarioFrameworkActionSpawnObjects "{695D338771C8DF58}" {
+             m_aNameOfObjectsToSpawnOnActivation {
+              "EXFIL_3"
+             }
+            }
+            SCR_ScenarioFrameworkActionIncrementCounter "{69605452E27C9391}" {
+             m_sCounterName "KillTaskCounter_1"
+            }
+           }
+           m_sWPToSpawn "{4ECD14650D82F5CA}Prefabs/AI/Waypoints/AIWaypoint_Loiter_CO.et"
+          }
+         }
+         coords 0 0 0
+        }
+       }
+      }
+     }
+    }
+   }
+   GenericEntity Airfield_WPS : "{5F9FFF4BF027B3A3}Prefabs/Systems/ScenarioFramework/Components/Layer.et" {
+    coords 0 0 0
+    {
+     $grp GenericEntity : "{EBD91177954E8236}Prefabs/Systems/ScenarioFramework/Components/SlotWaypoint.et" {
+      SlotWaypoint166 {
+       components {
+        SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+         m_bShowDebugShapesInWorkbench 0
+         m_Waypoint SCR_ScenarioFrameworkWaypointCycle "{68EC0C1011FC0BE6}" {
+          m_aLayersWithWaypointsToCycle {
+           "Airfield_WPS"
+          }
+          m_bUseRandomOrder 1
+         }
+        }
+       }
+       coords -1621.798 -32.879 1410.126
+      }
+      SlotWaypoint167 {
+       components {
+        SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+         m_bShowDebugShapesInWorkbench 0
+         m_Waypoint SCR_ScenarioFrameworkWaypointScout "{68EC0C16460AA3CE}" {
+         }
+        }
+       }
+       coords -1696.916 -31.279 1382.272
+       angles 0 -110.256 0
+      }
+      SlotWaypoint168 {
+       components {
+        SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+         m_bShowDebugShapesInWorkbench 0
+         m_Waypoint SCR_ScenarioFrameworkWaypointScout "{68EC0C16460AA3CE}" {
+         }
+        }
+       }
+       coords -1603.478 -31.963 1500.397
+      }
+      SlotWaypoint169 {
+       components {
+        SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+         m_bShowDebugShapesInWorkbench 0
+         m_Waypoint SCR_ScenarioFrameworkWaypointScout "{68EC0C16460AA3CE}" {
+         }
+        }
+       }
+       coords -1439.178 -33.863 1513.353
+      }
+      SlotWaypoint170 {
+       components {
+        SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+         m_bShowDebugShapesInWorkbench 0
+         m_Waypoint SCR_ScenarioFrameworkWaypointScout "{68EC0C16460AA3CE}" {
+         }
+        }
+       }
+       coords -1353.644 -32.943 1507.937
+      }
+      SlotWaypoint171 {
+       components {
+        SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+         m_bShowDebugShapesInWorkbench 0
+         m_Waypoint SCR_ScenarioFrameworkWaypointScout "{68EC0C16460AA3CE}" {
+         }
+        }
+       }
+       coords -1281.671 -32.277 1494.943
+      }
+      SlotWaypoint172 {
+       components {
+        SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+         m_bShowDebugShapesInWorkbench 0
+         m_Waypoint SCR_ScenarioFrameworkWaypointScout "{68EC0C16460AA3CE}" {
+         }
+        }
+       }
+       coords -1253.108 -32.392 1522.639
+      }
+      SlotWaypoint173 {
+       components {
+        SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+         m_bShowDebugShapesInWorkbench 0
+         m_Waypoint SCR_ScenarioFrameworkWaypointScout "{68EC0C16460AA3CE}" {
+         }
+        }
+       }
+       coords -1178.704 -32.324 1512.301
+      }
+      SlotWaypoint174 {
+       components {
+        SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+         m_bShowDebugShapesInWorkbench 0
+         m_Waypoint SCR_ScenarioFrameworkWaypointScout "{68EC0C16460AA3CE}" {
+         }
+        }
+       }
+       coords -933.653 -32.217 1570.747
+      }
+      SlotWaypoint175 {
+       components {
+        SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+         m_bShowDebugShapesInWorkbench 0
+         m_Waypoint SCR_ScenarioFrameworkWaypointScout "{68EC0C16460AA3CE}" {
+         }
+        }
+       }
+       coords -910.59 -32.211 1563.074
+       angles 0 -69.794 0
+      }
+     }
+    }
+   }
+  }
+ }
+}

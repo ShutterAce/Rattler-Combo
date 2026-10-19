@@ -1,0 +1,117 @@
+SCR_AIGroup : "{CB535EFD515F9447}Prefabs/Groups/Patriot/Group_Patriot_Base.et" {
+ ID "0000000000000001"
+ components {
+  SCR_EditableGroupComponent "{50D291F6C83FA532}" {
+   m_UIInfo SCR_EditableGroupUIInfo "{5298E609432D192D}" {
+    Name "Trio"
+    Description "Trio"
+    m_Image "{B14C373B0B5716C3}UI/Textures/EditorPreviews/Group_Patriot_Trio.edds"
+    m_sFaction "Patriot"
+    m_aAuthoredLabels {
+     ENTITYTYPE_GROUP GROUPTYPE_INFANTRY GROUPSIZE_MEDIUM
+    }
+    m_EntityBudgetCost {
+     SCR_EntityBudgetValue "{6A023CF392A3132A}" {
+      m_BudgetType CAMPAIGN
+      m_Value 1
+     }
+     SCR_EntityBudgetValue "{6A023CF392ADE2B3}" {
+      m_BudgetType AI_SERVER
+      m_Value 0
+     }
+     SCR_EntityBudgetValue "{69FE4B01FAEAF831}" {
+      m_BudgetType CAMPAIGN
+      m_Value 1
+     }
+     SCR_EntityBudgetValue "{69FE4B01FAF5D70A}" {
+      m_BudgetType AI_SERVER
+      m_Value 0
+     }
+     SCR_EntityBudgetValue "{69FE4B03F3D41E22}" {
+      m_BudgetType CAMPAIGN
+      m_Value 1
+     }
+     SCR_EntityBudgetValue "{69FE4B03F3D76210}" {
+      m_BudgetType AI_SERVER
+      m_Value 0
+     }
+     SCR_EntityBudgetValue "{69FE4B1A0788264F}" {
+      m_BudgetType CAMPAIGN
+      m_Value 1
+     }
+     SCR_EntityBudgetValue "{69FE4B1A07940BDB}" {
+      m_BudgetType AI_SERVER
+      m_Value 0
+     }
+     SCR_EntityBudgetValue "{69FE4B1A35272045}" {
+      m_BudgetType CAMPAIGN
+      m_Value 1
+     }
+     SCR_EntityBudgetValue "{69FE4B1A35222A05}" {
+      m_BudgetType AI_SERVER
+      m_Value 0
+     }
+    }
+    m_EntityChildrenBudgetCost {
+     SCR_EntityBudgetValue "{6A023CF392A7EA6E}" {
+      m_BudgetType AI
+      m_Value 3
+     }
+    }
+    m_MilitarySymbol SCR_MilitarySymbol "{6A0250A48C9D2202}" {
+     m_Identity INDFOR
+     m_Dimension LAND
+     m_Icons 4097
+    }
+   }
+  }
+  SCR_PreviewEntityComponent "{69FE4B1A352D2905}" : "{6CADA7A88A6265FD}Prefabs/Editor/Components/PreviewEntityComponentClass.ct" {
+   m_bRuntime 0
+   m_aEntries {
+    SCR_BasePreviewEntry "{6A023CF392B51D34}" {
+     m_iParentID -1
+     m_Mesh ""
+     m_Flags 259
+     m_Shape MESH
+     m_iPivotID ""
+     m_vScale 1 1 1
+     m_vPosition 0 -5 0
+     m_vAngles 0 0 0
+    }
+    SCR_BasePreviewEntry "{6A023CF392BDBAE5}" {
+     m_iParentID 0
+     m_Mesh "{7B2420C8BC72373A}Prefabs/Characters/Core/Character_Base_Preview.et"
+     m_Flags 0
+     m_Shape PREFAB
+     m_iPivotID ""
+     m_vScale 1 1 1
+     m_vPosition 0 0 0
+     m_vAngles 0 0 0
+    }
+    SCR_BasePreviewEntry "{6A023CF39286869E}" {
+     m_iParentID 0
+     m_Mesh "{7B2420C8BC72373A}Prefabs/Characters/Core/Character_Base_Preview.et"
+     m_Flags 0
+     m_Shape PREFAB
+     m_iPivotID ""
+     m_vScale 1 1 1
+     m_vPosition 3 0 -3
+     m_vAngles 0 0 0
+    }
+    SCR_BasePreviewEntry "{6A023CF3928F2151}" {
+     m_iParentID 0
+     m_Mesh "{7B2420C8BC72373A}Prefabs/Characters/Core/Character_Base_Preview.et"
+     m_Flags 0
+     m_Shape PREFAB
+     m_iPivotID ""
+     m_vScale 1 1 1
+     m_vPosition -3 0 -3
+     m_vAngles 0 0 0
+    }
+   }
+  }
+ }
+ m_aUnitPrefabSlots {
+  "{07576B838C08CCD3}Prefabs/Characters/Factions/Patriot/Character_Patriot_Rifleman_Randomized.et" "{EA3BF0376926527B}Prefabs/Characters/Factions/Patriot/Character_Patriot_Grenadier_Randomized.et" "{07576B838C08CCD3}Prefabs/Characters/Factions/Patriot/Character_Patriot_Rifleman_Randomized.et"
+ }
+}

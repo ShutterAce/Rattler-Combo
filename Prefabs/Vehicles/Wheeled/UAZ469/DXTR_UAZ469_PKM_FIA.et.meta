@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{9D783C7F53BF9A79}Prefabs/Vehicles/Wheeled/UAZ469/DXTR_UAZ469_PKM_FIA.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

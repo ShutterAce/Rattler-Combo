@@ -1,0 +1,77 @@
+SCR_ChimeraCharacter : "{2F52BB93A73B9538}Prefabs/Characters/Factions/Patriot/Character_Patriot_baseLoadout.et" {
+ ID "520EC961A090B1EE"
+ components {
+  SCR_EditableCharacterComponent "{520EA1D2F659C85C}" {
+   m_UIInfo SCR_EditableEntityUIInfo "{5298E609432D192D}" {
+    Name "#AR-Role_Radiooperator"
+    m_Image "{C00009BE490F76BA}UI/Textures/EditorPreviews/Character_Patriot_RTO_BCR.edds"
+    m_aAuthoredLabels + {
+     ROLE_RADIOOPERATOR
+    }
+    m_aAutoLabels {
+     SIZE_M
+    }
+   }
+   m_VariantData SCR_EditableEntityVariantData "{69F9337A3A5E6878}" {
+    m_aVariants {
+     SCR_EditableEntityVariant "{6A252DF35F6E8E0C}" {
+      m_sVariantPrefab "{B082E0116436198B}Prefabs/Characters/Factions/Patriot/Character_Patriot_RTO_Base.et"
+     }
+     SCR_EditableEntityVariant "{6A252DF35F58FE0F}" {
+      m_sVariantPrefab "{6D966C637EB150C1}Prefabs/Characters/Factions/Patriot/Character_Patriot_RTO_1.et"
+     }
+     SCR_EditableEntityVariant "{6A252DF35F023A7C}" {
+      m_sVariantPrefab "{01C25883C275DFEF}Prefabs/Characters/Factions/Patriot/Character_Patriot_RTO_2.et"
+     }
+     SCR_EditableEntityVariant "{6A252DF358E4F22B}" {
+      m_sVariantPrefab "{E45E147ACE904884}Prefabs/Characters/Factions/Patriot/Character_Patriot_RTO_3.et"
+     }
+     SCR_EditableEntityVariant "{6A252DF358D6D063}" {
+      m_sVariantPrefab "{D96A3142BBFCC1B3}Prefabs/Characters/Factions/Patriot/Character_Patriot_RTO_4.et"
+     }
+     SCR_EditableEntityVariant "{6A252DF358869A44}" {
+      m_sVariantPrefab "{3CF67DBBB71956D8}Prefabs/Characters/Factions/Patriot/Character_Patriot_RTO_5.et"
+     }
+     SCR_EditableEntityVariant "{6A252DF35845F562}" {
+      m_sVariantPrefab "{50A2495B0BDDD9F6}Prefabs/Characters/Factions/Patriot/Character_Patriot_RTO_6.et"
+     }
+    }
+   }
+  }
+  CharacterWeaponSlotComponent "{520EA1D2F659CFAB}" {
+   WeaponTemplate "{9C948630078D154D}Prefabs/Weapons/Rifles/VZ58/Rifle_VZ58P.et"
+  }
+  BaseLoadoutManagerComponent "{520EA1D2DB11821E}" {
+   Slots {
+    LoadoutSlotInfo Back {
+     Prefab "{4181B1C8B5E56392}Prefabs/Items/Equipment/Radios/Radio_R107M_FIA.et"
+    }
+    LoadoutSlotInfo Vest {
+     Prefab "{FD2EF7E70C8C0441}Prefabs/Characters/Vests/Vest_SovietHarness/Variants/Vest_SovietHarness_rifleman_Black.et"
+    }
+   }
+  }
+  SCR_InventoryStorageManagerComponent "{520EA1D2DB118DE5}" {
+   InitialInventoryItems {
+    ItemsInitConfigurationItem "{69F75C6064C02934}" {
+     TargetStorage "Vest/Vest_SovietHarness_rifleman_Black.et/MagPouch_6Sh46/Pouch_Soviet_30rnd_AK74_Black.et"
+     PrefabsToSpawn {
+      "{48720FC416263FC1}Prefabs/Weapons/Magazines/Vz58/Magazine_762x39_Vz58_30rnd_Ball.et" "{48720FC416263FC1}Prefabs/Weapons/Magazines/Vz58/Magazine_762x39_Vz58_30rnd_Ball.et" "{48720FC416263FC1}Prefabs/Weapons/Magazines/Vz58/Magazine_762x39_Vz58_30rnd_Ball.et"
+     }
+    }
+    ItemsInitConfigurationItem "{6A04F56708757023}" {
+     TargetStorage "Vest/Vest_SovietHarness_rifleman_Black.et/GrenadePouch/Vest_SovietHarness_GrenadePouch_Black.et"
+     PrefabsToSpawn {
+      "{645C73791ECA1698}Prefabs/Weapons/Grenades/Grenade_RGD5.et" "{645C73791ECA1698}Prefabs/Weapons/Grenades/Grenade_RGD5.et" "{645C73791ECA1698}Prefabs/Weapons/Grenades/Grenade_RGD5.et"
+     }
+    }
+    ItemsInitConfigurationItem "{6A04F5670875703B}" {
+     TargetStorage "Vest/Vest_SovietHarness_rifleman_Black.et/Suspenders/Vest_SovietHarness_Suspenders_Black.et"
+     PrefabsToSpawn {
+      "{575EA58E67448C2A}Prefabs/Items/Equipment/Flashlights/Flashlight_Soviet_01/Flashlight_Soviet_01.et"
+     }
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,20 @@
+Vehicle : "{07DA74C76A66F894}Prefabs/Vehicles/Wheeled/LAV25/DXTR_LAV25_base.et" {
+ ID "BBCBA43A9778AE21"
+ components {
+  MeshObject "{51DAA09FEFBFC0E7}" {
+   Materials {
+    MaterialAssignClass "{6A64173552E87EB2}" {
+     SourceMaterial "LAV25_body_exterior"
+     AssignedMaterial "{7CCD0AA9892F1F80}Assets/Vehicles/Wheeled/LAV25/Data/LAV25_body_exterior_BarnFind.emat"
+    }
+   }
+  }
+  SlotManagerComponent "{55BCE45E438E4CFF}" {
+   Slots {
+    RegisteringComponentSlotInfo Turret {
+     Prefab "{741929B085DDC7A2}Prefabs/Vehicles/Wheeled/LAV25/VehParts/Turret/DXTR_LAV25_turret_BarnFind.et"
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,52 @@
+SCR_ChimeraCharacter : "{2F52BB93A73B9538}Prefabs/Characters/Factions/Patriot/Character_Patriot_baseLoadout.et" {
+ ID "520EC961A090B1EE"
+ components {
+  SignalsManagerComponent "{6A2538C2872E7BF2}" {
+  }
+  SCR_EditableCharacterComponent "{520EA1D2F659C85C}" {
+   m_EntityType CHARACTER
+   m_UIInfo SCR_EditableEntityUIInfo "{5298E609432D192D}" {
+    Name "#AR-Role_Rifleman"
+    m_Image "{23DCBC22402673B5}UI/Textures/EditorPreviews/Character_Patriot_Rifleman_BCR.edds"
+    m_aAuthoredLabels {
+     ROLE_RIFLEMAN
+    }
+    m_aAutoLabels {
+     SIZE_M
+    }
+   }
+   m_VariantData SCR_EditableEntityVariantData "{69F9337A3A5E6878}" {
+    m_aVariants {
+     SCR_EditableEntityVariant "{6A252DF5A131F865}" {
+      m_sVariantPrefab "{AC6D5236598FEC87}Prefabs/Characters/Factions/Patriot/Character_Patriot_Rifleman_Base.et"
+     }
+     SCR_EditableEntityVariant "{6A252DF5A11F12CD}" {
+      m_sVariantPrefab "{34E3804CC45A2011}Prefabs/Characters/Factions/Patriot/Character_Patriot_Rifleman_1.et"
+     }
+     SCR_EditableEntityVariant "{6A252DF5A2C6AAAB}" {
+      m_sVariantPrefab "{58B7B4AC789EAF3F}Prefabs/Characters/Factions/Patriot/Character_Patriot_Rifleman_2.et"
+     }
+     SCR_EditableEntityVariant "{6A252DF5A2A83D40}" {
+      m_sVariantPrefab "{BD2BF855747B3854}Prefabs/Characters/Factions/Patriot/Character_Patriot_Rifleman_3.et"
+     }
+     SCR_EditableEntityVariant "{6A252DF5A2963115}" {
+      m_sVariantPrefab "{801FDD6D0117B163}Prefabs/Characters/Factions/Patriot/Character_Patriot_Rifleman_4.et"
+     }
+     SCR_EditableEntityVariant "{6A252DF5A24317F1}" {
+      m_sVariantPrefab "{658391940DF22608}Prefabs/Characters/Factions/Patriot/Character_Patriot_Rifleman_5.et"
+     }
+     SCR_EditableEntityVariant "{6A252DF5A23273BC}" {
+      m_sVariantPrefab "{09D7A574B136A926}Prefabs/Characters/Factions/Patriot/Character_Patriot_Rifleman_6.et"
+     }
+    }
+   }
+  }
+  CharacterWeaponSlotComponent "{520EA1D2F659CFAB}" {
+   SignalsSourceAccess SignalsSourceAccessClass "{6A234A99BD18D13B}" {
+   }
+   WeaponTemplate "{9C948630078D154D}Prefabs/Weapons/Rifles/VZ58/Rifle_VZ58P.et"
+  }
+  RplComponent "{6A283E1D4BA1A7D2}" {
+  }
+ }
+}

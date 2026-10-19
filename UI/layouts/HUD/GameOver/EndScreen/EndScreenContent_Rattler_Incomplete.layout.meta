@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{A90DD8A46885AC48}UI/layouts/HUD/GameOver/EndScreen/EndScreenContent_Rattler_Incomplete.layout"
+ Configurations {
+  LayoutResourceClass PC {
+  }
+  LayoutResourceClass XBOX_ONE : PC {
+  }
+  LayoutResourceClass XBOX_SERIES : PC {
+  }
+  LayoutResourceClass PS4 : PC {
+  }
+  LayoutResourceClass PS5 : PC {
+  }
+  LayoutResourceClass HEADLESS : PC {
+  }
+ }
+}

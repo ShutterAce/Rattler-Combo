@@ -1,0 +1,54 @@
+SCR_ChimeraCharacter : "{2F52BB93A73B9538}Prefabs/Characters/Factions/Patriot/Character_Patriot_baseLoadout.et" {
+ ID "520EC961A090B1EE"
+ components {
+  SCR_EditableCharacterComponent "{520EA1D2F659C85C}" {
+   m_UIInfo SCR_EditableEntityUIInfo "{5298E609432D192D}" {
+    Name "#AR-Role_Machinegunner"
+    m_Image "{7BFB7CB96AAD3693}UI/Textures/EditorPreviews/Character_Patriot_MG_BCR.edds"
+    m_aAuthoredLabels + {
+     ROLE_MACHINEGUNNER
+    }
+    m_aAutoLabels {
+     SIZE_M
+    }
+   }
+   m_VariantData SCR_EditableEntityVariantData "{69F9337A3A5E6878}" {
+    m_aVariants {
+     SCR_EditableEntityVariant "{6A252DF3324F8208}" {
+      m_sVariantPrefab "{25C11AB7E606E415}Prefabs/Characters/Factions/Patriot/Character_Patriot_MG_Base.et"
+     }
+     SCR_EditableEntityVariant "{6A252DF3322CFA2D}" {
+      m_sVariantPrefab "{2C097F40F1D1AC19}Prefabs/Characters/Factions/Patriot/Character_Patriot_MG_1.et"
+     }
+     SCR_EditableEntityVariant "{6A252DF332122938}" {
+      m_sVariantPrefab "{405D4BA04D152337}Prefabs/Characters/Factions/Patriot/Character_Patriot_MG_2.et"
+     }
+     SCR_EditableEntityVariant "{6A252DF333FB884B}" {
+      m_sVariantPrefab "{A5C1075941F0B45C}Prefabs/Characters/Factions/Patriot/Character_Patriot_MG_3.et"
+     }
+     SCR_EditableEntityVariant "{6A252DF333DE315A}" {
+      m_sVariantPrefab "{98F52261349C3D6B}Prefabs/Characters/Factions/Patriot/Character_Patriot_MG_4.et"
+     }
+     SCR_EditableEntityVariant "{6A252DF338A789AB}" {
+      m_sVariantPrefab "{7D696E983879AA00}Prefabs/Characters/Factions/Patriot/Character_Patriot_MG_5.et"
+     }
+     SCR_EditableEntityVariant "{6A252DF339FA7BA0}" {
+      m_sVariantPrefab "{113D5A7884BD252E}Prefabs/Characters/Factions/Patriot/Character_Patriot_MG_6.et"
+     }
+    }
+   }
+  }
+  CharacterWeaponSlotComponent "{520EA1D2F659CFAB}" {
+   WeaponTemplate "{A89BC9D55FFB4CD8}Prefabs/Weapons/MachineGuns/PKM/MG_PKM.et"
+  }
+  SCR_InventoryStorageManagerComponent "{520EA1D2DB118DE5}" {
+   InitialInventoryItems {
+    ItemsInitConfigurationItem "{69F75C6064C02934}" {
+     PrefabsToSpawn {
+      "{E5E9C5897CF47F44}Prefabs/Weapons/Magazines/Box_762x54_PK_100rnd_4Ball_1Tracer.et" "{E5E9C5897CF47F44}Prefabs/Weapons/Magazines/Box_762x54_PK_100rnd_4Ball_1Tracer.et" "{E5E9C5897CF47F44}Prefabs/Weapons/Magazines/Box_762x54_PK_100rnd_4Ball_1Tracer.et" "{E5E9C5897CF47F44}Prefabs/Weapons/Magazines/Box_762x54_PK_100rnd_4Ball_1Tracer.et" "{E5E9C5897CF47F44}Prefabs/Weapons/Magazines/Box_762x54_PK_100rnd_4Ball_1Tracer.et" "{77EAE5E07DC4678A}Prefabs/Weapons/Grenades/Smoke_RDG2.et" "{77EAE5E07DC4678A}Prefabs/Weapons/Grenades/Smoke_RDG2.et" "{77EAE5E07DC4678A}Prefabs/Weapons/Grenades/Smoke_RDG2.et" "" "" ""
+     }
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{070D11B7F37A0601}Prefabs/Characters/Factions/BLUFOR/US_Army/GreenBerets/Suppressed/DXTR_Character_US_SF_Sharpshooter_S.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

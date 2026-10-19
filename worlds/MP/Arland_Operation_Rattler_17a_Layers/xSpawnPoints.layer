@@ -1,0 +1,427 @@
+GenericEntity Spawns_US_A1 : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Components/Area.et" {
+ components {
+  SCR_ScenarioFrameworkArea "{59E8CDC50969206E}" {
+   m_SpawnChildren RANDOM_MULTIPLE
+   m_iRandomPercent 50
+  }
+ }
+ coords 2162.439 74.702 2222.486
+ {
+  $grp GenericEntity : "{5F9FFF4BF027B3A3}Prefabs/Systems/ScenarioFramework/Components/Layer.et" {
+   ABLZ_2 {
+    components {
+     SCR_ScenarioFrameworkLayerBase "{5A2283EA2A0B4B14}" {
+      m_bShowDebugShapesInWorkbench 1
+     }
+    }
+    coords -1560.151 -68.276 148.975
+    angles 0 63.064 0
+    {
+     GenericEntity SlotAI13 : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
+      components {
+       SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+        Enabled 0
+        m_sFactionKey "US"
+        m_aPlugins {
+         SCR_ScenarioFrameworkPluginSpawnPoint "{68CA5060125F2BF6}" {
+         }
+        }
+        m_sObjectToSpawn "{1F468430E5AB477E}Prefabs/Groups/BLUFOR/GreenBerets/Suppressed/Group_US_GreenBeret_ReconSquad.et"
+        m_sWPToSpawn "{A88F0B6CF25BD1DE}Prefabs/AI/Waypoints/AIWaypoint_Scout.et"
+        m_bBalanceOnPlayersCount 1
+        m_iMinUnitsInGroup 4
+        m_eAISkill VETERAN
+       }
+      }
+      coords 0 0 0
+     }
+     GenericEntity ABLZ_0_2 : "{AA01691FDC4E9167}Prefabs/Systems/ScenarioFramework/Components/Slot.et" {
+      components {
+       SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+        m_sObjectToSpawn "{5A2220DD0C16958B}Prefabs/MP/Spawning/SpawnPoint_US.et"
+        m_sOverrideObjectDisplayName "ALFA"
+       }
+      }
+      coords 0 0 0
+     }
+    }
+   }
+   ABLZ_3 {
+    components {
+     SCR_ScenarioFrameworkLayerBase "{5A2283EA2A0B4B14}" {
+      m_bShowDebugShapesInWorkbench 1
+     }
+    }
+    coords -1064.129 -48.887 -197.261
+    angles 0 -115.902 0
+    {
+     GenericEntity SlotAI27 : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
+      components {
+       SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+        Enabled 0
+        m_sFactionKey "US"
+        m_bShowDebugShapesInWorkbench 0
+        m_aPlugins {
+         SCR_ScenarioFrameworkPluginSpawnPoint "{68CA5060125F2BF6}" {
+         }
+        }
+        m_sObjectToSpawn "{1F468430E5AB477E}Prefabs/Groups/BLUFOR/GreenBerets/Suppressed/Group_US_GreenBeret_ReconSquad.et"
+        m_eEntityCatalogType GROUP
+        m_sWPToSpawn "{A88F0B6CF25BD1DE}Prefabs/AI/Waypoints/AIWaypoint_Scout.et"
+        m_bBalanceOnPlayersCount 1
+        m_iMinUnitsInGroup 4
+        m_eAISkill VETERAN
+       }
+      }
+      coords -1.739 4.933 6.582
+     }
+     GenericEntity ABLZ_0_3 : "{AA01691FDC4E9167}Prefabs/Systems/ScenarioFramework/Components/Slot.et" {
+      components {
+       SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+        m_sObjectToSpawn "{5A2220DD0C16958B}Prefabs/MP/Spawning/SpawnPoint_US.et"
+        m_sOverrideObjectDisplayName "BRAVO"
+       }
+      }
+      coords 0 0 0
+     }
+    }
+   }
+   BRLZ_2 {
+    components {
+     SCR_ScenarioFrameworkLayerBase "{5A2283EA2A0B4B14}" {
+      m_bShowDebugShapesInWorkbench 1
+     }
+    }
+    coords -620.875 -70.958 -1322.181
+    {
+     GenericEntity SlotAI15 : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
+      components {
+       SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+        Enabled 0
+        m_sFactionKey "US"
+        m_aPlugins {
+         SCR_ScenarioFrameworkPluginSpawnPoint "{68CA5060125F2BF6}" {
+         }
+        }
+        m_sObjectToSpawn "{1F468430E5AB477E}Prefabs/Groups/BLUFOR/GreenBerets/Suppressed/Group_US_GreenBeret_ReconSquad.et"
+        m_sWPToSpawn "{A88F0B6CF25BD1DE}Prefabs/AI/Waypoints/AIWaypoint_Scout.et"
+        m_bBalanceOnPlayersCount 1
+        m_iMinUnitsInGroup 4
+        m_eAISkill VETERAN
+       }
+      }
+      coords 0 0 0
+     }
+     GenericEntity BRLZ_0_2 : "{AA01691FDC4E9167}Prefabs/Systems/ScenarioFramework/Components/Slot.et" {
+      components {
+       SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+        m_sObjectToSpawn "{5A2220DD0C16958B}Prefabs/MP/Spawning/SpawnPoint_US.et"
+        m_sOverrideObjectDisplayName "FOXTROT"
+       }
+      }
+      coords 0 0 0
+     }
+    }
+   }
+   BRLZ_3 {
+    components {
+     SCR_ScenarioFrameworkLayerBase "{5A2283EA2A0B4B14}" {
+      m_bShowDebugShapesInWorkbench 1
+     }
+    }
+    coords -229.504 -63.154 -1418.917
+    {
+     GenericEntity SlotAI16 : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
+      components {
+       SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+        Enabled 0
+        m_sFactionKey "US"
+        m_aPlugins {
+         SCR_ScenarioFrameworkPluginSpawnPoint "{68CA5060125F2BF6}" {
+         }
+        }
+        m_sObjectToSpawn "{1F468430E5AB477E}Prefabs/Groups/BLUFOR/GreenBerets/Suppressed/Group_US_GreenBeret_ReconSquad.et"
+        m_sWPToSpawn "{A88F0B6CF25BD1DE}Prefabs/AI/Waypoints/AIWaypoint_Scout.et"
+        m_bBalanceOnPlayersCount 1
+        m_iMinUnitsInGroup 4
+        m_eAISkill VETERAN
+       }
+      }
+      coords 0 0 0
+     }
+     GenericEntity BRLZ_0_3 : "{AA01691FDC4E9167}Prefabs/Systems/ScenarioFramework/Components/Slot.et" {
+      components {
+       SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+        m_sObjectToSpawn "{5A2220DD0C16958B}Prefabs/MP/Spawning/SpawnPoint_US.et"
+        m_sOverrideObjectDisplayName "GOLF"
+       }
+      }
+      coords 0 0 0
+     }
+    }
+   }
+   SBLZ_2 {
+    components {
+     SCR_ScenarioFrameworkLayerBase "{5A2283EA2A0B4B14}" {
+      m_bShowDebugShapesInWorkbench 1
+     }
+    }
+    coords 717.559 -68.896 1108.74
+    {
+     GenericEntity SlotAI18 : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
+      components {
+       SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+        Enabled 0
+        m_sFactionKey "US"
+        m_aPlugins {
+         SCR_ScenarioFrameworkPluginSpawnPoint "{68CA5060125F2BF6}" {
+         }
+        }
+        m_sObjectToSpawn "{1F468430E5AB477E}Prefabs/Groups/BLUFOR/GreenBerets/Suppressed/Group_US_GreenBeret_ReconSquad.et"
+        m_sWPToSpawn "{A88F0B6CF25BD1DE}Prefabs/AI/Waypoints/AIWaypoint_Scout.et"
+        m_bBalanceOnPlayersCount 1
+        m_iMinUnitsInGroup 4
+        m_eAISkill VETERAN
+       }
+      }
+      coords 0 -0.001 0
+     }
+     GenericEntity SBLZ_0_2 : "{AA01691FDC4E9167}Prefabs/Systems/ScenarioFramework/Components/Slot.et" {
+      components {
+       SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+        m_sObjectToSpawn "{5A2220DD0C16958B}Prefabs/MP/Spawning/SpawnPoint_US.et"
+        m_sOverrideObjectDisplayName "HOTEL"
+       }
+      }
+      coords 0 0 0
+     }
+    }
+   }
+   SBLZ_3 {
+    components {
+     SCR_ScenarioFrameworkLayerBase "{5A2283EA2A0B4B14}" {
+      m_bShowDebugShapesInWorkbench 1
+     }
+    }
+    coords 14.392 -68.143 1274.042
+    {
+     GenericEntity SlotAI19 : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
+      components {
+       SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+        Enabled 0
+        m_sFactionKey "US"
+        m_aPlugins {
+         SCR_ScenarioFrameworkPluginSpawnPoint "{68CA5060125F2BF6}" {
+         }
+        }
+        m_sObjectToSpawn "{1F468430E5AB477E}Prefabs/Groups/BLUFOR/GreenBerets/Suppressed/Group_US_GreenBeret_ReconSquad.et"
+        m_sWPToSpawn "{A88F0B6CF25BD1DE}Prefabs/AI/Waypoints/AIWaypoint_Scout.et"
+        m_bBalanceOnPlayersCount 1
+        m_iMinUnitsInGroup 4
+        m_eAISkill VETERAN
+       }
+      }
+      coords 0 0 0
+     }
+     GenericEntity SBLZ_0_3 : "{AA01691FDC4E9167}Prefabs/Systems/ScenarioFramework/Components/Slot.et" {
+      components {
+       SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+        m_sObjectToSpawn "{5A2220DD0C16958B}Prefabs/MP/Spawning/SpawnPoint_US.et"
+        m_sOverrideObjectDisplayName "INDIA"
+       }
+      }
+      coords 0 0 0
+     }
+    }
+   }
+   WPLZ_0 {
+    components {
+     SCR_ScenarioFrameworkLayerBase "{5A2283EA2A0B4B14}" {
+      m_bShowDebugShapesInWorkbench 1
+     }
+    }
+    coords 1462.194 -70.066 351.426
+    angles 0 -149.759 0
+    {
+     GenericEntity SlotAI20 : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
+      components {
+       SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+        Enabled 0
+        m_sFactionKey "US"
+        m_aPlugins {
+         SCR_ScenarioFrameworkPluginSpawnPoint "{68CA5060125F2BF6}" {
+         }
+        }
+        m_sObjectToSpawn "{1F468430E5AB477E}Prefabs/Groups/BLUFOR/GreenBerets/Suppressed/Group_US_GreenBeret_ReconSquad.et"
+        m_sWPToSpawn "{A88F0B6CF25BD1DE}Prefabs/AI/Waypoints/AIWaypoint_Scout.et"
+        m_bBalanceOnPlayersCount 1
+        m_iMinUnitsInGroup 4
+        m_eAISkill VETERAN
+       }
+      }
+      coords 0 0 0
+     }
+     GenericEntity WPLZ_0_0 : "{AA01691FDC4E9167}Prefabs/Systems/ScenarioFramework/Components/Slot.et" {
+      components {
+       SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+        m_sObjectToSpawn "{5A2220DD0C16958B}Prefabs/MP/Spawning/SpawnPoint_US.et"
+        m_sOverrideObjectDisplayName "JULIETT"
+       }
+      }
+      coords 0 0 0
+     }
+    }
+   }
+   WPLZ_2 {
+    components {
+     SCR_ScenarioFrameworkLayerBase "{5A2283EA2A0B4B14}" {
+      m_bShowDebugShapesInWorkbench 1
+     }
+    }
+    coords 1286.904 -73.075 138.23
+    angles 0 -59.521 0
+    {
+     GenericEntity SlotAI21 : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
+      components {
+       SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+        Enabled 0
+        m_sFactionKey "US"
+        m_aPlugins {
+         SCR_ScenarioFrameworkPluginSpawnPoint "{68CA5060125F2BF6}" {
+         }
+        }
+        m_sObjectToSpawn "{1F468430E5AB477E}Prefabs/Groups/BLUFOR/GreenBerets/Suppressed/Group_US_GreenBeret_ReconSquad.et"
+        m_sWPToSpawn "{A88F0B6CF25BD1DE}Prefabs/AI/Waypoints/AIWaypoint_Scout.et"
+        m_bBalanceOnPlayersCount 1
+        m_iMinUnitsInGroup 4
+        m_eAISkill VETERAN
+       }
+      }
+      coords 0 0 0
+     }
+     GenericEntity WPLZ_0_2 : "{AA01691FDC4E9167}Prefabs/Systems/ScenarioFramework/Components/Slot.et" {
+      components {
+       SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+        m_sObjectToSpawn "{5A2220DD0C16958B}Prefabs/MP/Spawning/SpawnPoint_US.et"
+        m_sOverrideObjectDisplayName "KILO"
+       }
+      }
+      coords 0 0 0
+     }
+    }
+   }
+   AHLZ_0 {
+    components {
+     SCR_ScenarioFrameworkLayerBase "{5A2283EA2A0B4B14}" {
+      m_bShowDebugShapesInWorkbench 1
+     }
+    }
+    coords 1371.504 -72.855 -450.259
+    angles 0 -150.013 0
+    {
+     GenericEntity SlotAI28 : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
+      components {
+       SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+        Enabled 0
+        m_sFactionKey "US"
+        m_aPlugins {
+         SCR_ScenarioFrameworkPluginSpawnPoint "{68CA5060125F2BF6}" {
+         }
+        }
+        m_sObjectToSpawn "{1F468430E5AB477E}Prefabs/Groups/BLUFOR/GreenBerets/Suppressed/Group_US_GreenBeret_ReconSquad.et"
+        m_sWPToSpawn "{A88F0B6CF25BD1DE}Prefabs/AI/Waypoints/AIWaypoint_Scout.et"
+        m_bBalanceOnPlayersCount 1
+        m_iMinUnitsInGroup 4
+        m_eAISkill VETERAN
+       }
+      }
+      coords 0 0 0
+     }
+     GenericEntity AHLZ_0_0 : "{AA01691FDC4E9167}Prefabs/Systems/ScenarioFramework/Components/Slot.et" {
+      components {
+       SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+        m_sObjectToSpawn "{5A2220DD0C16958B}Prefabs/MP/Spawning/SpawnPoint_US.et"
+        m_sOverrideObjectDisplayName "CHARLIE"
+       }
+      }
+      coords 0 0 0
+     }
+    }
+   }
+   AHLZ_2 {
+    components {
+     SCR_ScenarioFrameworkLayerBase "{5A2283EA2A0B4B14}" {
+      m_bShowDebugShapesInWorkbench 1
+     }
+    }
+    coords 972.873 -69.973 -1043.668
+    {
+     GenericEntity SlotAI29 : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
+      components {
+       SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+        Enabled 0
+        m_sFactionKey "US"
+        m_aPlugins {
+         SCR_ScenarioFrameworkPluginSpawnPoint "{68CA5060125F2BF6}" {
+         }
+        }
+        m_sObjectToSpawn "{1F468430E5AB477E}Prefabs/Groups/BLUFOR/GreenBerets/Suppressed/Group_US_GreenBeret_ReconSquad.et"
+        m_sWPToSpawn "{A88F0B6CF25BD1DE}Prefabs/AI/Waypoints/AIWaypoint_Scout.et"
+        m_bBalanceOnPlayersCount 1
+        m_iMinUnitsInGroup 4
+        m_eAISkill VETERAN
+       }
+      }
+      coords 0 0 0
+     }
+     GenericEntity AHLZ_0_2 : "{AA01691FDC4E9167}Prefabs/Systems/ScenarioFramework/Components/Slot.et" {
+      components {
+       SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+        m_sObjectToSpawn "{5A2220DD0C16958B}Prefabs/MP/Spawning/SpawnPoint_US.et"
+        m_sOverrideObjectDisplayName "DELTA"
+       }
+      }
+      coords 0 0 0
+     }
+    }
+   }
+   AHLZ_3 {
+    components {
+     SCR_ScenarioFrameworkLayerBase "{5A2283EA2A0B4B14}" {
+      m_bShowDebugShapesInWorkbench 1
+     }
+    }
+    coords 522.595 -73.714 -1365.295
+    {
+     GenericEntity SlotAI30 : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
+      components {
+       SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+        Enabled 0
+        m_sFactionKey "US"
+        m_aPlugins {
+         SCR_ScenarioFrameworkPluginSpawnPoint "{68CA5060125F2BF6}" {
+         }
+        }
+        m_sObjectToSpawn "{1F468430E5AB477E}Prefabs/Groups/BLUFOR/GreenBerets/Suppressed/Group_US_GreenBeret_ReconSquad.et"
+        m_sWPToSpawn "{A88F0B6CF25BD1DE}Prefabs/AI/Waypoints/AIWaypoint_Scout.et"
+        m_bBalanceOnPlayersCount 1
+        m_iMinUnitsInGroup 4
+        m_eAISkill VETERAN
+       }
+      }
+      coords 0 0 0
+     }
+     GenericEntity AHLZ_0_3 : "{AA01691FDC4E9167}Prefabs/Systems/ScenarioFramework/Components/Slot.et" {
+      components {
+       SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+        m_sObjectToSpawn "{5A2220DD0C16958B}Prefabs/MP/Spawning/SpawnPoint_US.et"
+        m_sOverrideObjectDisplayName "ECHO"
+       }
+      }
+      coords 0 0 0
+     }
+    }
+   }
+  }
+ }
+}

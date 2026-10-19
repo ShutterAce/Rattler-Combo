@@ -1,0 +1,5 @@
+Vehicle : "{E72D78E7F45532EC}Prefabs/Vehicles/Wheeled/UAZ469/UAZ469_UK59_FIA.et" {
+ ID "BBCBA43A9778AE21"
+ components {
+ }
+}

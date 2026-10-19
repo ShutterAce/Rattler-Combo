@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{518D3CCD1BDC0EC6}Assets/Vehicles/Helicopters/Mi8/Data/MI8_Flag_decals_FIA.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

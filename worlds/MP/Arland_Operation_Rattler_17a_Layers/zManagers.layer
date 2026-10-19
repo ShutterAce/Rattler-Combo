@@ -1,0 +1,370 @@
+SCR_AIWorld SCR_AIWorld : "{E0A05C76552E7F58}Prefabs/AI/SCR_AIWorld.et" {
+ components {
+  NavmeshWorldComponent "{5584F30E67F617AD}" {
+   NavmeshSettings NavmeshWorld "{50FC63BEBE3973C5}" {
+    NavmeshFilesConfig BaseNavmeshFilesConfig "{686F3B4AC9330C06}" {
+     NavmeshFile "{D8EF7131FB31AF97}worlds/GameMaster/Navmeshes/GM_Arland.nmn"
+    }
+   }
+  }
+  NavmeshWorldComponent "{5584F30EEFEE1223}" {
+   NavmeshSettings ChimeraNavmeshWorld "{50FC63BEBE3973C5}" {
+    NavmeshFilesConfig BaseNavmeshFilesConfig "{60CA9BE5536BF701}" {
+     NavmeshFile "{A0AEEB1E7EF474FA}worlds/GameMaster/Navmeshes/GM_Arland_vehicles.nmn"
+    }
+   }
+  }
+  NavmeshWorldComponent "{5C8C9B750D124A63}" {
+   NavmeshSettings NavmeshWorld "{5C8C9B750B60C6E2}" {
+    NavmeshFilesConfig BaseNavmeshFilesConfig "{5C90BD0EC793647D}" {
+     NavmeshFile "{804386FFEB7B7EFD}worlds/MP/Navmeshes/LowResArland.nmn"
+    }
+   }
+  }
+ }
+ coords 1891.659 11.438 1822.161
+}
+PerceptionManager PerceptionManager : "{028DAEAD63E056BE}Prefabs/World/Game/PerceptionManager.et" {
+ coords 1891.659 11.959 1826.161
+}
+SCR_FactionManager FactionManager_Editor1 : "{4A188E44289B9A50}Prefabs/MP/Managers/Factions/FactionManager_Editor.et" {
+ coords 1891.403 11.657 1823.367
+ Factions {
+  SCR_Faction "{56DEAC40D2DBC8B1}" {
+   m_iPlayerLimit 6
+   m_bIsPlayable 1
+   m_aFriendlyFactionsIds {
+    "CIV"
+   }
+   m_bEnableAutoGroupCreationWhenFull 0
+   m_aEntityCatalogs {
+    SCR_EntityCatalogMultiList "{5C68A0EE815FA292}" {
+     m_aEntityEntryList {
+      SCR_EntityCatalogEntry "{69B231A1567B9879}" {
+       m_sEntityPrefab "{61926EEB3A63C09A}Prefabs/Characters/Factions/BLUFOR/US_Army/GreenBerets/Suppressed/DXTR_Character_US_SF_Medic_S.et"
+       m_aEntityDataList {
+        SCR_EntityCatalogEditorData "{69B231A6F83D584A}" {
+         m_eValidEditorModes 33
+        }
+        SCR_EntityCatalogSpawnerData "{69B231A681D99637}" {
+         m_eSlotTypes GROUP_SMALL
+        }
+       }
+      }
+      SCR_EntityCatalogEntry "{69B231A168BE34B5}" {
+       m_sEntityPrefab "{20A56133277A27D2}Prefabs/Characters/Factions/BLUFOR/US_Army/GreenBerets/Suppressed/DXTR_Character_US_SF_RTO_S.et"
+       m_aEntityDataList {
+        SCR_EntityCatalogEditorData "{69B231A6BC3B31BE}" {
+         m_eValidEditorModes 33
+        }
+        SCR_EntityCatalogSpawnerData "{69B231A640D50B8B}" {
+         m_eSlotTypes GROUP_SMALL
+        }
+       }
+      }
+      SCR_EntityCatalogEntry "{69B231A169D80063}" {
+       m_sEntityPrefab "{6A6C52553F3019F6}Prefabs/Characters/Factions/BLUFOR/US_Army/GreenBerets/Suppressed/DXTR_Character_US_SF_S.et"
+       m_aEntityDataList {
+        SCR_EntityCatalogEditorData "{69B231A65576372C}" {
+         m_eValidEditorModes 33
+        }
+        SCR_EntityCatalogSpawnerData "{69B231A66DAEE052}" {
+         m_eSlotTypes GROUP_SMALL
+        }
+       }
+      }
+      SCR_EntityCatalogEntry "{69B231A16A0E1401}" {
+       m_sEntityPrefab "{7D94DF4E1139929D}Prefabs/Characters/Factions/BLUFOR/US_Army/GreenBerets/Suppressed/DXTR_Character_US_SF_Sapper_S.et"
+       m_aEntityDataList {
+        SCR_EntityCatalogEditorData "{69B231A6660A6005}" {
+         m_eValidEditorModes 33
+        }
+        SCR_EntityCatalogSpawnerData "{69B231A67D63426E}" {
+         m_eSlotTypes GROUP_SMALL
+        }
+       }
+      }
+      SCR_EntityCatalogEntry "{69B231A16B47867C}" {
+       m_sEntityPrefab "{070D11B7F37A0601}Prefabs/Characters/Factions/BLUFOR/US_Army/GreenBerets/Suppressed/DXTR_Character_US_SF_Sharpshooter_S.et"
+       m_aEntityDataList {
+        SCR_EntityCatalogEditorData "{69B231A67747B2C8}" {
+         m_eValidEditorModes 33
+        }
+        SCR_EntityCatalogSpawnerData "{69B231A60DFCDA75}" {
+         m_eSlotTypes GROUP_SMALL
+        }
+       }
+      }
+      SCR_EntityCatalogEntry "{69B231A16C79D794}" {
+       m_sEntityPrefab "{3C9641A77CB9445A}Prefabs/Characters/Factions/BLUFOR/US_Army/GreenBerets/Suppressed/DXTR_Character_US_SF_SL_S.et"
+       m_aEntityDataList {
+        SCR_EntityCatalogEditorData "{69B231A61F699232}" {
+         m_eValidEditorModes 33
+        }
+        SCR_EntityCatalogSpawnerData "{69B231A6142CC6B0}" {
+         m_eSlotTypes GROUP_SMALL
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+  SCR_Faction "{56DEAC40D3C2E623}" {
+   m_eShowInWelcomeScreenOverride ALWAYSSHOW
+   m_aFriendlyFactionsIds {
+    "CIV"
+   }
+  }
+  SCR_Faction "{56DEAC40D132400B}" {
+   m_aFriendlyFactionsIds {
+    "CIV"
+   }
+  }
+  SCR_Faction "{607AA5C7A94496DA}" : "{3FA20B01D950D31F}Configs/Factions/CIV.conf" {
+   m_aFriendlyFactionsIds {
+    "US"
+    "FIA"
+   }
+  }
+ }
+ m_bCanChangeFactionsPlayable 0
+}
+RadioManagerEntity RadioManager : "{B8E09FAB91C4ECCD}Prefabs/Systems/Radio/RadioManager.et" {
+ coords 1891.659 11.839 1825.161
+}
+SCR_BaseGameMode GameModeRattler00 : "{ECEEDB2D3737204B}Prefabs/Systems/ScenarioFramework/GameModeSF.et" {
+ components {
+  DXTR_AutoRestartOnEmptyComponent "{6A9E58507019237A}" {
+  }
+  DXTR_HydrationConfigComponent "{6A9E58506A98027F}" {
+  }
+  SCR_AdditionalGameModeSettingsComponent "{6170E11C3C452ACC}" {
+   m_eNametagRelationFilters 22
+  }
+  SCR_CommandingManagerComponent "{68CB1293D275FB9C}" {
+  }
+  SCR_GameModeHealthSettings "{5A22E11F9ACBB1DF}" {
+   m_bKillIndefinitelyUnconsciousPlayers 1
+   m_bPermitUnconsciousVON 0
+  }
+  SCR_GameModeSFManager "{5A96783ABCA252AE}" {
+   m_iMaxNumberOfTasks 20
+   m_bDynamicDespawn 1
+  }
+  SCR_GameOverScreenManagerComponent "{56DEC646298AD219}" {
+   m_GameOverScreenConfig SCR_GameOverScreenConfig "{56DEC6462FFDD82D}" {
+    m_aGameOverScreens {
+     SCR_BaseGameOverScreenInfo "{56D68C4268C953C8}" {
+      m_GameOverContentLayout "{32A15AD003C3D1D2}UI/layouts/HUD/GameOver/EndScreen/EndScreenContent_Rattler_Default.layout"
+      m_OptionalParams SCR_BaseGameOverScreenInfoOptional "{56EEDCE2B507E635}" {
+       m_sTitle "OPERATIONS CONCLUDED"
+       m_sSubtitle "Anomalous mission outcome recorded. Maintain radio silence and report to Command for immediate debriefing."
+      }
+     }
+     SCR_FactionGameOverScreenInfo "{568E79DBC553CECC}" {
+      m_GameOverContentLayout "{32A15AD003C3D1D2}UI/layouts/HUD/GameOver/EndScreen/EndScreenContent_Rattler_Default.layout"
+     }
+     SCR_FactionVictoryGameOverScreenInfo "{568E79DB918A8E56}" {
+      m_GameOverContentLayout "{ADED94A63DF72675}UI/layouts/HUD/GameOver/EndScreen/EndScreenContent_Rattler_Success.layout"
+     }
+     SCR_FactionGameOverScreenInfo "{568E79DBAC19013D}" {
+      m_GameOverContentLayout "{03FA2696CC066ABA}UI/layouts/HUD/GameOver/EndScreen/EndScreenContent_Rattler_Failure.layout"
+     }
+     SCR_FactionVictoryGameOverScreenInfo "{56D6AA9BDC7D83DE}" {
+      m_GameOverContentLayout "{ADED94A63DF72675}UI/layouts/HUD/GameOver/EndScreen/EndScreenContent_Rattler_Success.layout"
+     }
+     SCR_FactionGameOverScreenInfo "{56D6AA9BE2D70B6E}" {
+      m_GameOverContentLayout "{03FA2696CC066ABA}UI/layouts/HUD/GameOver/EndScreen/EndScreenContent_Rattler_Failure.layout"
+     }
+     SCR_BaseGameOverScreenInfo "{568E79DB4253B914}" {
+      m_GameOverContentLayout "{A90DD8A46885AC48}UI/layouts/HUD/GameOver/EndScreen/EndScreenContent_Rattler_Incomplete.layout"
+     }
+     SCR_DeathMatchGameOverScreenInfo "{568E810D44CBC66B}" {
+      m_GameOverContentLayout "{ADED94A63DF72675}UI/layouts/HUD/GameOver/EndScreen/EndScreenContent_Rattler_Success.layout"
+     }
+     SCR_DeathMatchGameOverScreenInfo "{568E810D4E943600}" {
+      m_GameOverContentLayout "{03FA2696CC066ABA}UI/layouts/HUD/GameOver/EndScreen/EndScreenContent_Rattler_Failure.layout"
+     }
+     SCR_DeathMatchGameOverScreenInfo "{56D6AA9BEFDDEC08}" {
+      m_GameOverContentLayout "{ADED94A63DF72675}UI/layouts/HUD/GameOver/EndScreen/EndScreenContent_Rattler_Success.layout"
+     }
+     SCR_DeathMatchGameOverScreenInfo "{56D6AA9BF1F0219F}" {
+      m_GameOverContentLayout "{03FA2696CC066ABA}UI/layouts/HUD/GameOver/EndScreen/EndScreenContent_Rattler_Failure.layout"
+     }
+     SCR_BaseGameOverScreenInfo "{568E810D7C96FEF0}" {
+      m_GameOverContentLayout "{32A15AD003C3D1D2}UI/layouts/HUD/GameOver/EndScreen/EndScreenContent_Rattler_Default.layout"
+     }
+     SCR_FactionGameOverScreenInfo "{568EB6DFDCD175BD}" {
+      m_GameOverContentLayout "{32A15AD003C3D1D2}UI/layouts/HUD/GameOver/EndScreen/EndScreenContent_Rattler_Default.layout"
+     }
+     SCR_FactionVictoryGameOverScreenInfo "{568EB6DFEF507060}" {
+      m_GameOverContentLayout "{ADED94A63DF72675}UI/layouts/HUD/GameOver/EndScreen/EndScreenContent_Rattler_Success.layout"
+     }
+     SCR_EditorFactionGameOverScreenInfo "{56EED1ED0A9954E6}" {
+      m_GameOverContentLayout "{03FA2696CC066ABA}UI/layouts/HUD/GameOver/EndScreen/EndScreenContent_Rattler_Failure.layout"
+     }
+     SCR_FactionGameOverScreenInfo "{568EB6DFB0180025}" {
+      m_GameOverContentLayout "{32A15AD003C3D1D2}UI/layouts/HUD/GameOver/EndScreen/EndScreenContent_Rattler_Default.layout"
+     }
+     SCR_BaseGameOverScreenInfo "{61D2B524BE634063}" {
+      m_GameOverContentLayout "{ADED94A63DF72675}UI/layouts/HUD/GameOver/EndScreen/EndScreenContent_Rattler_Success.layout"
+     }
+     SCR_BaseGameOverScreenInfo "{61D2B524BDC91CE1}" {
+      m_GameOverContentLayout "{A90DD8A46885AC48}UI/layouts/HUD/GameOver/EndScreen/EndScreenContent_Rattler_Incomplete.layout"
+     }
+     SCR_BaseGameOverScreenInfo "{61D2B524BCB70E92}" {
+      m_GameOverContentLayout "{32A15AD003C3D1D2}UI/layouts/HUD/GameOver/EndScreen/EndScreenContent_Rattler_Default.layout"
+     }
+     SCR_BaseGameOverScreenInfo "{61D2B524A38C0BE4}" {
+      m_GameOverContentLayout "{03FA2696CC066ABA}UI/layouts/HUD/GameOver/EndScreen/EndScreenContent_Rattler_Failure.layout"
+     }
+     SCR_BaseGameOverScreenInfo "{69626066B0060D6A}" {
+      m_GameOverScreenId LOOSE
+      m_GameOverContentLayout "{32A15AD003C3D1D2}UI/layouts/HUD/GameOver/EndScreen/EndScreenContent_Rattler_Default.layout"
+      m_OptionalParams SCR_BaseGameOverScreenInfoOptional "{69626065CF1CC9D9}" {
+       m_sTitle "MISSION COMPROMISED"
+       m_sSubtitle "Collateral damage confirmed: civilian casualties reported. Risk aversion protocols active. Abort and withdraw immediately."
+       m_sDebriefing "#AR-Campaign_MatchResult_DefeatDetail_Score"
+       m_sAudioOneShot "SOUND_ONDEFEAT"
+      }
+     }
+     SCR_BaseGameOverScreenInfo "{6962607EFF96861A}" {
+      m_GameOverScreenId VICTORY
+      m_GameOverContentLayout "{32A15AD003C3D1D2}UI/layouts/HUD/GameOver/EndScreen/EndScreenContent_Rattler_Default.layout"
+      m_OptionalParams SCR_BaseGameOverScreenInfoOptional "{696293659164B4C7}" {
+       m_sTitle "STRATEGIC OBJECTIVE ACHIEVED"
+       m_sSubtitle "Primary objectives secure. Escalation parameters successfully established. Acknowledge and prepare for extraction."
+       m_sDebriefing "#AR-Campaign_MatchResult_VictoryDetail_Score"
+      }
+     }
+     SCR_BaseGameOverScreenInfo "{6962607E27B5DD31}" {
+      m_GameOverScreenId ENDREASON_UNDEFINED
+      m_GameOverContentLayout "{32A15AD003C3D1D2}UI/layouts/HUD/GameOver/EndScreen/EndScreenContent_Rattler_Default.layout"
+      m_OptionalParams SCR_BaseGameOverScreenInfoOptional "{696293657B6E8653}" {
+       m_sTitle "OPERATIONS CONCLUDED"
+       m_sSubtitle "Anomalous mission outcome recorded. Maintain radio silence and report to Command for immediate debriefing."
+      }
+     }
+    }
+   }
+   m_fShowEndscreenDelay 2
+  }
+  SCR_GroupsManagerComponent "{5706EC99934496F5}" {
+   m_aGroupFlags {
+   }
+  }
+  SCR_IdentityManagerComponent "{5AEEA80681EA61AF}" {
+   m_bGenerateValuableIntel 1
+  }
+  SCR_NametagConfigComponent "{571AA9E54FC9210D}" {
+   m_sConfigPath "{09F7AAA14A642683}Configs/NameTags/NametagFriendlies.conf"
+  }
+  SCR_NightModeGameModeComponent "{5D50E84688D5A408}" {
+   Enabled 0
+  }
+  SCR_NotificationSenderComponent "{56FA84B04BE7D4C0}" {
+   m_iKillFeedType DISABLED
+  }
+  SCR_PlayerSpawnPointManagerComponent "{6915106394899261}" {
+   m_bDeployableSpawnPointsEnabled 0
+   m_eDeployableSpawnPointBudgetType NONE
+  }
+  SCR_RespawnBriefingComponent "{690B69AB9C4A018B}" {
+   m_sJournalConfigPath "{E39E8AA78EF32C4D}Configs/Journal/Journal_Rattler_OpOrder.conf"
+  }
+  SCR_RespawnSystemComponent "{56B2B4793051E7C9}" {
+   m_SpawnLogic SCR_MenuSpawnLogic "{5D36888CC966608A}" {
+    m_sForcedFaction "US"
+    m_bUseFadeEffect 1
+   }
+   m_bEnablePauseMenuRespawn 0
+  }
+  SCR_SpawnHandlerComponent "{690E4DB5B234AD0F}" {
+  }
+  SCR_TimeAndWeatherHandlerComponent "{688312C1C4BD2E66}" {
+   m_bRandomStartingDaytimeRange 1
+   m_iRangeHoursStart 5
+   m_iRangeMinutesStart 30
+   m_iRangeHoursEnd 17
+   m_bRandomStartingWeather 1
+   m_bRandomWeatherChanges 1
+   m_bAllowHeaderSettings 1
+   m_bDateOverride 1
+   m_iDay 12
+   m_iMonth 6
+  }
+  SCR_VotingManagerComponent "{5650BB6B6089393A}" {
+   Enabled 0
+  }
+  SCR_WelcomeScreenComponent "{69097CC14FDB32EC}" {
+   m_BaseLayout SCR_WelcomeScreenThreeHorizontalColumns "{69097CC11F5F5FFC}" {
+    m_LeftColumn SCR_WelcomeScreenIntroductionContent "{69097CC129254B38}" {
+     m_sTitleText "Operation Rattler Jun 12 ,1989"
+     m_aIntroduction {
+      SCR_WelcomeScreenIntroduction "{69097CC2CD3E9177}" {
+       m_sContentImage "{94BD54887EAB8288}UI/Textures/MissionLoadingScreens/GM_Arland.edds"
+       m_sContentTitleText "OPERATIONS ORDER (OPORD) 89-06-RATTLER"
+       m_sContentDescriptionText "CLASSIFICATION: TOP SECRET - EYES ONLY"\
+       "DATE ISSUED:  12 June 1989"\
+       "DATE OF OPERATION: 12 June 1989 (Local Arland Time)"\
+       "REFERENCES: (a) Contingency Plan AR-117 (b) Joint Intelligence Estimate AR-89-042 (c) Allied Command Europe Directive 78-32"
+      }
+     }
+    }
+    m_MiddleColumn SCR_WelcomeScreenIntroductionContent "{690AF545E828E0CC}" {
+     m_sTitleText "Mission Summary"
+     m_aIntroduction {
+      SCR_WelcomeScreenIntroduction "{690AF545E5041355}" {
+       m_sContentImage "{73D6725AAB4D8213}UI/Textures/EditorPreviews/Characters/Factions/BLUFOR/US_Army/GreenBerets/Supressed/Character_US_SF_Sapper_S.edds"
+       m_sContentDescriptionText "The island is locked in a stalemate between Soviet occupiers and the local FIA militia. The FIA leadership has grown complacent, accepting the Soviet presence. Our forces are deploying a small team to eliminate specific FIA leaders and a key Soviet commander, with the intention of provoking a renewed offensive from the FIA and ultimately driving the Soviets off the island. Success hinges on avoiding direct conflict, and exploiting a limited network of local contacts. "
+      }
+     }
+    }
+    m_RightColumn SCR_WelcomeScreenFactionContent "{69097CC12F5CA511}" {
+     m_sTitleText "Belligerents"
+    }
+   }
+  }
+  SerializerInventoryStorageManagerComponent "{6120B723C7623BA4}" {
+   InitialInventoryItems {
+    ItemsInitConfigurationItem "{69B17D275D8B099F}" {
+    }
+   }
+  }
+ }
+ coords 1891.659 11.326 1821.161
+ m_bAllowFactionChange 0
+ m_aDisabledResourceTypes {
+  SUPPLIES
+ }
+}
+ScriptedChatEntity ScriptedChatEntity : "{F69BC912AC8236F9}Prefabs/MP/ScriptedChatEntity.et" {
+ coords 1891.659 12.065 1827.161
+ "Default channel" "Local"
+}
+SCR_LoadoutManager : "{8650E199722679BF}Prefabs/MP/Managers/Loadouts/LoadoutManager_DXTR.et" {
+ components {
+  SCR_ScenarioFrameworkSlotMarker "{692B3038D8DB6391}" {
+   m_MapMarkerType SCR_ScenarioFrameworkMarkerMilitary "{692B30384B78271A}" {
+   }
+  }
+ }
+ editor EntityEditorProps "{68EC2C466C0EDF1C}" {
+ }
+ coords 1891.18 11.676 1823.505
+ m_aPlayerLoadouts {
+  SCR_FactionPlayerLoadout "{68823EDF5B5C0120}" {
+  }
+  SCR_FactionPlayerLoadout "{68B6F609362D7402}" {
+  }
+  SCR_FactionPlayerLoadout "{68831281FC055FB1}" {
+  }
+  SCR_FactionPlayerLoadout "{68B6F6093CD61162}" {
+  }
+  SCR_FactionPlayerLoadout "{68831281F9A1794A}" {
+  }
+  SCR_FactionPlayerLoadout "{68831281FEEE5C96}" {
+  }
+ }
+}

@@ -1,0 +1,206 @@
+GenericEntity Newfield_A0 : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Components/Area.et" {
+ components {
+  SCR_ScenarioFrameworkArea "{59E8CDC50969206E}" {
+   m_bDynamicDespawn 1
+  }
+ }
+ coords 2080.846 52.665 2988.487
+ {
+  $grp GenericEntity : "{5F9FFF4BF027B3A3}Prefabs/Systems/ScenarioFramework/Components/Layer.et" {
+   people_L1 {
+    components {
+     SCR_ScenarioFrameworkLayerBase "{5A2283EA2A0B4B14}" {
+      m_bDynamicDespawn 1
+     }
+    }
+    coords 0 0 0
+    {
+     $grp GenericEntity : "{AA01691FDC4E9167}Prefabs/Systems/ScenarioFramework/Components/Slot.et" {
+      Slot29 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_sFactionKey "USSR"
+         m_bShowDebugShapesInWorkbench 0
+         m_bDynamicDespawn 1
+         m_iDynamicDespawnRange 500
+         m_bRandomizePerFaction 1
+         m_eEntityCatalogType GROUP
+        }
+       }
+       coords -32.867 -8.764 -298.633
+      }
+      Slot30 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_sFactionKey "USSR"
+         m_bShowDebugShapesInWorkbench 0
+         m_bDynamicDespawn 1
+         m_iDynamicDespawnRange 500
+         m_bRandomizePerFaction 1
+         m_eEntityCatalogType GROUP
+        }
+       }
+       coords -54.846 -1.227 65.472
+      }
+      Slot32 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_sFactionKey "USSR"
+         m_bShowDebugShapesInWorkbench 0
+         m_bDynamicDespawn 1
+         m_iDynamicDespawnRange 500
+         m_bRandomizePerFaction 1
+         m_eEntityCatalogType GROUP
+        }
+       }
+       coords 106.688 1.53 -143.258
+      }
+     }
+    }
+   }
+   vehicles_L1 {
+    components {
+     SCR_ScenarioFrameworkLayerBase "{5A2283EA2A0B4B14}" {
+      m_bDynamicDespawn 1
+     }
+    }
+    coords 0 0 0
+    {
+     $grp GenericEntity : "{AA01691FDC4E9167}Prefabs/Systems/ScenarioFramework/Components/Slot.et" {
+      Slot35 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_sFactionKey "USSR"
+         m_bShowDebugShapesInWorkbench 0
+         m_bDynamicDespawn 1
+         m_iDynamicDespawnRange 500
+         m_bRandomizePerFaction 1
+         m_eEntityCatalogType VEHICLE
+         m_aIncludedEditableEntityLabels {
+          VEHICLE_HELICOPTER
+         }
+        }
+       }
+       coords -44.621 -1.334 70.351
+       angles 0 52.549 0
+      }
+      Slot36 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_sFactionKey "USSR"
+         m_bShowDebugShapesInWorkbench 0
+         m_bDynamicDespawn 1
+         m_iDynamicDespawnRange 500
+         m_bRandomizePerFaction 1
+         m_eEntityCatalogType VEHICLE
+        }
+       }
+       coords 154.911 0.921 -117.284
+       angles 0 37.547 0
+      }
+      Slot37 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_sFactionKey "USSR"
+         m_bShowDebugShapesInWorkbench 0
+         m_bDynamicDespawn 1
+         m_iDynamicDespawnRange 500
+         m_bRandomizePerFaction 1
+         m_eEntityCatalogType VEHICLE
+        }
+       }
+       coords 124.888 0.795 -94.826
+       angles 0 -6.19 0
+      }
+      Slot34 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_sFactionKey "USSR"
+         m_bShowDebugShapesInWorkbench 0
+         m_bDynamicDespawn 1
+         m_iDynamicDespawnRange 500
+         m_bRandomizePerFaction 1
+         m_eEntityCatalogType VEHICLE
+        }
+       }
+       coords -28.938 -8.581 -296.636
+       angles 0 -62.149 0
+      }
+     }
+    }
+   }
+   fixtures_L1 {
+    components {
+     SCR_ScenarioFrameworkLayerBase "{5A2283EA2A0B4B14}" {
+      m_bExcludeFromDynamicDespawn 1
+     }
+    }
+    coords 0 0 0
+    {
+     $grp GenericEntity : "{AA01691FDC4E9167}Prefabs/Systems/ScenarioFramework/Components/Slot.et" {
+      Slot21 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_bShowDebugShapesInWorkbench 0
+         m_sObjectToSpawn "{AB6514FF76709AB3}Prefabs/Props/Military/AntiVehicleObstacle_USSR_02/VehicleObstacle_USSR_02.et"
+        }
+       }
+       coords -209.046 -0.85 55.46
+       angles 0 -72.459 0
+      }
+      Slot24 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_bShowDebugShapesInWorkbench 0
+         m_sObjectToSpawn "{114DE81321786CD9}Prefabs/Compositions/Slotted/SlotFlatSmall/MachineGunNest_S_USSR_01_PKM.et"
+        }
+       }
+       coords -222.963 0.206 70.365
+       angles 0 -158.034 0
+      }
+      Slot25 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_bShowDebugShapesInWorkbench 0
+         m_sObjectToSpawn "{9AC622D7BBF43831}PrefabLibrary/CainLibrary/Props/Military/VehicleObstacle_USSR_02.et"
+        }
+       }
+       coords 30.483 0.425 -88.415
+       angles 0 -51.767 0
+      }
+      Slot26 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_bShowDebugShapesInWorkbench 0
+         m_sObjectToSpawn "{9A6B7E1F874E5C0F}Prefabs/Compositions/Misc/SubCompositions/Sandbag_Bunker_Cluttered_USSR_01.et"
+        }
+       }
+       coords 93.156 0.779 -171.379
+       angles 0 97.998 0
+      }
+      Slot27 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_bShowDebugShapesInWorkbench 0
+         m_sObjectToSpawn "{3E8C8C9FADEBDE1A}Prefabs/Compositions/Misc/SubCompositions/Storage/Slotted/Storage_Supplies_Containers_USSR_03.et"
+        }
+       }
+       coords 133.079 1.328 -68.971
+       angles 0 106.919 0
+      }
+      Slot28 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_bShowDebugShapesInWorkbench 0
+         m_sObjectToSpawn "{605A7848CB4D361A}Prefabs/Compositions/Misc/SubCompositions/Fortifications/Sandbag_Bunker_Camouflaged_USSR_01.et"
+        }
+       }
+       coords 273.512 12.822 -18.44
+       angles 0 66.97 0
+      }
+     }
+    }
+   }
+  }
+ }
+}

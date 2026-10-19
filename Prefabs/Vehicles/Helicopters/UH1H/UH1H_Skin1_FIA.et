@@ -1,0 +1,13 @@
+Vehicle : "{274C79107826B280}Prefabs/Vehicles/Helicopters/UH1H/UH1H_base_FIA.et" {
+ ID "57DA6675519A417B"
+ components {
+  MeshObject "{51DAA09FEFBFC0E7}" {
+   Materials {
+    MaterialAssignClass "{6A42832950B4FF4F}" {
+     SourceMaterial "UH_1H_Body01_6224CA051369DE45"
+     AssignedMaterial "{AA0663FD261CD645}Assets/Vehicles/Helicopters/UH1H/Data/UH_1H_Skin1.emat"
+    }
+   }
+  }
+ }
+}
