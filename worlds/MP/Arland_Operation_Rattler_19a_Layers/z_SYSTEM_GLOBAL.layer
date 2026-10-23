@@ -1851,18 +1851,13 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
      }
      SCR_BaseGameMode GameModeRattler00 : "{ECEEDB2D3737204B}Prefabs/Systems/ScenarioFramework/GameModeSF.et" {
       components {
-       SCR_CommunicationSoundComponent "{5A96D5C2D1670EEF}" {
-        Filenames {
-         "{6F18248533DE2C10}Sounds/Structures/Military/Sirens/Structures_Siren.acp"
-        }
-       }
        DXTR_AIFlashlightControllerComponent "{6A9D6185BD8B3334}" {
         m_bDisableOnStart 1
         m_sTargetFactions "US"
        }
        DXTR_AutoRespawnComponent "{6A512B02FADC24C1}" {
         m_SpawnPointPrefab "{439B48ED0381E388}Prefabs/MP/Spawning/DXTR_SpawnPoint_US.et"
-        m_iSpawnPointTimeoutSeconds 30
+        m_iPositionTrackIntervalSeconds 30
        }
        DXTR_AutoRestartOnEmptyComponent "{6A6E435A26C5D33B}" {
         m_bEnableAutoRestart 1
@@ -1969,6 +1964,7 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
         m_sDefaultGroupPrefab "{8AB93294BC1B8AAF}Prefabs/Groups/BLUFOR/GreenBerets/DXTR_Group_US_SF_Rattler.et"
        }
        SCR_NametagConfigComponent "{571AA9E54FC9210D}" {
+        Enabled 0
         m_sConfigPath "{9516C74A27F2010F}Configs/NameTags/DXTR_NametagFriendlies.conf"
        }
        SCR_NightModeGameModeComponent "{5D50E84688D5A408}" {
@@ -1976,6 +1972,8 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
        }
        SCR_NotificationSenderComponent "{56FA84B04BE7D4C0}" {
         m_iKillFeedType DISABLED
+       }
+       SCR_NotificationsComponent "{6AA9608BECE95E16}" {
        }
        SCR_PlayerSpawnPointManagerComponent "{6915106394899261}" {
         m_bDeployableSpawnPointsEnabled 0
@@ -1989,6 +1987,15 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
          m_sForcedFaction "US"
          m_fDeployMenuOpenDelay 5
          m_bUseFadeEffect 1
+        }
+       }
+       SCR_SoundDataComponent "{6AA94E23A3529FB9}" {
+        Enabled 0
+        m_aAudioSourceConfiguration {
+         SCR_AudioSourceConfiguration "{6AA94E23B35298FE}" {
+          m_sSoundProject "{CEA788D79A641BBF}Sounds/UI/UI.acp"
+          m_sSoundEventName "SOUND_HUD_NOTIFICATION"
+         }
         }
        }
        SCR_SpawnHandlerComponent "{690E4DB5B234AD0F}" {
@@ -6488,6 +6495,7 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
            }
           }
           m_sObjectToSpawn "{677B515F119222C2}Prefabs/Characters/Factions/INDFOR/FIA/Character_FIA_SL.et"
+          m_sWPToSpawn "{FFB2813D2571B6B8}Prefabs/AI/Waypoints/AIWaypoint_AtEase.et"
          }
         }
         coords 0 0 0
