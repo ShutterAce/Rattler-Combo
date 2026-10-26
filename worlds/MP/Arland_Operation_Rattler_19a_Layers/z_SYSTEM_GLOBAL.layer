@@ -5734,9 +5734,6 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
               m_sTaskIconName "[EXFIL] DESIGNATED SITE: SIERRA"
               m_sTaskExecutionBriefing "GRID: 0128 0112. Proceed at team discretion."
               m_aActionsOnFinished {
-               SCR_ScenarioFrameworkActionEndMission "{688312EB6466DBED}" {
-                m_bOverrideGameOverType 1
-               }
                SCR_ScenarioFrameworkActionShowPopupNotification "{6AA650C7B2E87D4F}" {
                 m_sTitle "MONGOOSE 1 INBOUND PZ SIERRA"
                }
@@ -5798,9 +5795,6 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
               m_sTaskIconName "[EXFIL] DESIGNATED SITE: UNIFORM"
               m_sTaskExecutionBriefing "GRID: 0228 0069. Proceed at team discretion."
               m_aActionsOnFinished {
-               SCR_ScenarioFrameworkActionEndMission "{688312EB44518D94}" {
-                m_bOverrideGameOverType 1
-               }
                SCR_ScenarioFrameworkActionShowPopupNotification "{6AA650C7B2E87D4F}" {
                 m_sTitle "MONGOOSE 1 INBOUND PZ UNIFORM"
                }
@@ -5862,9 +5856,6 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
               m_sTaskIconName "[EXFIL] DESIGNATED SITE: ZULU"
               m_sTaskExecutionBriefing "GRID 0078 0227. Proceed at team discretion."
               m_aActionsOnFinished {
-               SCR_ScenarioFrameworkActionEndMission "{692F0D06CBBBCF71}" {
-                m_bOverrideGameOverType 1
-               }
                SCR_ScenarioFrameworkActionShowPopupNotification "{6AA650C7B2E87D4F}" {
                 m_sTitle "MONGOOSE 1 INBOUND PZ ZULU"
                }
@@ -5956,9 +5947,6 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
               m_sTaskIconName "[EXFIL] DESIGNATED SITE: WHISKEY"
               m_sTaskExecutionBriefing "GRID: 0338 0228. Proceed at team discretion."
               m_aActionsOnFinished {
-               SCR_ScenarioFrameworkActionEndMission "{688312EB44518D94}" {
-                m_bOverrideGameOverType 1
-               }
                SCR_ScenarioFrameworkActionShowPopupNotification "{6AA650C7B2E87D4F}" {
                 m_sTitle "MONGOOSE 1 INBOUND PZ WHISKEY"
                }
@@ -6033,9 +6021,6 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
               m_sTaskIconName "[EXFIL] DESIGNATED SITE: VICTOR"
               m_sTaskExecutionBriefing "GRID: 0370 0280. Proceed at team discretion."
               m_aActionsOnFinished {
-               SCR_ScenarioFrameworkActionEndMission "{688312EB44518D94}" {
-                m_bOverrideGameOverType 1
-               }
                SCR_ScenarioFrameworkActionShowPopupNotification "{6AA650C7B2E87D4F}" {
                 m_sTitle "MONGOOSE 1 INBOUND PZ VICTOR"
                }
@@ -6116,9 +6101,6 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
               m_sTaskIconName "[EXFIL] DESIGNATED SITE: XRAY"
               m_sTaskExecutionBriefing "GRID: 0128 0111. Proceed at team discretion."
               m_aActionsOnFinished {
-               SCR_ScenarioFrameworkActionEndMission "{688312EB44518D94}" {
-                m_bOverrideGameOverType 1
-               }
                SCR_ScenarioFrameworkActionShowPopupNotification "{6AA650C7B2E87D4F}" {
                 m_sTitle "MONGOOSE 1 INBOUND PZ XRAY"
                }
@@ -6226,9 +6208,6 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
               m_sTaskIconName "[EXFIL] DESIGNATED SITE: YANKEE"
               m_sTaskExecutionBriefing "GRID: 0204 0183. Proceed at team discretion."
               m_aActionsOnFinished {
-               SCR_ScenarioFrameworkActionEndMission "{688312EB44518D94}" {
-                m_bOverrideGameOverType 1
-               }
                SCR_ScenarioFrameworkActionShowPopupNotification "{6AA650C7B2E87D4F}" {
                 m_sTitle "MONGOOSE 1 INBOUND PZ YANKEE"
                }
@@ -6458,6 +6437,125 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
         }
        }
       }
+      EXFIL_4 {
+       components {
+        SCR_ScenarioFrameworkLayerBase "{5A2283EA2A0B4B14}" {
+         m_SpawnChildren RANDOM_ONE
+         m_eActivationType ON_TRIGGER_ACTIVATION
+         m_aActivationActions {
+          SCR_ScenarioFrameworkActionWaitAndExecute "{6AB50718A8B8E4C4}" {
+           m_iDelayInSeconds 3
+           m_iDelayInSecondsMax 8
+           m_aActions {
+            SCR_ScenarioFrameworkActionSpawnObjects "{6AB50718B60BCA88}" {
+             m_aNameOfObjectsToSpawnOnActivation {
+              "EastSide1"
+             }
+            }
+            SCR_ScenarioFrameworkActionDeleteEntity "{6AB528F296F91666}" {
+             m_Getter SCR_ScenarioFrameworkGetEntityByName "{6AB528F298C5124A}" {
+              m_sEntityName "EXFIL_1"
+             }
+            }
+            SCR_ScenarioFrameworkActionDeleteEntity "{6AB528F2CE930B12}" {
+             m_Getter SCR_ScenarioFrameworkGetEntityByName "{6AB528F2D55BB380}" {
+              m_sEntityName "EXFIL_2"
+             }
+            }
+           }
+          }
+         }
+         m_bExcludeFromDynamicDespawn 1
+        }
+       }
+       coords 0 0 0
+       {
+        $grp GenericEntity : "{246BEC080F393398}Prefabs/Systems/ScenarioFramework/Components/LayerTaskMove.et" {
+         BlackPond_L2 {
+          coords -326.202 -49.341 -296.153
+          {
+           GenericEntity IntelExtraction_1 : "{9C47DECB98FDA4DA}Prefabs/Systems/ScenarioFramework/Components/SlotExtraction.et" {
+            components {
+             SCR_ScenarioFrameworkSlotExtraction "{5A1EEEC837EEA27B}" {
+              m_sFactionKey "US"
+              m_bShowDebugShapesInWorkbench 0
+              m_bExcludeFromDynamicDespawn 1
+              m_aPlugins {
+               SCR_ScenarioFrameworkPluginTrigger "{5A6C6D099D49E4BA}" {
+                m_fAreaRadius 50
+                m_sActivatedByThisFaction "US"
+                m_fActivationCountdownTimer 60
+                m_bNotificationEnabled 1
+                m_sPlayerActivationNotificationTitle "Defend the LZ"
+               }
+              }
+              m_sID "HOTEL"
+              m_sOverrideObjectDisplayName "HOTEL"
+              m_sTaskTitle "[EXFIL] DESIGNATED SITE: HOTEL"
+              m_sTaskDescription "GRID: 018 019. Proceed immediately."
+              m_sTaskIconName "[EXFIL] DESIGNATED SITE: HOTEL"
+              m_sTaskExecutionBriefing "GRID: 018 019. Proceed immediately."
+              m_aActionsOnFinished {
+               SCR_ScenarioFrameworkActionShowPopupNotification "{6AB3797C9D085AA8}" {
+                m_sTitle "MONGOOSE 1 INBOUND PZ HOTEL"
+               }
+               SCR_ScenarioFrameworkActionWaitAndExecute "{6AB3797C99A494D6}" {
+                m_iDelayInSeconds 5
+                m_aActions {
+                 SCR_ScenarioFrameworkActionEndMission "{6AB37972E87E7519}" {
+                  m_bOverrideGameOverType 1
+                  m_eOverriddenGameOverType VICTORY
+                 }
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+         NorthArleville_L1 {
+          coords 684.941 -13.407 -222.614
+          {
+           GenericEntity IntelExtraction_2 : "{9C47DECB98FDA4DA}Prefabs/Systems/ScenarioFramework/Components/SlotExtraction.et" {
+            components {
+             SCR_ScenarioFrameworkSlotExtraction "{5A1EEEC837EEA27B}" {
+              m_sFactionKey "US"
+              m_bShowDebugShapesInWorkbench 0
+              m_aPlugins {
+               SCR_ScenarioFrameworkPluginTrigger "{5A6C6D099D49E4BA}" {
+                m_fAreaRadius 70
+                m_fActivationCountdownTimer 60
+                m_bNotificationEnabled 1
+                m_sPlayerActivationNotificationTitle "Defend the LZ"
+               }
+              }
+              m_sTaskTitle "[EXFIL] DESIGNATED SITE: HOTEL"
+              m_sTaskDescription "GRID: 028 019. Proceed immediately."
+              m_sTaskIconName "[EXFIL] DESIGNATED SITE: HOTEL"
+              m_sTaskExecutionBriefing "GRID: 028 019. Proceed immediately."
+              m_aActionsOnFinished {
+               SCR_ScenarioFrameworkActionShowPopupNotification "{6AB3797C9D085AA8}" {
+                m_sTitle "MONGOOSE 1 INBOUND PZ HOTEL"
+               }
+               SCR_ScenarioFrameworkActionWaitAndExecute "{6AB3797C99A494D6}" {
+                m_iDelayInSeconds 5
+                m_aActions {
+                 SCR_ScenarioFrameworkActionEndMission "{6AB37972E87E7519}" {
+                  m_bOverrideGameOverType 1
+                  m_eOverriddenGameOverType VICTORY
+                 }
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
      }
      GenericEntity IntelTask_1 : "{88821DCA414AF4C7}Prefabs/Systems/ScenarioFramework/Components/LayerTaskDeliver.et" {
       components {
@@ -6476,10 +6574,17 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
       coords 361.584 31.761 262.276
       {
        GenericEntity SlotDelivery1 : "{4C2EF5C1E53FE511}Prefabs/Systems/ScenarioFramework/Components/SlotDelivery.et" {
+        components {
+         SCR_ScenarioFrameworkSlotDelivery "{59F51EA7A10294D2}" {
+          Enabled 0
+         }
+        }
         coords 0 0 0
        }
        GenericEntity FIASlotAI_IntelOfficer1 : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
         components {
+         DXTR_SlotAI_LocalLightComponent "{6AB547D7BB8A8CA6}" {
+         }
          SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
           m_sFactionKey "FIA"
           m_iDynamicDespawnRange 300
@@ -6512,12 +6617,31 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
              m_sLayerTaskName "IntelTask_1"
             }
            }
+           SCR_ScenarioFrameworkActionWaitAndExecute "{6AB3796226ABA6E1}" {
+            m_iDelayInSeconds 2
+            m_aActions {
+             SCR_ScenarioFrameworkActionSpawnObjects "{6AB37962292683F7}" {
+              m_aNameOfObjectsToSpawnOnActivation {
+               "EXFIL_4"
+              }
+             }
+            }
+           }
           }
-          m_sTaskTitleUpdated1 "INTEL SECURED"
-          m_sTaskDescriptionUpdated1 "PENDING S-2 DEBRIEF AT EXFIL"
+          m_sTaskTitleUpdated1 "PRIORITY 2: INTEL SECURED"
+          m_sTaskDescriptionUpdated1 "PENDING S-2 DEBRIEF POST EXFIL"
          }
         }
         coords -0.491 0.49 -2.159
+       }
+       GenericEntity Lamp1 : "{AA01691FDC4E9167}Prefabs/Systems/ScenarioFramework/Components/Slot.et" {
+        components {
+         SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+          m_bShowDebugShapesInWorkbench 0
+          m_sObjectToSpawn "{2CB0AA2A87842C18}Prefabs/Props/Civilian/LampKerosene_01/LampKerosene_01_military_USSR.et"
+         }
+        }
+        coords 2.38 0.445 -0.961
        }
       }
      }
