@@ -4164,6 +4164,168 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
          }
         }
        }
+       Mortar1d {
+        components {
+         SCR_ScenarioFrameworkLayerBase "{5A2283EA2A0B4B14}" {
+          m_eActivationType ON_TRIGGER_ACTIVATION
+          m_aActivationActions {
+           SCR_ScenarioFrameworkActionWaitAndExecute "{6A4901B88DCCD42E}" {
+            m_iDelayInSeconds 1
+            m_iDelayInSecondsMax 10
+           }
+          }
+         }
+        }
+        coords -560.724 -10.61 78.193
+        angles 0 68.199 0
+        {
+         $grp GenericEntity : "{5F9FFF4BF027B3A3}Prefabs/Systems/ScenarioFramework/Components/Layer.et" {
+          Position4 {
+           coords -8.522 -0.235 -8.034
+           {
+            GenericEntity Gunner1d : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
+             components {
+              SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+               m_bShowDebugShapesInWorkbench 0
+               m_aActivationActions {
+                SCR_ScenarioFrameworkActionWaitAndExecute "{6A3D36ADBBE4051F}" {
+                 m_iDelayInSeconds 5
+                 m_iDelayInSecondsMax 30
+                }
+                SCR_ScenarioFrameworkActionIncrementCounter "{6A42355B1D8C405D}" {
+                 m_sCounterName "USSpawnCounter_1"
+                }
+                SCR_ScenarioFrameworkActionAI "{6A5C1D5887E43FC5}" {
+                 m_aAIActions {
+                  SCR_ScenarioFrameworkAIActionDisableLOD "{6A5C1D588365AE88}" {
+                  }
+                 }
+                }
+               }
+               m_sObjectToSpawn "{41EF7F291C7E2A6D}Prefabs/Characters/Factions/BLUFOR/US_Army/GreenBerets/DXTR_Character_US_SF_Artillery.et"
+               m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{6A3D3691C9521C4B}" {
+                m_aLayerName {
+                 "Mortar1Mount4"
+                 "FIA_GullBay_C"
+                }
+               }
+              }
+             }
+             coords -1.987 0.161 -3.182
+            }
+            $grp GenericEntity : "{AA01691FDC4E9167}Prefabs/Systems/ScenarioFramework/Components/Slot.et" {
+             Gun4 {
+              components {
+               SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+                m_sObjectToSpawn "{8094D99689ABE241}Prefabs/Weapons/Mortars/M252/Mortar_M252.et"
+               }
+              }
+              coords 0 0.177 0
+             }
+             Ammo4 {
+              components {
+               SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+                m_sObjectToSpawn "{E1FD1ACDA98123AE}Prefabs/Props/Military/Arsenal/AmmoBoxes/US/AmmoBoxArsenal_Mortar_US.et"
+               }
+              }
+              coords -3.3 0.222 1.881
+             }
+            }
+            GenericEntity Mortar1Mount4 : "{EBD91177954E8236}Prefabs/Systems/ScenarioFramework/Components/SlotWaypoint.et" {
+             components {
+              SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+               m_sID "Mortar1Mount"
+               m_sOverrideObjectDisplayName "Mortar1Mount"
+               m_Waypoint SCR_ScenarioFrameworkWaypointGetInNearest "{6A3E39C4A5B6768B}" {
+                m_fCompletionRadius 5
+                m_fPriorityLevel 2000
+               }
+              }
+             }
+             coords 0 0.102 0
+            }
+           }
+          }
+          Targets1d {
+           coords -163.536 21.252 1095.649
+           {
+            $grp GenericEntity : "{EBD91177954E8236}Prefabs/Systems/ScenarioFramework/Components/SlotWaypoint.et" {
+             FIA_GullBay_1 {
+              components {
+               SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+                m_bShowDebugShapesInWorkbench 0
+                m_bExcludeFromDynamicDespawn 1
+                m_Waypoint SCR_ScenarioFrameworkWaypointArtillerySupport "{6A3D368FD89BD175}" {
+                 m_fCompletionRadius 25
+                 m_iTargetShotCount 5
+                }
+               }
+              }
+              coords 46.927 -3.399 153.926
+             }
+             FIA_GullBay_2 {
+              components {
+               SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+                m_bShowDebugShapesInWorkbench 0
+                m_bExcludeFromDynamicDespawn 1
+                m_Waypoint SCR_ScenarioFrameworkWaypointArtillerySupport "{6A3D368FD89BD175}" {
+                 m_fCompletionRadius 25
+                 m_iTargetShotCount 5
+                }
+               }
+              }
+              coords 6.904 -0.039 112.467
+             }
+             FIA_GullBay_C {
+              components {
+               SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+                m_bShowDebugShapesInWorkbench 0
+                m_bExcludeFromDynamicDespawn 1
+                m_sID "FIA_Arleville_Cycle"
+                m_sOverrideObjectDisplayName "FIA_Arleville_Cycle"
+                m_Waypoint SCR_ScenarioFrameworkWaypointCycle "{6A3D369142AC662E}" {
+                 m_fPriorityLevel 2000
+                 m_iRerunCounter 2
+                }
+               }
+              }
+              coords -78.097 7.582 74.781
+             }
+             FIA_GullBay_3 {
+              components {
+               SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+                m_bShowDebugShapesInWorkbench 0
+                m_bExcludeFromDynamicDespawn 1
+                m_Waypoint SCR_ScenarioFrameworkWaypointArtillerySupport "{6A3D368FD89BD175}" {
+                 m_fCompletionRadius 25
+                 m_iTargetShotCount 5
+                }
+               }
+              }
+              coords -71.368 6.31 66.476
+              angles 0 -68.199 0
+             }
+             FIA_GullBay_4 {
+              components {
+               SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+                m_bShowDebugShapesInWorkbench 0
+                m_bExcludeFromDynamicDespawn 1
+                m_Waypoint SCR_ScenarioFrameworkWaypointArtillerySupport "{6A3D368FD89BD175}" {
+                 m_fCompletionRadius 30
+                 m_iTargetShotCount 10
+                 m_eAmmoType SMOKE
+                }
+               }
+              }
+              coords -10.277 3.475 36.195
+              angles 0 -68.199 0
+             }
+            }
+           }
+          }
+         }
+        }
+       }
       }
      }
     }

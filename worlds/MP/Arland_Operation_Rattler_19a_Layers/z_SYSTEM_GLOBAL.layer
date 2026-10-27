@@ -5746,6 +5746,12 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
                 }
                }
               }
+              m_aActionsOnCancelled {
+               SCR_ScenarioFrameworkActionShowPopupNotification "{6AB547D3A4945963}" {
+                m_sTitle "FLASH FLASH FLASH"
+                m_sText "PROCEED TO PZ HOTEL IMMEDIATELY"
+               }
+              }
              }
             }
            }
@@ -5807,6 +5813,12 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
                 }
                }
               }
+              m_aActionsOnCancelled {
+               SCR_ScenarioFrameworkActionShowPopupNotification "{6AB547D3A4945963}" {
+                m_sTitle "FLASH FLASH FLASH"
+                m_sText "PROCEED TO PZ HOTEL IMMEDIATELY"
+               }
+              }
              }
             }
            }
@@ -5866,6 +5878,12 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
                   m_bOverrideGameOverType 1
                  }
                 }
+               }
+              }
+              m_aActionsOnCancelled {
+               SCR_ScenarioFrameworkActionShowPopupNotification "{6AB547D3A4945963}" {
+                m_sTitle "FLASH FLASH FLASH"
+                m_sText "PROCEED TO PZ HOTEL IMMEDIATELY"
                }
               }
              }
@@ -5959,6 +5977,12 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
                 }
                }
               }
+              m_aActionsOnCancelled {
+               SCR_ScenarioFrameworkActionShowPopupNotification "{6AB547D3A4945963}" {
+                m_sTitle "FLASH FLASH FLASH"
+                m_sText "PROCEED TO PZ HOTEL IMMEDIATELY"
+               }
+              }
              }
             }
            }
@@ -6031,6 +6055,12 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
                   m_bOverrideGameOverType 1
                  }
                 }
+               }
+              }
+              m_aActionsOnCancelled {
+               SCR_ScenarioFrameworkActionShowPopupNotification "{6AB547D3A4945963}" {
+                m_sTitle "FLASH FLASH FLASH"
+                m_sText "PROCEED TO PZ HOTEL IMMEDIATELY"
                }
               }
              }
@@ -6111,6 +6141,12 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
                   m_bOverrideGameOverType 1
                  }
                 }
+               }
+              }
+              m_aActionsOnCancelled {
+               SCR_ScenarioFrameworkActionShowPopupNotification "{6AB547D3A4945963}" {
+                m_sTitle "FLASH FLASH FLASH"
+                m_sText "PROCEED TO PZ HOTEL IMMEDIATELY"
                }
               }
              }
@@ -6220,6 +6256,12 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
                 }
                }
               }
+              m_aActionsOnCancelled {
+               SCR_ScenarioFrameworkActionShowPopupNotification "{6AB547D3A4945963}" {
+                m_sTitle "FLASH FLASH FLASH"
+                m_sText "PROCEED TO PZ HOTEL IMMEDIATELY"
+               }
+              }
              }
             }
             coords 0 -0.001 0
@@ -6312,6 +6354,12 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
                }
                SCR_ScenarioFrameworkActionShowPopupNotification "{6AA650C7B2E87D4F}" {
                 m_sTitle "MONGOOSE 1 INBOUND PZ TANGO"
+               }
+              }
+              m_aActionsOnCancelled {
+               SCR_ScenarioFrameworkActionShowPopupNotification "{6AB547D3A4945963}" {
+                m_sTitle "FLASH FLASH FLASH"
+                m_sText "PROCEED TO PZ HOTEL IMMEDIATELY"
                }
               }
              }
@@ -6410,6 +6458,12 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
                 }
                }
               }
+              m_aActionsOnCancelled {
+               SCR_ScenarioFrameworkActionShowPopupNotification "{6AB547D3A4945963}" {
+                m_sTitle "FLASH FLASH FLASH"
+                m_sText "PROCEED TO PZ HOTEL IMMEDIATELY"
+               }
+              }
              }
             }
            }
@@ -6462,6 +6516,11 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
               m_sEntityName "EXFIL_2"
              }
             }
+            SCR_ScenarioFrameworkActionDeleteEntity "{6AB547DE78805DD7}" {
+             m_Getter SCR_ScenarioFrameworkGetEntityByName "{6AB547DE46003D88}" {
+              m_sEntityName "Kill_USSR1"
+             }
+            }
            }
           }
          }
@@ -6472,8 +6531,52 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
        {
         $grp GenericEntity : "{246BEC080F393398}Prefabs/Systems/ScenarioFramework/Components/LayerTaskMove.et" {
          BlackPond_L2 {
+          components {
+           SCR_ScenarioFrameworkLayerTaskMove "{5A2283E9F84958A1}" {
+            m_bCalculateProgressBarOnCompletedTasks 0
+            m_eTaskNotificationSettings 0
+           }
+          }
           coords -326.202 -49.341 -296.153
           {
+           GenericEntity ExfilMortar1 : "{032C15BBEBE9E1E9}Prefabs/Systems/ScenarioFramework/Components/SlotTrigger.et" {
+            components {
+             SCR_ScenarioFrameworkSlotTrigger "{6118D659EDB7084E}" {
+              m_bShowDebugShapesInWorkbench 0
+              m_aPlugins {
+               SCR_ScenarioFrameworkPluginTrigger "{6118D659EDB7085B}" {
+                m_fAreaRadius 200
+                m_eActivationPresence PLAYER
+                m_aEntityEnteredActions {
+                 SCR_ScenarioFrameworkActionSpawnObjects "{6AB547D8C745E8EB}" {
+                  m_aNameOfObjectsToSpawnOnActivation {
+                   "Mortar1d"
+                  }
+                 }
+                }
+               }
+              }
+             }
+            }
+            coords 60.212 -0.993 -2.707
+           }
+           GenericEntity USSlotAI1 : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
+            components {
+             SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+              m_eActivationType ON_TRIGGER_ACTIVATION
+              m_aActivationActions {
+               SCR_ScenarioFrameworkActionIncrementCounter "{6AB61BD9B865B218}" {
+                m_sCounterName "USSpawnCounter_1"
+               }
+              }
+              m_sObjectToSpawn "{BE4F0823CC2D52D6}Prefabs/Groups/BLUFOR/GreenBerets/Suppressed/DXTR_Group_US_GreenBeret_ReconTeam.et"
+              m_sID "USSlotAI1"
+              m_sOverrideObjectDisplayName "USSlotAI1"
+             }
+            }
+            coords -60.175 -2.016 -1.773
+            angles 0 78.571 0
+           }
            GenericEntity IntelExtraction_1 : "{9C47DECB98FDA4DA}Prefabs/Systems/ScenarioFramework/Components/SlotExtraction.et" {
             components {
              SCR_ScenarioFrameworkSlotExtraction "{5A1EEEC837EEA27B}" {
@@ -6486,7 +6589,14 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
                 m_sActivatedByThisFaction "US"
                 m_fActivationCountdownTimer 60
                 m_bNotificationEnabled 1
-                m_sPlayerActivationNotificationTitle "Defend the LZ"
+                m_sPlayerActivationNotificationTitle "DEFEND THE PZ"
+                m_aEntityEnteredActions {
+                 SCR_ScenarioFrameworkActionSpawnObjects "{6AB61BDE600FFCDA}" {
+                  m_aNameOfObjectsToSpawnOnActivation {
+                   "USSlotAI1"
+                  }
+                 }
+                }
                }
               }
               m_sID "HOTEL"
@@ -6515,8 +6625,31 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
           }
          }
          NorthArleville_L1 {
+          components {
+           SCR_ScenarioFrameworkLayerTaskMove "{5A2283E9F84958A1}" {
+            m_bCalculateProgressBarOnCompletedTasks 0
+            m_eTaskNotificationSettings 0
+           }
+          }
           coords 684.941 -13.407 -222.614
           {
+           GenericEntity USSlotAI2 : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
+            components {
+             SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+              m_eActivationType ON_TRIGGER_ACTIVATION
+              m_aActivationActions {
+               SCR_ScenarioFrameworkActionIncrementCounter "{6AB61BD9B865B218}" {
+                m_sCounterName "USSpawnCounter_1"
+               }
+              }
+              m_sObjectToSpawn "{BE4F0823CC2D52D6}Prefabs/Groups/BLUFOR/GreenBerets/Suppressed/DXTR_Group_US_GreenBeret_ReconTeam.et"
+              m_sID "USSlotAI2"
+              m_sOverrideObjectDisplayName "USSlotAI2"
+             }
+            }
+            coords 27.168 1.581 -31.17
+            angles 0 -49.467 0
+           }
            GenericEntity IntelExtraction_2 : "{9C47DECB98FDA4DA}Prefabs/Systems/ScenarioFramework/Components/SlotExtraction.et" {
             components {
              SCR_ScenarioFrameworkSlotExtraction "{5A1EEEC837EEA27B}" {
@@ -6527,7 +6660,14 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
                 m_fAreaRadius 70
                 m_fActivationCountdownTimer 60
                 m_bNotificationEnabled 1
-                m_sPlayerActivationNotificationTitle "Defend the LZ"
+                m_sPlayerActivationNotificationTitle "DEFEND THE PZ"
+                m_aEntityEnteredActions {
+                 SCR_ScenarioFrameworkActionSpawnObjects "{6AB61BD8AD4BB389}" {
+                  m_aNameOfObjectsToSpawnOnActivation {
+                   "USSlotAI2"
+                  }
+                 }
+                }
                }
               }
               m_sTaskTitle "[EXFIL] DESIGNATED SITE: HOTEL"
@@ -6550,6 +6690,7 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
               }
              }
             }
+            coords -9.195 0.618 7.353
            }
           }
          }
@@ -6566,6 +6707,7 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
         m_eTaskUIVisibility LIST_ONLY
         m_sTaskIconSet "{10C0A9A305E8B3A4}UI/Imagesets/Tasks/Task_Icons.imageset"
         m_sTaskIconName "Icon_M_Task_Intel"
+        m_bCalculateProgressBarOnCompletedTasks 0
         m_eTaskNotificationSettings 15
         m_iNumberOfRequieredTasksToFinish 1
         m_bIsOptional 1
@@ -6573,14 +6715,6 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
       }
       coords 361.584 31.761 262.276
       {
-       GenericEntity SlotDelivery1 : "{4C2EF5C1E53FE511}Prefabs/Systems/ScenarioFramework/Components/SlotDelivery.et" {
-        components {
-         SCR_ScenarioFrameworkSlotDelivery "{59F51EA7A10294D2}" {
-          Enabled 0
-         }
-        }
-        coords 0 0 0
-       }
        GenericEntity FIASlotAI_IntelOfficer1 : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
         components {
          DXTR_SlotAI_LocalLightComponent "{6AB547D7BB8A8CA6}" {
