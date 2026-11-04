@@ -79,7 +79,7 @@ SCR_AIGroup : "{EACD97CF4A702FAE}Prefabs/Groups/BLUFOR/Group_US_Base.et" {
   }
  }
  m_aUnitPrefabSlots {
-  "{6A6C52553F3019F6}Prefabs/Characters/Factions/BLUFOR/US_Army/GreenBerets/Suppressed/DXTR_Character_US_SF_S.et" "{070D11B7F37A0601}Prefabs/Characters/Factions/BLUFOR/US_Army/GreenBerets/Suppressed/DXTR_Character_US_SF_Sharpshooter_S.et" "{7D94DF4E1139929D}Prefabs/Characters/Factions/BLUFOR/US_Army/GreenBerets/Suppressed/DXTR_Character_US_SF_Sapper_S.et" "{20A56133277A27D2}Prefabs/Characters/Factions/BLUFOR/US_Army/GreenBerets/Suppressed/DXTR_Character_US_SF_RTO_S.et" "{61926EEB3A63C09A}Prefabs/Characters/Factions/BLUFOR/US_Army/GreenBerets/Suppressed/DXTR_Character_US_SF_Medic_S.et"
+  "{3C9641A77CB9445A}Prefabs/Characters/Factions/BLUFOR/US_Army/GreenBerets/Suppressed/DXTR_Character_US_SF_SL_S.et" "{6A6C52553F3019F6}Prefabs/Characters/Factions/BLUFOR/US_Army/GreenBerets/Suppressed/DXTR_Character_US_SF_S.et" "{070D11B7F37A0601}Prefabs/Characters/Factions/BLUFOR/US_Army/GreenBerets/Suppressed/DXTR_Character_US_SF_Sharpshooter_S.et" "{7D94DF4E1139929D}Prefabs/Characters/Factions/BLUFOR/US_Army/GreenBerets/Suppressed/DXTR_Character_US_SF_Sapper_S.et" "{20A56133277A27D2}Prefabs/Characters/Factions/BLUFOR/US_Army/GreenBerets/Suppressed/DXTR_Character_US_SF_RTO_S.et" "{61926EEB3A63C09A}Prefabs/Characters/Factions/BLUFOR/US_Army/GreenBerets/Suppressed/DXTR_Character_US_SF_Medic_S.et"
  }
  m_bSpawnImmediately 0
  m_iGroupRadioFrequency 38100

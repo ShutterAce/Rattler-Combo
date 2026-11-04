@@ -10,6 +10,7 @@ SCR_ChimeraCharacter : "{ADC2DE949F566202}Prefabs/Characters/Factions/BLUFOR/US_
      m_eAISkillDefault EXPERT
     }
    }
+   EnableAI 1
   }
   SCR_CharacterRankComponent "{528E6D4286AA2D8F}" {
    m_iRank SERGEANT

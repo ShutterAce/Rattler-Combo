@@ -568,6 +568,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           SlotWaypoint19 {
            components {
             SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+             m_bShowDebugShapesInWorkbench 0
              m_Waypoint SCR_ScenarioFrameworkWaypointCycle "{6A527094A440CA01}" {
               m_aLayersWithWaypointsToCycle {
                "FIA_WPS9"
@@ -579,6 +580,11 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
            coords 0 0 0
           }
           SlotWaypoint67 {
+           components {
+            SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+             m_bShowDebugShapesInWorkbench 0
+            }
+           }
            coords 75.697 -78.03 531.337
           }
           SlotWaypoint69 {
@@ -924,6 +930,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           SlotWaypoint261 {
            components {
             SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+             m_bShowDebugShapesInWorkbench 0
              m_bExcludeFromDynamicDespawn 1
              m_Waypoint SCR_ScenarioFrameworkWaypointCycle "{6A605087848EF0DF}" {
               m_aLayersWithWaypointsToCycle {
@@ -938,6 +945,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           SlotWaypoint262 {
            components {
             SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+             m_bShowDebugShapesInWorkbench 0
              m_bExcludeFromDynamicDespawn 1
              m_Waypoint SCR_ScenarioFrameworkWaypointPatrol "{6A60508783DA4AE0}" {
              }
@@ -948,6 +956,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           SlotWaypoint263 {
            components {
             SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+             m_bShowDebugShapesInWorkbench 0
              m_bExcludeFromDynamicDespawn 1
              m_Waypoint SCR_ScenarioFrameworkWaypointPatrol "{6A60508783DA4AE0}" {
              }
@@ -1285,6 +1294,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           SlotWaypoint152 {
            components {
             SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+             m_bShowDebugShapesInWorkbench 0
              m_bExcludeFromDynamicDespawn 1
              m_Waypoint SCR_ScenarioFrameworkWaypointCycle "{6A583ED96D8CB8BA}" {
               m_aLayersWithWaypointsToCycle {
@@ -1299,6 +1309,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           SlotWaypoint232 {
            components {
             SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+             m_bShowDebugShapesInWorkbench 0
              m_bExcludeFromDynamicDespawn 1
              m_Waypoint SCR_ScenarioFrameworkWaypointPatrol "{6A783ADE5AECCBC6}" {
              }
@@ -1309,6 +1320,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           SlotWaypoint233 {
            components {
             SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+             m_bShowDebugShapesInWorkbench 0
              m_bExcludeFromDynamicDespawn 1
              m_Waypoint SCR_ScenarioFrameworkWaypointPatrol "{6A783ADFA63D72A9}" {
              }
@@ -1319,6 +1331,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           SlotWaypoint264 {
            components {
             SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+             m_bShowDebugShapesInWorkbench 0
              m_bExcludeFromDynamicDespawn 1
              m_Waypoint SCR_ScenarioFrameworkWaypointGetInNearest "{6A6F1763BB44BF75}" {
               m_fCompletionRadius 10
@@ -2870,9 +2883,19 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
       }
       $grp GenericEntity : "{EBD91177954E8236}Prefabs/Systems/ScenarioFramework/Components/SlotWaypoint.et" {
        SlotWaypoint282 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_bShowDebugShapesInWorkbench 0
+         }
+        }
         coords -41.907 -2.286 -60.133
        }
        SlotWaypoint283 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_bShowDebugShapesInWorkbench 0
+         }
+        }
         coords 54.715 -11.359 23.706
        }
       }
@@ -4117,6 +4140,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           SlotWaypoint243 {
            components {
             SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+             m_bShowDebugShapesInWorkbench 0
              m_bExcludeFromDynamicDespawn 1
              m_Waypoint SCR_ScenarioFrameworkWaypointObservationPost "{6A5B093B3BD1DD66}" {
               m_sWaypointPrefab "{A88F0B6CF25BD1DE}Prefabs/AI/Waypoints/AIWaypoint_Scout.et"
@@ -4128,6 +4152,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           SlotWaypoint242 {
            components {
             SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+             m_bShowDebugShapesInWorkbench 0
              m_bExcludeFromDynamicDespawn 1
              m_Waypoint SCR_ScenarioFrameworkWaypointObservationPost "{6A5B093B3BD1DD66}" {
               m_sWaypointPrefab "{A88F0B6CF25BD1DE}Prefabs/AI/Waypoints/AIWaypoint_Scout.et"
@@ -4139,6 +4164,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           SlotWaypoint241 {
            components {
             SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+             m_bShowDebugShapesInWorkbench 0
              m_bExcludeFromDynamicDespawn 1
              m_Waypoint SCR_ScenarioFrameworkWaypointObservationPost "{6A5B093B3BD1DD66}" {
               m_sWaypointPrefab "{A88F0B6CF25BD1DE}Prefabs/AI/Waypoints/AIWaypoint_Scout.et"
@@ -4150,6 +4176,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           SlotWaypoint240 {
            components {
             SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+             m_bShowDebugShapesInWorkbench 0
              m_bExcludeFromDynamicDespawn 1
              m_Waypoint SCR_ScenarioFrameworkWaypointCycle "{6A5B093B33D3C42D}" {
               m_aLayersWithWaypointsToCycle {
@@ -5471,6 +5498,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
          GenericEntity SlotWaypoint33 : "{EBD91177954E8236}Prefabs/Systems/ScenarioFramework/Components/SlotWaypoint.et" {
           components {
            SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+            m_bShowDebugShapesInWorkbench 0
             m_bExcludeFromDynamicDespawn 1
             m_Waypoint SCR_ScenarioFrameworkWaypointGetInNearest "{6AAEEB51DCE97582}" {
             }
@@ -5587,6 +5615,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
          GenericEntity SlotWaypoint176 : "{EBD91177954E8236}Prefabs/Systems/ScenarioFramework/Components/SlotWaypoint.et" {
           components {
            SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+            m_bShowDebugShapesInWorkbench 0
             m_bExcludeFromDynamicDespawn 1
             m_Waypoint SCR_ScenarioFrameworkWaypointGetInNearest "{6AAEEB512F64521E}" {
             }
@@ -5920,6 +5949,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           SlotWaypoint244 {
            components {
             SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+             m_bShowDebugShapesInWorkbench 0
              m_Waypoint SCR_ScenarioFrameworkWaypointCycle "{6A5B093E8BEA555E}" {
              }
             }
@@ -5929,6 +5959,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           SlotWaypoint245 {
            components {
             SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+             m_bShowDebugShapesInWorkbench 0
              m_Waypoint SCR_ScenarioFrameworkWaypointPatrol "{6A5B093E93ECEE66}" {
              }
             }
@@ -5938,6 +5969,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           SlotWaypoint246 {
            components {
             SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+             m_bShowDebugShapesInWorkbench 0
              m_Waypoint SCR_ScenarioFrameworkWaypointPatrol "{6A5B093E93ECEE66}" {
              }
             }
@@ -5947,6 +5979,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           SlotWaypoint247 {
            components {
             SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+             m_bShowDebugShapesInWorkbench 0
              m_Waypoint SCR_ScenarioFrameworkWaypointPatrol "{6A5B093E93ECEE66}" {
              }
             }
@@ -5956,6 +5989,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           SlotWaypoint248 {
            components {
             SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+             m_bShowDebugShapesInWorkbench 0
              m_Waypoint SCR_ScenarioFrameworkWaypointPatrol "{6A5B093E93ECEE66}" {
              }
             }
@@ -5965,6 +5999,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           SlotWaypoint249 {
            components {
             SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+             m_bShowDebugShapesInWorkbench 0
              m_Waypoint SCR_ScenarioFrameworkWaypointPatrol "{6A5B093E93ECEE66}" {
              }
             }
@@ -5974,6 +6009,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           SlotWaypoint250 {
            components {
             SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+             m_bShowDebugShapesInWorkbench 0
              m_Waypoint SCR_ScenarioFrameworkWaypointPatrol "{6A5B093E93ECEE66}" {
              }
             }
@@ -5983,6 +6019,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           SlotWaypoint251 {
            components {
             SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+             m_bShowDebugShapesInWorkbench 0
              m_Waypoint SCR_ScenarioFrameworkWaypointPatrol "{6A5B093E93ECEE66}" {
              }
             }
@@ -6475,6 +6512,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
          SlotWaypointMed2 {
           components {
            SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+            m_bShowDebugShapesInWorkbench 0
             m_Waypoint SCR_ScenarioFrameworkWaypointForcedMove "{6A79364650A36833}" {
             }
            }
@@ -7067,6 +7105,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           SlotWaypoint18 {
            components {
             SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+             m_bShowDebugShapesInWorkbench 0
              m_Waypoint SCR_ScenarioFrameworkWaypointDefendLarge "{6A4433C3145507F1}" {
              }
             }
@@ -8008,6 +8047,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           SlotWaypointUSSRMed {
            components {
             SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+             m_bShowDebugShapesInWorkbench 0
              m_Waypoint SCR_ScenarioFrameworkWaypointForcedMove "{6A783ACCEFD7A4C6}" {
              }
             }
@@ -8018,6 +8058,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           SlotWaypointUSSRGetOut {
            components {
             SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+             m_bShowDebugShapesInWorkbench 0
              m_Waypoint SCR_ScenarioFrameworkWaypointGetOut "{6A783ACCDD161988}" {
              }
             }
@@ -8416,7 +8457,6 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
              }
              m_sObjectToSpawn "{0931E70E253F9606}Prefabs/Groups/OPFOR/DXTR_Group_USSR_SentryTeam.et"
              m_sID "USSRSlotAI3"
-             m_sOverrideObjectDisplayName "USSRSlotAI3"
              m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{687E3EE86C11A36F}" {
               m_aLayerName {
                "SlotWaypoint77"
@@ -9243,7 +9283,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
              m_sObjectToSpawn "{8E1B1AEBBB1AA155}Prefabs/Groups/OPFOR/Naval_Infantry/Group_USSR_LightFireTeam_NI.et"
             }
            }
-           coords 21.779 -0.001 -33.312
+           coords -35.639 2.672 -117.698
            angles 0 -88.977 0
           }
           USSRSlotAI_21 {
@@ -10819,6 +10859,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           SlotWaypoint289 {
            components {
             SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+             m_bShowDebugShapesInWorkbench 0
              m_bExcludeFromDynamicDespawn 1
              m_Waypoint SCR_ScenarioFrameworkWaypointCycle "{6A857926ECA27E82}" {
               m_aLayersWithWaypointsToCycle {
@@ -10832,6 +10873,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           SlotWaypoint290 {
            components {
             SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+             m_bShowDebugShapesInWorkbench 0
              m_bExcludeFromDynamicDespawn 1
              m_Waypoint SCR_ScenarioFrameworkWaypointPatrol "{6A857926CB3FD083}" {
              }
@@ -10842,6 +10884,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           SlotWaypoint291 {
            components {
             SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+             m_bShowDebugShapesInWorkbench 0
              m_bExcludeFromDynamicDespawn 1
              m_Waypoint SCR_ScenarioFrameworkWaypointPatrol "{6A857926CB3FD083}" {
              }
@@ -10852,6 +10895,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           SlotWaypoint292 {
            components {
             SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+             m_bShowDebugShapesInWorkbench 0
              m_bExcludeFromDynamicDespawn 1
              m_Waypoint SCR_ScenarioFrameworkWaypointPatrol "{6A857926CB3FD083}" {
              }
@@ -10862,6 +10906,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           SlotWaypoint293 {
            components {
             SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+             m_bShowDebugShapesInWorkbench 0
              m_bExcludeFromDynamicDespawn 1
              m_Waypoint SCR_ScenarioFrameworkWaypointPatrol "{6A857926CB3FD083}" {
              }
@@ -10872,6 +10917,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           SlotWaypoint294 {
            components {
             SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+             m_bShowDebugShapesInWorkbench 0
              m_bExcludeFromDynamicDespawn 1
              m_Waypoint SCR_ScenarioFrameworkWaypointPatrol "{6A857926CB3FD083}" {
              }
@@ -10882,6 +10928,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           SlotWaypoint295 {
            components {
             SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+             m_bShowDebugShapesInWorkbench 0
              m_bExcludeFromDynamicDespawn 1
              m_Waypoint SCR_ScenarioFrameworkWaypointPatrol "{6A857926CB3FD083}" {
              }
@@ -10892,6 +10939,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           SlotWaypoint296 {
            components {
             SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+             m_bShowDebugShapesInWorkbench 0
              m_bExcludeFromDynamicDespawn 1
              m_Waypoint SCR_ScenarioFrameworkWaypointPatrol "{6A857926CB3FD083}" {
              }
@@ -11101,6 +11149,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
       GenericEntity SlotWaypoint284 : "{EBD91177954E8236}Prefabs/Systems/ScenarioFramework/Components/SlotWaypoint.et" {
        components {
         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+         m_bShowDebugShapesInWorkbench 0
          m_Waypoint SCR_ScenarioFrameworkWaypointDefend "{6A970C599ACD305C}" {
           m_aDefendPresets {
            SCR_DefendWaypointPreset "{6A970C59EF857CDC}" {
@@ -12612,7 +12661,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
             }
            }
           }
-          coords -1315.099 -10.196 -1739.315
+          coords -1332.23 -10.186 -1731.066
          }
          GenericEntity Slot91 : "{AA01691FDC4E9167}Prefabs/Systems/ScenarioFramework/Components/Slot.et" {
           components {
@@ -12639,10 +12688,11 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
             m_bShowDebugShapesInWorkbench 0
             m_bExcludeFromDynamicDespawn 1
             m_Waypoint SCR_ScenarioFrameworkWaypointGetInNearest "{68D247D0C88DCC62}" {
+             m_fCompletionRadius 10
             }
            }
           }
-          coords -1322.731 -8.293 -1737.549
+          coords -1327.551 -10.524 -1741.706
          }
         }
        }
@@ -12821,11 +12871,6 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
         }
        }
        Sandbank_1 {
-        components {
-         SCR_ScenarioFrameworkLayerBase "{5A2283EA2A0B4B14}" {
-          m_bExcludeFromDynamicDespawn 1
-         }
-        }
         coords 1186.594 8.306 809.546
         {
          $grp GenericEntity : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
@@ -13169,6 +13214,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
            components {
             SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
              m_sFactionKey "Patriot"
+             m_iRandomPercent 50
              m_bShowDebugShapesInWorkbench 0
              m_aActivationActions {
               SCR_ScenarioFrameworkActionIncrementCounter "{6A277790F2EAFDF1}" {
@@ -13189,6 +13235,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           Slot39 {
            components {
             SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+             m_iRandomPercent 50
              m_bShowDebugShapesInWorkbench 0
              m_bDynamicDespawn 1
              m_iDynamicDespawnRange 500
@@ -13201,6 +13248,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           Slot81 {
            components {
             SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+             m_iRandomPercent 50
              m_bShowDebugShapesInWorkbench 0
              m_bDynamicDespawn 1
              m_iDynamicDespawnRange 500
@@ -13213,6 +13261,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           Slot83 {
            components {
             SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+             m_iRandomPercent 50
              m_bShowDebugShapesInWorkbench 0
              m_bDynamicDespawn 1
              m_iDynamicDespawnRange 500
@@ -14155,6 +14204,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
       GenericEntity NullWaypoint_1 : "{EBD91177954E8236}Prefabs/Systems/ScenarioFramework/Components/SlotWaypoint.et" {
        components {
         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+         m_bShowDebugShapesInWorkbench 0
          m_Waypoint SCR_ScenarioFrameworkWaypointPatrol "{6A945D401D6D600B}" {
          }
         }

@@ -4,6 +4,9 @@ SCR_ChimeraCharacter : "{5228D8F587B5EEDC}Prefabs/Characters/Factions/BLUFOR/US_
   CharacterWeaponManagerComponent "{5C9CA676383262FD}" {
    DefaultWeaponIndex 1
   }
+  ChimeraAIControlComponent "{520EA1D2DB109F34}" {
+   EnableAI 1
+  }
   SCR_CharacterRankComponent "{528E6D4286AA2D8F}" {
    m_iRank SERGEANT
   }

@@ -61,10 +61,12 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
            SpawnTeamUS1 {
             components {
              SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+              Enabled 0
+              m_sFactionKey "US"
               m_bShowDebugShapesInWorkbench 0
-              m_sObjectToSpawn "{8AB93294BC1B8AAF}Prefabs/Groups/BLUFOR/GreenBerets/DXTR_Group_US_SF_Rattler.et"
-              m_sID "Team Rattler"
-              m_sOverrideObjectDisplayName "Team Rattler"
+              m_sObjectToSpawn "{1F468430E5AB477E}Prefabs/Groups/BLUFOR/GreenBerets/Suppressed/Group_US_GreenBeret_ReconSquad.et"
+              m_sID "TeamRattler"
+              m_sOverrideObjectDisplayName "Rattler"
               m_eAIGroupFormation StaggeredColumn
               m_eAISkill EXPERT
              }
@@ -175,9 +177,12 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
            SpawnTeamUS6 {
             components {
              SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+              Enabled 0
+              m_sFactionKey "US"
               m_bShowDebugShapesInWorkbench 0
-              m_sObjectToSpawn "{8AB93294BC1B8AAF}Prefabs/Groups/BLUFOR/GreenBerets/DXTR_Group_US_SF_Rattler.et"
-              m_sID "Team Rattler"
+              m_sObjectToSpawn "{1F468430E5AB477E}Prefabs/Groups/BLUFOR/GreenBerets/Suppressed/Group_US_GreenBeret_ReconSquad.et"
+              m_sID "TeamRattler"
+              m_sOverrideObjectDisplayName "Rattler"
               m_eAIGroupFormation StaggeredColumn
               m_eAISkill EXPERT
              }
@@ -285,9 +290,12 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
            SpawnTeamUS7 {
             components {
              SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+              Enabled 0
+              m_sFactionKey "US"
               m_bShowDebugShapesInWorkbench 0
-              m_sObjectToSpawn "{8AB93294BC1B8AAF}Prefabs/Groups/BLUFOR/GreenBerets/DXTR_Group_US_SF_Rattler.et"
-              m_sID "Team Rattler"
+              m_sObjectToSpawn "{1F468430E5AB477E}Prefabs/Groups/BLUFOR/GreenBerets/Suppressed/Group_US_GreenBeret_ReconSquad.et"
+              m_sID "TeamRattler"
+              m_sOverrideObjectDisplayName "Rattler"
               m_eAIGroupFormation StaggeredColumn
               m_eAISkill EXPERT
              }
@@ -394,9 +402,12 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
            SpawnTeamUS11 {
             components {
              SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+              Enabled 0
+              m_sFactionKey "US"
               m_bShowDebugShapesInWorkbench 0
-              m_sObjectToSpawn "{8AB93294BC1B8AAF}Prefabs/Groups/BLUFOR/GreenBerets/DXTR_Group_US_SF_Rattler.et"
-              m_sID "Team Rattler"
+              m_sObjectToSpawn "{1F468430E5AB477E}Prefabs/Groups/BLUFOR/GreenBerets/Suppressed/Group_US_GreenBeret_ReconSquad.et"
+              m_sID "TeamRattler"
+              m_sOverrideObjectDisplayName "Rattler"
               m_eAIGroupFormation StaggeredColumn
               m_eAISkill EXPERT
              }
@@ -504,9 +515,12 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
            SpawnTeamUS13 {
             components {
              SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+              Enabled 0
+              m_sFactionKey "US"
               m_bShowDebugShapesInWorkbench 0
-              m_sObjectToSpawn "{8AB93294BC1B8AAF}Prefabs/Groups/BLUFOR/GreenBerets/DXTR_Group_US_SF_Rattler.et"
-              m_sID "Team Rattler"
+              m_sObjectToSpawn "{1F468430E5AB477E}Prefabs/Groups/BLUFOR/GreenBerets/Suppressed/Group_US_GreenBeret_ReconSquad.et"
+              m_sID "TeamRattler"
+              m_sOverrideObjectDisplayName "Rattler"
               m_eAIGroupFormation StaggeredColumn
               m_eAISkill EXPERT
              }
@@ -615,9 +629,12 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
            SpawnTeamUS14 {
             components {
              SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+              Enabled 0
+              m_sFactionKey "US"
               m_bShowDebugShapesInWorkbench 0
-              m_sObjectToSpawn "{8AB93294BC1B8AAF}Prefabs/Groups/BLUFOR/GreenBerets/DXTR_Group_US_SF_Rattler.et"
-              m_sID "Team Rattler"
+              m_sObjectToSpawn "{1F468430E5AB477E}Prefabs/Groups/BLUFOR/GreenBerets/Suppressed/Group_US_GreenBeret_ReconSquad.et"
+              m_sID "TeamRattler"
+              m_sOverrideObjectDisplayName "Rattler"
               m_eAIGroupFormation StaggeredColumn
               m_eAISkill EXPERT
              }
@@ -726,9 +743,12 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
            SpawnTeamUS3 {
             components {
              SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+              Enabled 0
+              m_sFactionKey "US"
               m_bShowDebugShapesInWorkbench 0
-              m_sObjectToSpawn "{8AB93294BC1B8AAF}Prefabs/Groups/BLUFOR/GreenBerets/DXTR_Group_US_SF_Rattler.et"
-              m_sID "Team Rattler"
+              m_sObjectToSpawn "{1F468430E5AB477E}Prefabs/Groups/BLUFOR/GreenBerets/Suppressed/Group_US_GreenBeret_ReconSquad.et"
+              m_sID "TeamRattler"
+              m_sOverrideObjectDisplayName "Rattler"
               m_eAIGroupFormation StaggeredColumn
               m_eAISkill EXPERT
              }
@@ -835,9 +855,12 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
            SpawnTeamUS4 {
             components {
              SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+              Enabled 0
+              m_sFactionKey "US"
               m_bShowDebugShapesInWorkbench 0
-              m_sObjectToSpawn "{8AB93294BC1B8AAF}Prefabs/Groups/BLUFOR/GreenBerets/DXTR_Group_US_SF_Rattler.et"
-              m_sID "Team Rattler"
+              m_sObjectToSpawn "{1F468430E5AB477E}Prefabs/Groups/BLUFOR/GreenBerets/Suppressed/Group_US_GreenBeret_ReconSquad.et"
+              m_sID "TeamRattler"
+              m_sOverrideObjectDisplayName "Rattler"
               m_eAIGroupFormation StaggeredColumn
               m_eAISkill EXPERT
              }
@@ -944,9 +967,12 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
            SpawnTeamUS5 {
             components {
              SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+              Enabled 0
+              m_sFactionKey "US"
               m_bShowDebugShapesInWorkbench 0
-              m_sObjectToSpawn "{8AB93294BC1B8AAF}Prefabs/Groups/BLUFOR/GreenBerets/DXTR_Group_US_SF_Rattler.et"
-              m_sID "Team Rattler"
+              m_sObjectToSpawn "{1F468430E5AB477E}Prefabs/Groups/BLUFOR/GreenBerets/Suppressed/Group_US_GreenBeret_ReconSquad.et"
+              m_sID "TeamRattler"
+              m_sOverrideObjectDisplayName "Rattler"
               m_eAIGroupFormation StaggeredColumn
               m_eAISkill EXPERT
              }
@@ -1054,9 +1080,12 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
            SpawnTeamUS12 {
             components {
              SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+              Enabled 0
+              m_sFactionKey "US"
               m_bShowDebugShapesInWorkbench 0
-              m_sObjectToSpawn "{8AB93294BC1B8AAF}Prefabs/Groups/BLUFOR/GreenBerets/DXTR_Group_US_SF_Rattler.et"
-              m_sID "Team Rattler"
+              m_sObjectToSpawn "{1F468430E5AB477E}Prefabs/Groups/BLUFOR/GreenBerets/Suppressed/Group_US_GreenBeret_ReconSquad.et"
+              m_sID "TeamRattler"
+              m_sOverrideObjectDisplayName "Rattler"
               m_eAIGroupFormation StaggeredColumn
               m_eAISkill EXPERT
              }
@@ -1163,9 +1192,12 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
            SpawnTeamUS9 {
             components {
              SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+              Enabled 0
+              m_sFactionKey "US"
               m_bShowDebugShapesInWorkbench 0
-              m_sObjectToSpawn "{8AB93294BC1B8AAF}Prefabs/Groups/BLUFOR/GreenBerets/DXTR_Group_US_SF_Rattler.et"
-              m_sID "Team Rattler"
+              m_sObjectToSpawn "{1F468430E5AB477E}Prefabs/Groups/BLUFOR/GreenBerets/Suppressed/Group_US_GreenBeret_ReconSquad.et"
+              m_sID "TeamRattler"
+              m_sOverrideObjectDisplayName "Rattler"
               m_eAIGroupFormation StaggeredColumn
               m_eAISkill EXPERT
              }
@@ -1272,9 +1304,12 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
            SpawnTeamUS8 {
             components {
              SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+              Enabled 0
+              m_sFactionKey "US"
               m_bShowDebugShapesInWorkbench 0
-              m_sObjectToSpawn "{8AB93294BC1B8AAF}Prefabs/Groups/BLUFOR/GreenBerets/DXTR_Group_US_SF_Rattler.et"
-              m_sID "Team Rattler"
+              m_sObjectToSpawn "{1F468430E5AB477E}Prefabs/Groups/BLUFOR/GreenBerets/Suppressed/Group_US_GreenBeret_ReconSquad.et"
+              m_sID "TeamRattler"
+              m_sOverrideObjectDisplayName "Rattler"
               m_eAIGroupFormation StaggeredColumn
               m_eAISkill EXPERT
              }
@@ -1381,9 +1416,12 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
            SpawnTeamUS10 {
             components {
              SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+              Enabled 0
+              m_sFactionKey "US"
               m_bShowDebugShapesInWorkbench 0
-              m_sObjectToSpawn "{8AB93294BC1B8AAF}Prefabs/Groups/BLUFOR/GreenBerets/DXTR_Group_US_SF_Rattler.et"
-              m_sID "Team Rattler"
+              m_sObjectToSpawn "{1F468430E5AB477E}Prefabs/Groups/BLUFOR/GreenBerets/Suppressed/Group_US_GreenBeret_ReconSquad.et"
+              m_sID "TeamRattler"
+              m_sOverrideObjectDisplayName "Rattler"
               m_eAIGroupFormation StaggeredColumn
               m_eAISkill EXPERT
              }
@@ -1489,9 +1527,12 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
            SpawnTeamUS2 {
             components {
              SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+              Enabled 0
+              m_sFactionKey "US"
               m_bShowDebugShapesInWorkbench 0
-              m_sObjectToSpawn "{8AB93294BC1B8AAF}Prefabs/Groups/BLUFOR/GreenBerets/DXTR_Group_US_SF_Rattler.et"
-              m_sID "Team Rattler"
+              m_sObjectToSpawn "{1F468430E5AB477E}Prefabs/Groups/BLUFOR/GreenBerets/Suppressed/Group_US_GreenBeret_ReconSquad.et"
+              m_sID "TeamRattler"
+              m_sOverrideObjectDisplayName "Rattler"
               m_eAIGroupFormation StaggeredColumn
               m_eAISkill EXPERT
              }
@@ -1896,6 +1937,7 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
        DXTR_HydrationConfigComponent "{6A6E435AD45E2636}" {
        }
        DXTR_SentryFlareLogicComponent "{6A9B285867BB3E3C}" {
+        m_fFlareHeight 60
         m_bDebugMode 0
        }
        GarbageSystemConfigComponent "{6A1F3DECA0F8E1B3}" {
@@ -1961,7 +2003,7 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
         }
        }
        SCR_GroupsManagerComponent "{5706EC99934496F5}" {
-        m_sDefaultGroupPrefab "{8AB93294BC1B8AAF}Prefabs/Groups/BLUFOR/GreenBerets/DXTR_Group_US_SF_Rattler.et"
+        m_sDefaultGroupPrefab "{1F468430E5AB477E}Prefabs/Groups/BLUFOR/GreenBerets/Suppressed/Group_US_GreenBeret_ReconSquad.et"
        }
        SCR_NametagConfigComponent "{571AA9E54FC9210D}" {
         Enabled 0
@@ -1978,6 +2020,10 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
        SCR_PlayerSpawnPointManagerComponent "{6915106394899261}" {
         m_bDeployableSpawnPointsEnabled 0
         m_eDeployableSpawnPointBudgetType NONE
+       }
+       SCR_RadialMenuItemsComponent "{5C92B03271ABD8AA}" {
+        m_MenuController SCR_RadialMenuController "{5C92B0326E1334FB}" {
+        }
        }
        SCR_RespawnBriefingComponent "{690B69AB9C4A018B}" {
         m_sJournalConfigPath "{E39E8AA78EF32C4D}Configs/Journal/Journal_Rattler_OpOrder.conf"
@@ -2174,6 +2220,7 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
            GenericEntity SlotWaypoint239 : "{EBD91177954E8236}Prefabs/Systems/ScenarioFramework/Components/SlotWaypoint.et" {
             components {
              SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+              m_bShowDebugShapesInWorkbench 0
               m_Waypoint SCR_ScenarioFrameworkWaypointFollow "{6A5844D6D554E43D}" {
                m_sEntityName "FIA Officer"
               }
@@ -6896,7 +6943,7 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
      }
     }
    }
-   l006_Random_Encounters {
+   l006_Triggered_Encounters {
     coords 0 0 0
     {
      $grp GenericEntity : "{5F9FFF4BF027B3A3}Prefabs/Systems/ScenarioFramework/Components/Layer.et" {
@@ -7210,6 +7257,92 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
           }
           coords -705.565 -63.466 -294.309
          }
+         USSRSlotAI152 {
+          components {
+           SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+            m_SpawnChildren RANDOM_BASED_ON_PLAYERS_COUNT
+            m_sFactionKey "USSR"
+            m_iRandomPercent 50
+            m_bShowDebugShapesInWorkbench 0
+            m_eActivationType ON_TRIGGER_ACTIVATION
+            m_aActivationActions {
+             SCR_ScenarioFrameworkActionIncrementCounter "{6A2777971C80A19C}" {
+              m_sCounterName "USSRSpawnCounter_1"
+             }
+            }
+            m_bDynamicDespawn 1
+            m_iDynamicDespawnRange 300
+            m_bRandomizePerFaction 1
+            m_eEntityCatalogType GROUP
+           }
+          }
+          coords -831.246 -36.416 733.463
+         }
+         USSRSlotAI153 {
+          components {
+           SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+            m_SpawnChildren RANDOM_BASED_ON_PLAYERS_COUNT
+            m_sFactionKey "USSR"
+            m_iRandomPercent 50
+            m_bShowDebugShapesInWorkbench 0
+            m_eActivationType ON_TRIGGER_ACTIVATION
+            m_aActivationActions {
+             SCR_ScenarioFrameworkActionIncrementCounter "{6A2777971C80A19C}" {
+              m_sCounterName "USSRSpawnCounter_1"
+             }
+            }
+            m_bDynamicDespawn 1
+            m_iDynamicDespawnRange 300
+            m_bRandomizePerFaction 1
+            m_eEntityCatalogType GROUP
+           }
+          }
+          coords -799.823 -31.893 740.683
+         }
+         USSRSlotAI154 {
+          components {
+           SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+            m_SpawnChildren RANDOM_BASED_ON_PLAYERS_COUNT
+            m_sFactionKey "USSR"
+            m_iRandomPercent 50
+            m_bShowDebugShapesInWorkbench 0
+            m_eActivationType ON_TRIGGER_ACTIVATION
+            m_aActivationActions {
+             SCR_ScenarioFrameworkActionIncrementCounter "{6A2777971C80A19C}" {
+              m_sCounterName "USSRSpawnCounter_1"
+             }
+            }
+            m_bDynamicDespawn 1
+            m_iDynamicDespawnRange 300
+            m_bRandomizePerFaction 1
+            m_eEntityCatalogType GROUP
+            m_sWPToSpawn "{B3E7B8DC2BAB8ACC}Prefabs/AI/Waypoints/AIWaypoint_SearchAndDestroy.et"
+           }
+          }
+          coords -1157.362 -35.949 735.436
+         }
+         USSRSlotAI155 {
+          components {
+           SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+            m_SpawnChildren RANDOM_BASED_ON_PLAYERS_COUNT
+            m_sFactionKey "USSR"
+            m_iRandomPercent 50
+            m_bShowDebugShapesInWorkbench 0
+            m_eActivationType ON_TRIGGER_ACTIVATION
+            m_aActivationActions {
+             SCR_ScenarioFrameworkActionIncrementCounter "{6A2777971C80A19C}" {
+              m_sCounterName "USSRSpawnCounter_1"
+             }
+            }
+            m_bDynamicDespawn 1
+            m_iDynamicDespawnRange 300
+            m_bRandomizePerFaction 1
+            m_eEntityCatalogType GROUP
+            m_sWPToSpawn "{B3E7B8DC2BAB8ACC}Prefabs/AI/Waypoints/AIWaypoint_SearchAndDestroy.et"
+           }
+          }
+          coords -1159.697 -37.228 643.798
+         }
         }
         $grp GenericEntity : "{D183AFE8DAF9793D}Prefabs/Systems/ScenarioFramework/Components/SlotPlayerTrigger.et" {
          USSRSpawnTrigger1 {
@@ -7250,12 +7383,50 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
           }
           coords -127.08 -63.988 -380.189
          }
+         USSRSpawnTrigger3 {
+          components {
+           SCR_ScenarioFrameworkSlotTrigger "{5A4B5098DE424991}" {
+            m_bShowDebugShapesInWorkbench 0
+            m_aPlugins {
+             SCR_ScenarioFrameworkPluginTrigger "{5AC53D73FCB1F805}" {
+              m_fAreaRadius 30
+              m_aEntityEnteredActions {
+               SCR_ScenarioFrameworkActionSpawnObjects "{6AC31B8553467602}" {
+                m_aNameOfObjectsToSpawnOnActivation {
+                 "USSRSlotAI152"
+                 "USSRSlotAI153"
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+          coords -816.253 -36.847 742.951
+         }
+         USSRSpawnTrigger4 {
+          components {
+           SCR_ScenarioFrameworkSlotTrigger "{5A4B5098DE424991}" {
+            m_bShowDebugShapesInWorkbench 0
+            m_aPlugins {
+             SCR_ScenarioFrameworkPluginTrigger "{5AC53D73FCB1F805}" {
+              m_fAreaRadius 150
+              m_aEntityEnteredActions {
+               SCR_ScenarioFrameworkActionSpawnObjects "{6AC31B84987DDB5E}" {
+                m_aNameOfObjectsToSpawnOnActivation {
+                 "USSRSlotAI154"
+                 "USSRSlotAI155"
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+          coords -1135.534 -19.459 648.334
+         }
         }
        }
-      }
-      US {
-      }
-      Unknown {
       }
      }
     }

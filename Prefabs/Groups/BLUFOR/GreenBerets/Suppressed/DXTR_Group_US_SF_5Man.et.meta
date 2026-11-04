@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{8F72D69E322F010A}Prefabs/Groups/BLUFOR/GreenBerets/Suppressed/DXTR_Group_US_SF_5Man.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}
