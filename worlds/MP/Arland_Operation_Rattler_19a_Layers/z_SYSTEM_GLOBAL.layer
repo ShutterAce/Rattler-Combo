@@ -61,7 +61,6 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
            SpawnTeamUS1 {
             components {
              SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
-              Enabled 0
               m_sFactionKey "US"
               m_bShowDebugShapesInWorkbench 0
               m_sObjectToSpawn "{1F468430E5AB477E}Prefabs/Groups/BLUFOR/GreenBerets/Suppressed/Group_US_GreenBeret_ReconSquad.et"
@@ -177,7 +176,6 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
            SpawnTeamUS6 {
             components {
              SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
-              Enabled 0
               m_sFactionKey "US"
               m_bShowDebugShapesInWorkbench 0
               m_sObjectToSpawn "{1F468430E5AB477E}Prefabs/Groups/BLUFOR/GreenBerets/Suppressed/Group_US_GreenBeret_ReconSquad.et"
@@ -290,7 +288,6 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
            SpawnTeamUS7 {
             components {
              SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
-              Enabled 0
               m_sFactionKey "US"
               m_bShowDebugShapesInWorkbench 0
               m_sObjectToSpawn "{1F468430E5AB477E}Prefabs/Groups/BLUFOR/GreenBerets/Suppressed/Group_US_GreenBeret_ReconSquad.et"
@@ -402,7 +399,6 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
            SpawnTeamUS11 {
             components {
              SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
-              Enabled 0
               m_sFactionKey "US"
               m_bShowDebugShapesInWorkbench 0
               m_sObjectToSpawn "{1F468430E5AB477E}Prefabs/Groups/BLUFOR/GreenBerets/Suppressed/Group_US_GreenBeret_ReconSquad.et"
@@ -515,7 +511,6 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
            SpawnTeamUS13 {
             components {
              SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
-              Enabled 0
               m_sFactionKey "US"
               m_bShowDebugShapesInWorkbench 0
               m_sObjectToSpawn "{1F468430E5AB477E}Prefabs/Groups/BLUFOR/GreenBerets/Suppressed/Group_US_GreenBeret_ReconSquad.et"
@@ -629,7 +624,6 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
            SpawnTeamUS14 {
             components {
              SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
-              Enabled 0
               m_sFactionKey "US"
               m_bShowDebugShapesInWorkbench 0
               m_sObjectToSpawn "{1F468430E5AB477E}Prefabs/Groups/BLUFOR/GreenBerets/Suppressed/Group_US_GreenBeret_ReconSquad.et"
@@ -743,7 +737,6 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
            SpawnTeamUS3 {
             components {
              SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
-              Enabled 0
               m_sFactionKey "US"
               m_bShowDebugShapesInWorkbench 0
               m_sObjectToSpawn "{1F468430E5AB477E}Prefabs/Groups/BLUFOR/GreenBerets/Suppressed/Group_US_GreenBeret_ReconSquad.et"
@@ -855,7 +848,6 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
            SpawnTeamUS4 {
             components {
              SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
-              Enabled 0
               m_sFactionKey "US"
               m_bShowDebugShapesInWorkbench 0
               m_sObjectToSpawn "{1F468430E5AB477E}Prefabs/Groups/BLUFOR/GreenBerets/Suppressed/Group_US_GreenBeret_ReconSquad.et"
@@ -967,7 +959,6 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
            SpawnTeamUS5 {
             components {
              SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
-              Enabled 0
               m_sFactionKey "US"
               m_bShowDebugShapesInWorkbench 0
               m_sObjectToSpawn "{1F468430E5AB477E}Prefabs/Groups/BLUFOR/GreenBerets/Suppressed/Group_US_GreenBeret_ReconSquad.et"
@@ -1080,7 +1071,6 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
            SpawnTeamUS12 {
             components {
              SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
-              Enabled 0
               m_sFactionKey "US"
               m_bShowDebugShapesInWorkbench 0
               m_sObjectToSpawn "{1F468430E5AB477E}Prefabs/Groups/BLUFOR/GreenBerets/Suppressed/Group_US_GreenBeret_ReconSquad.et"
@@ -1192,7 +1182,6 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
            SpawnTeamUS9 {
             components {
              SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
-              Enabled 0
               m_sFactionKey "US"
               m_bShowDebugShapesInWorkbench 0
               m_sObjectToSpawn "{1F468430E5AB477E}Prefabs/Groups/BLUFOR/GreenBerets/Suppressed/Group_US_GreenBeret_ReconSquad.et"
@@ -1304,7 +1293,6 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
            SpawnTeamUS8 {
             components {
              SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
-              Enabled 0
               m_sFactionKey "US"
               m_bShowDebugShapesInWorkbench 0
               m_sObjectToSpawn "{1F468430E5AB477E}Prefabs/Groups/BLUFOR/GreenBerets/Suppressed/Group_US_GreenBeret_ReconSquad.et"
@@ -1416,7 +1404,6 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
            SpawnTeamUS10 {
             components {
              SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
-              Enabled 0
               m_sFactionKey "US"
               m_bShowDebugShapesInWorkbench 0
               m_sObjectToSpawn "{1F468430E5AB477E}Prefabs/Groups/BLUFOR/GreenBerets/Suppressed/Group_US_GreenBeret_ReconSquad.et"
@@ -1527,7 +1514,6 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
            SpawnTeamUS2 {
             components {
              SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
-              Enabled 0
               m_sFactionKey "US"
               m_bShowDebugShapesInWorkbench 0
               m_sObjectToSpawn "{1F468430E5AB477E}Prefabs/Groups/BLUFOR/GreenBerets/Suppressed/Group_US_GreenBeret_ReconSquad.et"
