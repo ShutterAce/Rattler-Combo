@@ -1,7 +1,7 @@
 GameProject {
  ID "ArlandOperationRattler"
- GUID "6AA5716D8D015A94"
- TITLE "Operation Rattler Combo"
+ GUID "686F1CD01C02C6FD"
+ TITLE "Operation Rattler Mission Pack (1.9)"
  Dependencies {
   "58D0FB3206B6F859" "6A1CE4A787F29AB3"
  }
