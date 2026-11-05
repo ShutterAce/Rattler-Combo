@@ -72,7 +72,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
             }
            }
           }
-          coords 0 0 0
+          coords 0 -0 0
          }
          GenericEntity Slot99 : "{AA01691FDC4E9167}Prefabs/Systems/ScenarioFramework/Components/Slot.et" {
           components {
@@ -260,6 +260,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
             }
            }
           }
+          coords 0 -0 0
          }
          GenericEntity Slot87 : "{AA01691FDC4E9167}Prefabs/Systems/ScenarioFramework/Components/Slot.et" {
           components {
@@ -325,6 +326,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
             }
            }
           }
+          coords 0 0 0
          }
          GenericEntity Slot86 : "{AA01691FDC4E9167}Prefabs/Systems/ScenarioFramework/Components/Slot.et" {
           components {
@@ -395,6 +397,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
             }
            }
           }
+          coords 0 0.001 0
          }
          GenericEntity Slot88 : "{AA01691FDC4E9167}Prefabs/Systems/ScenarioFramework/Components/Slot.et" {
           components {
@@ -493,6 +496,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
             }
            }
           }
+          coords 0 0.001 0
          }
          GenericEntity Slot89 : "{AA01691FDC4E9167}Prefabs/Systems/ScenarioFramework/Components/Slot.et" {
           components {
@@ -666,7 +670,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
             }
            }
           }
-          coords 0 0 0
+          coords 0 -0.001 0
          }
          GenericEntity Slot31 : "{AA01691FDC4E9167}Prefabs/Systems/ScenarioFramework/Components/Slot.et" {
           components {
@@ -1833,6 +1837,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
        LayerTaskDestroy10 {
         components {
          SCR_ScenarioFrameworkLayerTaskDestroy "{5A6513F41BA457C8}" {
+          Enabled 0
           m_bDynamicDespawn 1
           m_iDynamicDespawnRange 300
           m_bCalculateProgressBarOnCompletedTasks 0

@@ -81,7 +81,6 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
        SlotAI95 {
         components {
          SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
-          m_SpawnChildren RANDOM_BASED_ON_PLAYERS_COUNT
           m_iRandomPercent 50
           m_iDynamicDespawnRange 400
           m_sObjectToSpawn "{254F12535581E4C2}Prefabs/Characters/Factions/INDFOR/FIA/Special Units/Character_FIA_AC_Partisan.et"
@@ -92,18 +91,16 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
        SlotAI100 {
         components {
          SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
-          m_SpawnChildren RANDOM_BASED_ON_PLAYERS_COUNT
           m_iRandomPercent 50
           m_iDynamicDespawnRange 400
           m_sObjectToSpawn "{273F0239FE94FDA5}Prefabs/Characters/Factions/INDFOR/FIA/Special Units/Character_FIA_AC_Partisan_Grenadier.et"
          }
         }
-        coords 27.79 8.354 39.051
+        coords 27.79 8.353 39.051
        }
        SlotAI103 {
         components {
          SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
-          m_SpawnChildren RANDOM_BASED_ON_PLAYERS_COUNT
           m_iRandomPercent 50
           m_iDynamicDespawnRange 400
           m_sObjectToSpawn "{244E2E8B42B42490}Prefabs/Characters/Factions/INDFOR/FIA/Special Units/Character_FIA_MG_Elite.et"
@@ -125,7 +122,6 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
        SlotAI106 {
         components {
          SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
-          m_SpawnChildren RANDOM_BASED_ON_PLAYERS_COUNT
           m_iRandomPercent 50
           m_iDynamicDespawnRange 400
           m_sObjectToSpawn "{273F0239FE94FDA5}Prefabs/Characters/Factions/INDFOR/FIA/Special Units/Character_FIA_AC_Partisan_Grenadier.et"
@@ -188,7 +184,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
          }
         }
        }
-       coords -53.205 -1.573 26.034
+       coords -53.205 -1.574 26.034
       }
       GenericEntity Slot80 : "{AA01691FDC4E9167}Prefabs/Systems/ScenarioFramework/Components/Slot.et" {
        components {
@@ -366,6 +362,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
        SlotAI10 {
         components {
          SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+          m_SpawnChildren RANDOM_BASED_ON_PLAYERS_COUNT
           m_sFactionKey "FIA"
           m_bShowDebugShapesInWorkbench 0
           m_aActivationActions {
@@ -378,8 +375,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           }
           m_bDynamicDespawn 1
           m_iDynamicDespawnRange 375
-          m_bRandomizePerFaction 1
-          m_eEntityCatalogType GROUP
+          m_sObjectToSpawn "{1BB20A4B3A53D0F5}Prefabs/Groups/INDFOR/Group_FIA_LightFireTeam.et"
           m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{6883128D78AD3CC9}" {
            m_aLayerName {
             "SlotWaypoint86"
@@ -388,12 +384,13 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           m_sWPToSpawn "{22A875E30470BD4F}Prefabs/AI/Waypoints/AIWaypoint_Patrol.et"
          }
         }
-        coords 626.866 30.261 -95.268
+        coords 626.866 30.26 -95.268
         angles 0 -167.882 0
        }
        SlotAI87 {
         components {
          SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+          m_SpawnChildren RANDOM_BASED_ON_PLAYERS_COUNT
           m_sFactionKey "FIA"
           m_bShowDebugShapesInWorkbench 0
           m_aActivationActions {
@@ -406,8 +403,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           }
           m_bDynamicDespawn 1
           m_iDynamicDespawnRange 375
-          m_bRandomizePerFaction 1
-          m_eEntityCatalogType GROUP
+          m_sObjectToSpawn "{1BB20A4B3A53D0F5}Prefabs/Groups/INDFOR/Group_FIA_LightFireTeam.et"
           m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{6883128D78AD3CC9}" {
            m_aLayerName {
             "SlotWaypoint86"
@@ -422,6 +418,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
        SlotAI88 {
         components {
          SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+          m_SpawnChildren RANDOM_BASED_ON_PLAYERS_COUNT
           m_sFactionKey "FIA"
           m_bShowDebugShapesInWorkbench 0
           m_aActivationActions {
@@ -434,8 +431,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           }
           m_bDynamicDespawn 1
           m_iDynamicDespawnRange 375
-          m_bRandomizePerFaction 1
-          m_eEntityCatalogType GROUP
+          m_sObjectToSpawn "{1BB20A4B3A53D0F5}Prefabs/Groups/INDFOR/Group_FIA_LightFireTeam.et"
           m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{6883128D78AD3CC9}" {
            m_aLayerName {
             "SlotWaypoint86"

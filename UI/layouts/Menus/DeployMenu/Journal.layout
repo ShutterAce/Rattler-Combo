@@ -5,6 +5,8 @@ FrameWidgetClass {
    {
     SizeLayoutWidgetClass "{6258E33DF99C5803}" {
      Prefab "{6258E33DF99C5803}"
+     WidthOverride 400
+     HeightOverride 400
      {
       OverlayWidgetClass "{6258E33DF99C5802}" {
        Prefab "{6258E33DF99C5802}"
