@@ -1,0 +1,59 @@
+$grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Components/Area.et" {
+ a0100_Airfield {
+  coords 2840.592 32.435 5212.026
+ }
+ a0200_PikPobedy {
+  coords 5060.874 698.457 6324.911
+ }
+ a0300_Udarnik {
+  coords 4523.922 39.858 3432.419
+ }
+ a0400_Ugoldar {
+  coords 6413.146 47.944 4111.955
+ }
+ a0500_Gorshkovo {
+  coords 8079.242 83.289 6768.303
+ }
+ a0600_HornHill {
+  coords 9931.741 87.566 9994.579
+ }
+ a0700_Kamensk {
+  coords 11682.938 45.573 10581.163
+ }
+ a0800_Komsomolsk {
+  coords 8594.72 41.784 9995.42
+ }
+ a0900_BareRidge {
+  coords 7591.871 334.143 7894.64
+ }
+ a1100_Mineraly {
+  coords 6043.571 49.435 7928.59
+ }
+ a1200_GreenHill {
+  coords 6552.414 493.231 6624.038
+ }
+ a1300_SosnovyMys {
+  coords 4385.648 114.627 7641.644
+ }
+ a1400_MeadowRidge {
+  coords 3129.917 265.306 6781.288
+ }
+ a1500_WestCape {
+  coords 2139.126 125.069 7355.964
+ }
+ a1600_KrasnyIsland {
+  coords 2175.765 9.115 939.339
+ }
+ a1700_SkalistyIsland {
+  coords 11121.302 35.529 1743.122
+ }
+ a1800_BelyIsland {
+  coords 9422.317 14.759 12425.157
+ }
+ a1900_SosnovoyIsland {
+  coords 5028.735 21.82 10155.05
+ }
+ a1000_Global {
+  coords 6440.52 452.329 6438.904
+ }
+}

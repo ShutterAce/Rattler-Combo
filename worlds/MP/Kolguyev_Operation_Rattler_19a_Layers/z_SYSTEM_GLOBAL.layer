@@ -1,0 +1,63 @@
+GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Components/Area.et" {
+ coords 6437.126 454.382 6453.37
+ {
+  $grp GenericEntity : "{5F9FFF4BF027B3A3}Prefabs/Systems/ScenarioFramework/Components/Layer.et" {
+   l001_Managers {
+    coords 0 0 0
+    {
+     SCR_AIWorld : "{672531FAC0834C06}Prefabs/AI/SCR_AIWorld_Cain.et" {
+      components {
+       NavmeshWorldComponent "{5584F30E67F617AD}" {
+        NavmeshSettings NavmeshWorld "{50FC63BEBE3973C5}" {
+         NavmeshFilesConfig BaseNavmeshFilesConfig "{60B8A297F9E52831}" {
+          NavmeshFile "{B51562AFF15F6CCB}worlds/MP/Navmeshes/CTI_Campaign_Cain.nmn"
+         }
+        }
+       }
+       NavmeshWorldComponent "{5584F30EEFEE1223}" {
+        NavmeshSettings ChimeraNavmeshWorld "{50FC63BEBE3973C5}" {
+         NavmeshFilesConfig BaseNavmeshFilesConfig "{60B8A297F3B4EE8A}" {
+          NavmeshFile "{7D656156ECDE1C1C}worlds/MP/Navmeshes/CTI_Campaign_Cain_vehicles.nmn"
+         }
+        }
+       }
+      }
+      coords -138.027 -23.282 -83.688
+     }
+     PerceptionManager PerceptionManager : "{028DAEAD63E056BE}Prefabs/World/Game/PerceptionManager.et" {
+      coords -139.268 -23.303 -83.481
+     }
+     SCR_FactionManager FactionManager_Editor1 : "{4A188E44289B9A50}Prefabs/MP/Managers/Factions/FactionManager_Editor.et" {
+      coords -135.724 -23.096 -81.299
+     }
+     RadioManagerEntity RadioManager : "{B8E09FAB91C4ECCD}Prefabs/Systems/Radio/RadioManager.et" {
+      coords -139.268 -23.381 -84.481
+     }
+     SCR_BaseGameMode GameModeSF : "{ECEEDB2D3737204B}Prefabs/Systems/ScenarioFramework/GameModeSF.et" {
+      coords -139.268 -24.027 -88.481
+     }
+     ScriptedChatEntity ScriptedChatEntity : "{F69BC912AC8236F9}Prefabs/MP/ScriptedChatEntity.et" {
+      coords -139.268 -23.223 -82.481
+     }
+     SCR_LoadoutManager : "{8650E199722679BF}Prefabs/MP/Managers/Loadouts/LoadoutManager_DXTR.et" {
+      coords -136.166 -23.253 -83.519
+     }
+    }
+   }
+   l002_Misc {
+    coords 0 0 0
+    {
+     GenericEntity aMapCenter : "{E537867C6E760514}Prefabs/Systems/ScenarioFramework/Components/SlotMarker.et" {
+      components {
+       SCR_ScenarioFrameworkSlotMarker "{5EA2BD9901E5E82E}" {
+        m_sOverrideObjectDisplayName "Map Center"
+        m_bCanBeGarbageCollected 0
+       }
+      }
+      coords 0 0 0
+     }
+    }
+   }
+  }
+ }
+}
