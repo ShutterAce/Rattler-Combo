@@ -29,11 +29,25 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
      }
      SCR_FactionManager FactionManager_Editor1 : "{4A188E44289B9A50}Prefabs/MP/Managers/Factions/FactionManager_Editor.et" {
       coords -135.724 -23.096 -81.299
+      Factions {
+       SCR_Faction "{56DEAC40D2DBC8B1}" {
+        m_bIsPlayable 1
+       }
+      }
      }
      RadioManagerEntity RadioManager : "{B8E09FAB91C4ECCD}Prefabs/Systems/Radio/RadioManager.et" {
       coords -139.268 -23.381 -84.481
      }
      SCR_BaseGameMode GameModeSF : "{ECEEDB2D3737204B}Prefabs/Systems/ScenarioFramework/GameModeSF.et" {
+      components {
+       DXTR_SentryFlareLogicComponent "{6ACF12648BCDD902}" {
+        m_sTargetFactions "USSR,US,FIA"
+        m_fFlareHeight 60
+       }
+       SCR_GameModeSFManager "{5A96783ABCA252AE}" {
+        m_bDynamicDespawn 1
+       }
+      }
       coords -139.268 -24.027 -88.481
      }
      ScriptedChatEntity ScriptedChatEntity : "{F69BC912AC8236F9}Prefabs/MP/ScriptedChatEntity.et" {
@@ -54,6 +68,14 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
         m_bCanBeGarbageCollected 0
        }
       }
+      coords 0 0 0
+     }
+    }
+   }
+   l003_Counters {
+    coords 0 0 0
+    {
+     SCR_ScenarioFrameworkLogicCounter SpawnCounterUSSR : "{6C1792C71DCAFD55}Prefabs/Systems/ScenarioFramework/Components/Logic/LogicCounter.et" {
       coords 0 0 0
      }
     }

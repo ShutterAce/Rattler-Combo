@@ -2,17 +2,6 @@ FrameWidgetClass {
  Name "ScenarioInfoElement"
  Color 0 0 0 1
  {
-  ImageWidgetClass BlackBackground {
-   Slot FrameWidgetSlot "{6A5F18910AC7B746}" {
-    Anchor 0 0 1 1
-    OffsetLeft 0
-    OffsetTop 0
-    OffsetRight 0
-    OffsetBottom 0
-   }
-   Color 0 0 0 1
-   "Blend Mode" Opaque
-  }
   ImageWidgetClass Image0 {
    Slot FrameWidgetSlot "{6A5F18910AC7B72F}" {
     Anchor 0 0 1 1
@@ -54,7 +43,7 @@ FrameWidgetClass {
           Padding 0 0 0 8
           SizeMode Fill
          }
-         Text "Welcome to Arland Lieutenant"
+         Text "Good hunting Lieutenant!"
          "Font Size" 36
          "Min Font Size" 30
          "Horizontal Alignment" Right
