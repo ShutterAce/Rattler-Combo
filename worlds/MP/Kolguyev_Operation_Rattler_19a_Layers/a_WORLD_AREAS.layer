@@ -301,7 +301,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
             m_aActionsOnDestroy {
              SCR_ScenarioFrameworkActionSpawnObjects "{6ACF12601993DA5E}" {
               m_aNameOfObjectsToSpawnOnActivation {
-               "USSRSlotAI_1605_QRF1"
+               "USSRSlotAI_1605_QRF_01"
               }
              }
             }
@@ -333,7 +333,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
             m_aActionsOnDestroy {
              SCR_ScenarioFrameworkActionSpawnObjects "{6ACF12601993DA5E}" {
               m_aNameOfObjectsToSpawnOnActivation {
-               "USSRSlotAI_1605_QRF2"
+               "USSRSlotAI_1605_QRF_02"
               }
              }
             }
@@ -365,7 +365,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
             m_aActionsOnDestroy {
              SCR_ScenarioFrameworkActionSpawnObjects "{6ACF12601993DA5E}" {
               m_aNameOfObjectsToSpawnOnActivation {
-               "USSRSlotAI_1605_QRF3"
+               "USSRSlotAI_1605_QRF_03"
               }
              }
             }
@@ -413,17 +413,6 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           }
           m_bDynamicDespawn 1
           m_iDynamicDespawnRange 300
-          m_aPlugins {
-           SCR_ScenarioFrameworkPluginOnDestroyEvent "{6ACF126013CC42C6}" {
-            m_aActionsOnDestroy {
-             SCR_ScenarioFrameworkActionSpawnObjects "{6ACF12601993DA5E}" {
-              m_aNameOfObjectsToSpawnOnActivation {
-               "USSRSlotAI_1805_QRF01"
-              }
-             }
-            }
-           }
-          }
           m_sObjectToSpawn "{0931E70E253F9606}Prefabs/Groups/OPFOR/DXTR_Group_USSR_SentryTeam.et"
          }
         }
@@ -585,7 +574,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
             m_aActionsOnDestroy {
              SCR_ScenarioFrameworkActionSpawnObjects "{6ACF12601993DA5E}" {
               m_aNameOfObjectsToSpawnOnActivation {
-               "USSRSlotAI_1705_QRF6"
+               "USSRSlotAI_1705_QRF_06"
               }
              }
             }
@@ -612,17 +601,6 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           }
           m_bDynamicDespawn 1
           m_iDynamicDespawnRange 300
-          m_aPlugins {
-           SCR_ScenarioFrameworkPluginOnDestroyEvent "{6ACF12059281DE35}" {
-            m_aActionsOnDestroy {
-             SCR_ScenarioFrameworkActionSpawnObjects "{6ACF12601993DA5E}" {
-              m_aNameOfObjectsToSpawnOnActivation {
-               "USSRSlotAI_1605_QRF2"
-              }
-             }
-            }
-           }
-          }
           m_sObjectToSpawn "{0931E70E253F9606}Prefabs/Groups/OPFOR/DXTR_Group_USSR_SentryTeam.et"
          }
         }
@@ -644,17 +622,6 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           }
           m_bDynamicDespawn 1
           m_iDynamicDespawnRange 300
-          m_aPlugins {
-           SCR_ScenarioFrameworkPluginOnDestroyEvent "{6ACF126013CC42C6}" {
-            m_aActionsOnDestroy {
-             SCR_ScenarioFrameworkActionSpawnObjects "{6ACF12601993DA5E}" {
-              m_aNameOfObjectsToSpawnOnActivation {
-               "USSRSlotAI_1605_QRF3"
-              }
-             }
-            }
-           }
-          }
           m_sObjectToSpawn "{0931E70E253F9606}Prefabs/Groups/OPFOR/DXTR_Group_USSR_SentryTeam.et"
          }
         }
@@ -681,7 +648,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
             m_aActionsOnDestroy {
              SCR_ScenarioFrameworkActionSpawnObjects "{6ACF120AFF3FE796}" {
               m_aNameOfObjectsToSpawnOnActivation {
-               "USSRSlotAI_1705_QRF1"
+               "USSRSlotAI_1705_QRF_01"
               }
              }
             }
@@ -755,7 +722,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
             m_aActionsOnDestroy {
              SCR_ScenarioFrameworkActionSpawnObjects "{6ACF12601993DA5E}" {
               m_aNameOfObjectsToSpawnOnActivation {
-               "USSRSlotAI_1605_QRF1"
+               "USSRSlotAI_1705_QRF_03"
               }
              }
             }
@@ -787,7 +754,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
             m_aActionsOnDestroy {
              SCR_ScenarioFrameworkActionSpawnObjects "{6ACF12601993DA5E}" {
               m_aNameOfObjectsToSpawnOnActivation {
-               "USSRSlotAI_1705_QRF2"
+               "USSRSlotAI_1705_QRF_02"
               }
              }
             }
@@ -861,7 +828,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
             m_aActionsOnDestroy {
              SCR_ScenarioFrameworkActionSpawnObjects "{6ACF12601993DA5E}" {
               m_aNameOfObjectsToSpawnOnActivation {
-               "USSRSlotAI_1705_QRF4"
+               "USSRSlotAI_1705_QRF_04"
               }
              }
             }
@@ -893,7 +860,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
             m_aActionsOnDestroy {
              SCR_ScenarioFrameworkActionSpawnObjects "{6ACF120C90950094}" {
               m_aNameOfObjectsToSpawnOnActivation {
-               "USSRSlotAI_1705_QRF5"
+               "USSRSlotAI_1705_QRF_05"
               }
              }
             }
@@ -948,17 +915,6 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           m_aActivationActions {
            SCR_ScenarioFrameworkActionIncrementCounter "{6ACF1200EEEABD3C}" {
             m_sCounterName "SpawnCounterUSSR"
-           }
-          }
-          m_aPlugins {
-           SCR_ScenarioFrameworkPluginOnDestroyEvent "{6ACF120BCFCB9F52}" {
-            m_aActionsOnDestroy {
-             SCR_ScenarioFrameworkActionSpawnObjects "{6ACF120BD7D989AE}" {
-              m_aNameOfObjectsToSpawnOnActivation {
-               "USSRSlotAI_1705_QRF3"
-              }
-             }
-            }
            }
           }
           m_sObjectToSpawn "{1A5F0D93609DA5DA}Prefabs/Groups/OPFOR/Group_USSR_ManeuverGroup.et"
@@ -1034,6 +990,17 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
          SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
           m_sFactionKey "USSR"
           m_iDynamicDespawnRange 300
+          m_aPlugins {
+           SCR_ScenarioFrameworkPluginOnDestroyEvent "{6ACF12286DD13D0A}" {
+            m_aActionsOnDestroy {
+             SCR_ScenarioFrameworkActionSpawnObjects "{6ACF1228757772BC}" {
+              m_aNameOfObjectsToSpawnOnActivation {
+               "USSRSlot_1703_07"
+              }
+             }
+            }
+           }
+          }
           m_sObjectToSpawn "{DF5CCB7C0FF049F4}Prefabs/Vehicles/Helicopters/Mi8MT/Mi8MT_unarmed_transport.et"
          }
         }
@@ -1084,6 +1051,29 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
         coords -1086.399 -7.095 58.664
         angles 0 -128.768 0
        }
+       USSRSlot_1703_07 {
+        components {
+         SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+          m_sFactionKey "USSR"
+          m_eActivationType ON_TRIGGER_ACTIVATION
+          m_iDynamicDespawnRange 300
+          m_aPlugins {
+           SCR_ScenarioFrameworkPluginOnDestroyEvent "{6ACF122F17A7A613}" {
+            m_aActionsOnDestroy {
+             SCR_ScenarioFrameworkActionSpawnObjects "{6ACF122F75A1A430}" {
+              m_aNameOfObjectsToSpawnOnActivation {
+               "USSRSlot_1703_07"
+              }
+             }
+            }
+           }
+          }
+          m_sObjectToSpawn "{DF5CCB7C0FF049F4}Prefabs/Vehicles/Helicopters/Mi8MT/Mi8MT_unarmed_transport.et"
+         }
+        }
+        coords 15.857 0.099 -12.975
+        angles 4.15 -110.165 -1.023
+       }
       }
      }
     }
@@ -1126,7 +1116,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
             m_aActionsOnDestroy {
              SCR_ScenarioFrameworkActionSpawnObjects "{6ACF12601993DA5E}" {
               m_aNameOfObjectsToSpawnOnActivation {
-               "USSRSlotAI_1805_QRF01"
+               "USSRSlotAI_1805_QRF_01"
               }
              }
             }
@@ -1240,7 +1230,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
             m_aActionsOnDestroy {
              SCR_ScenarioFrameworkActionSpawnObjects "{6ACF12601993DA5E}" {
               m_aNameOfObjectsToSpawnOnActivation {
-               "USSRSlotAI_1905_QRF1"
+               "USSRSlotAI_1905_QRF_01"
               }
              }
             }
