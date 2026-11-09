@@ -10,7 +10,7 @@ FrameWidgetClass {
     OffsetRight 0
     OffsetBottom 0
    }
-   Texture "{6E59CFC369F79254}UI/DXTR_Images/Background4kSandBeachSunrise.edds"
+   Color 0 0 0 1
    "Blend Mode" Opaque
   }
   OverlayWidgetClass ScenarioInfo {
@@ -43,48 +43,14 @@ FrameWidgetClass {
           Padding 0 0 0 8
           SizeMode Fill
          }
-         Text "Good hunting Lieutenant!"
-         "Font Size" 36
+         Text "Mission Loading"
+         "Font Size" 48
          "Min Font Size" 30
          "Horizontal Alignment" Right
          "Vertical Alignment" Center
          FontProperties FontProperties "{64EAF077189F48C1}" {
-          Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+          Font "{D3E75BCBECEB273E}UI/Fonts/NotoSans/NotoSans-Enhanced-Regular-JP-KOR-SC-LAT.fnt"
           ShadowSize 10
-         }
-        }
-        RichTextWidgetClass m_wScenarioLine2 {
-         Slot LayoutSlot "{6A5F18910AC7B781}" {
-          VerticalAlign 1
-          Padding 0 0 0 8
-         }
-         Opacity 0.9
-         Text "Local elements report INFIL site secure"
-         "Font Size" 26
-         "Min Font Size" 24
-         "Horizontal Alignment" Right
-         "Vertical Alignment" Center
-         FontProperties FontProperties "{64EAF07703121718}" {
-          Font "{3E7733BAC8C831F6}UI/Fonts/RobotoCondensed/RobotoCondensed_Regular.fnt"
-          ShadowSize 10
-          ShadowOffset 2 2
-         }
-        }
-        RichTextWidgetClass m_wScenarioLine3 {
-         Slot LayoutSlot "{6A5F18910AC7B460}" {
-          VerticalAlign 1
-          Padding 0 4 0 4
-         }
-         Color 0.8796 0.8796 0.8796 1
-         Text "Godspeed"
-         "Font Size" 20
-         "Min Font Size" 18
-         "Horizontal Alignment" Right
-         "Vertical Alignment" Center
-         FontProperties FontProperties "{64EAF077E48957BC}" {
-          Font "{3E7733BAC8C831F6}UI/Fonts/RobotoCondensed/RobotoCondensed_Regular.fnt"
-          ShadowSize 10
-          ShadowOffset 2 2
          }
         }
        }

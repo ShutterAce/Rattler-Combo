@@ -80,6 +80,54 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
      }
     }
    }
+   l004_Spawns {
+    components {
+     SCR_ScenarioFrameworkLayerBase "{5A2283EA2A0B4B14}" {
+      m_SpawnChildren RANDOM_ONE
+      m_sFactionKey "US"
+     }
+    }
+    coords 0 0 0
+    {
+     $grp SCR_SpawnPoint : "{439B48ED0381E388}Prefabs/MP/Spawning/DXTR_SpawnPoint_US.et" {
+      {
+       components {
+        SCR_MapDescriptorComponent "{54C659A97C47BDE2}" {
+         DisplayName "ALPHA"
+        }
+       }
+       coords 5289.874 -442.113 -3971.152
+       m_Info SCR_UIInfo "{56B4CC4ECACA2C37}" {
+        Name "ALPHA"
+       }
+      }
+      {
+       components {
+        SCR_MapDescriptorComponent "{54C659A97C47BDE2}" {
+         DisplayName "DAVID"
+        }
+       }
+       coords 4681.872 -452.136 -5335.054
+       m_Info SCR_UIInfo "{56B4CC4ECACA2C37}" {
+        Name "DAVID"
+       }
+       m_bSpawnPointEnabled 0
+      }
+      {
+       components {
+        SCR_MapDescriptorComponent "{54C659A97C47BDE2}" {
+         DisplayName "IDA"
+        }
+       }
+       coords 3636.179 -452.546 -4451.499
+       m_Info SCR_UIInfo "{56B4CC4ECACA2C37}" {
+        Name "IDA"
+       }
+       m_bSpawnPointEnabled 0
+      }
+     }
+    }
+   }
   }
  }
 }

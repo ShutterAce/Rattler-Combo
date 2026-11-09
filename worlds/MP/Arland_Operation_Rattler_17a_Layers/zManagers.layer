@@ -137,8 +137,6 @@ SCR_BaseGameMode GameModeRattler00 : "{ECEEDB2D3737204B}Prefabs/Systems/Scenario
  components {
   DXTR_AutoRestartOnEmptyComponent "{6A9E58507019237A}" {
   }
-  DXTR_HydrationConfigComponent "{6A9E58506A98027F}" {
-  }
   SCR_AdditionalGameModeSettingsComponent "{6170E11C3C452ACC}" {
    m_eNametagRelationFilters 22
   }

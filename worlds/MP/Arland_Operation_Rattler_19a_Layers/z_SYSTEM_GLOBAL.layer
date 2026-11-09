@@ -1920,8 +1920,6 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
        DXTR_GroupIdentityComponent "{6A5C725BB006094E}" {
         m_sCustomGroupName "Rattler"
        }
-       DXTR_HydrationConfigComponent "{6A6E435AD45E2636}" {
-       }
        DXTR_SentryFlareLogicComponent "{6A9B285867BB3E3C}" {
         m_fFlareHeight 60
         m_bDebugMode 0
