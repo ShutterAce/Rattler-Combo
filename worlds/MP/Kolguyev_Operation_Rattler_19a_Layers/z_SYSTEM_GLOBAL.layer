@@ -24,9 +24,6 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
       }
       coords -138.027 -23.282 -83.688
      }
-     PerceptionManager PerceptionManager : "{028DAEAD63E056BE}Prefabs/World/Game/PerceptionManager.et" {
-      coords -139.268 -23.303 -83.481
-     }
      SCR_FactionManager FactionManager_Editor1 : "{4A188E44289B9A50}Prefabs/MP/Managers/Factions/FactionManager_Editor.et" {
       coords -135.724 -23.096 -81.299
       Factions {
@@ -40,12 +37,21 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
      }
      SCR_BaseGameMode GameModeSF : "{ECEEDB2D3737204B}Prefabs/Systems/ScenarioFramework/GameModeSF.et" {
       components {
+       DXTR_AutoRespawnComponent "{6AD31453220C8A96}" {
+       }
+       DXTR_DressCodeCheckComponent "{6AD31453E0103D0A}" {
+        m_bRequireShirt 1
+        m_iGracePeriodSeconds 60
+        m_iCheckIntervalSeconds 10
+       }
        DXTR_SentryFlareLogicComponent "{6ACF12648BCDD902}" {
         m_sTargetFactions "USSR,US,FIA"
         m_fFlareHeight 60
        }
        SCR_GameModeSFManager "{5A96783ABCA252AE}" {
         m_bDynamicDespawn 1
+       }
+       SCR_RespawnSystemComponent "{56B2B4793051E7C9}" {
        }
       }
       coords -139.268 -24.027 -88.481
@@ -111,7 +117,6 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
        m_Info SCR_UIInfo "{56B4CC4ECACA2C37}" {
         Name "DAVID"
        }
-       m_bSpawnPointEnabled 0
       }
       {
        components {
@@ -123,7 +128,6 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
        m_Info SCR_UIInfo "{56B4CC4ECACA2C37}" {
         Name "IDA"
        }
-       m_bSpawnPointEnabled 0
       }
      }
     }

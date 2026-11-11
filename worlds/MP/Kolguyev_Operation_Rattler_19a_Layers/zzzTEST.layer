@@ -1,0 +1,90 @@
+GenericEntity a9001 : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Components/Area.et" {
+ components {
+  SCR_ScenarioFrameworkArea "{59E8CDC50969206E}" {
+   Enabled 0
+   m_bDynamicDespawn 1
+  }
+ }
+ coords 11404.182 28.165 2301.36
+ {
+  GenericEntity l9001_Patrol_V01_Slots2 : "{5F9FFF4BF027B3A3}Prefabs/Systems/ScenarioFramework/Components/Layer.et" {
+   coords 0 0 0
+   {
+    $grp GenericEntity : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
+     USSRSlotAI_9001_1 {
+      components {
+       DXTR_SentryFlareLogicComponent "{6AD23994524ED570}" {
+        m_sTargetFactions "US,FIA"
+        m_fFlareHeight 60
+       }
+       SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+        m_sFactionKey "USSR"
+        m_bShowDebugShapesInWorkbench 0
+        m_aActivationActions {
+         SCR_ScenarioFrameworkActionAI "{6AD2399497C85997}" {
+          m_aAIActions {
+           SCR_ScenarioFrameworkAIActionDisableLOD "{6AD239949399AE9D}" {
+           }
+          }
+         }
+        }
+        m_bDynamicDespawn 1
+        m_sObjectToSpawn "{DCB41B3746FDD1BE}Prefabs/Characters/Factions/OPFOR/USSR_Army/Character_USSR_Rifleman.et"
+        m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{6AD2399E8DDD3342}" {
+        }
+        m_sWPToSpawn ""
+       }
+      }
+      coords -10.474 -0.695 13.192
+     }
+     USSRSlotAI_9001_2 {
+      components {
+       DXTR_SentryFlareLogicComponent "{6AD23994524ED570}" {
+        m_sTargetFactions "US,FIA"
+        m_fFlareHeight 60
+       }
+       SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+        m_sFactionKey "USSR"
+        m_bShowDebugShapesInWorkbench 0
+        m_aActivationActions {
+         SCR_ScenarioFrameworkActionAI "{6AD2399497C85997}" {
+          m_aAIActions {
+           SCR_ScenarioFrameworkAIActionDisableLOD "{6AD239949399AE9D}" {
+           }
+          }
+         }
+        }
+        m_bDynamicDespawn 1
+        m_sObjectToSpawn "{DCB41B3746FDD1BE}Prefabs/Characters/Factions/OPFOR/USSR_Army/Character_USSR_Rifleman.et"
+        m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{6AD2399E8DDD3342}" {
+        }
+        m_sWPToSpawn ""
+       }
+      }
+      coords -12.632 -1.003 18.054
+     }
+    }
+    GenericEntity USSRSlot_9001_1 : "{AA01691FDC4E9167}Prefabs/Systems/ScenarioFramework/Components/Slot.et" {
+     components {
+      SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+       m_sFactionKey "USSR"
+       m_bShowDebugShapesInWorkbench 0
+       m_aActivationActions {
+        SCR_ScenarioFrameworkActionSetFuelConsumption "{6AD23997AA873980}" {
+         m_fFuelConsumption 0
+         m_fFuelConsumptionIdle 0
+        }
+       }
+       m_bDynamicDespawn 1
+       m_sObjectToSpawn "{0B4DEA8078B78A9B}Prefabs/Vehicles/Wheeled/UAZ469/UAZ469_PKM.et"
+       m_sID "USSRSlot_9001_1"
+       m_sOverrideObjectDisplayName "USSRSlot_9001_1"
+      }
+     }
+     coords -6.998 -0.565 10.247
+     angles 2.174 140.138 -2.977
+    }
+   }
+  }
+ }
+}
