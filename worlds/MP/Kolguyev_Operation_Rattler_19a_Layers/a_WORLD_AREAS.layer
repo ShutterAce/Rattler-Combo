@@ -1859,6 +1859,594 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
   }
  }
  a1000_Global {
+  components {
+   SCR_ScenarioFrameworkArea "{59E8CDC50969206E}" {
+    m_bExcludeFromDynamicDespawn 1
+   }
+  }
   coords 6440.52 452.329 6438.904
+  {
+   $grp GenericEntity : "{5F9FFF4BF027B3A3}Prefabs/Systems/ScenarioFramework/Components/Layer.et" {
+    l1002_WPS_V01 {
+     coords 0 0 0
+     {
+      $grp GenericEntity : "{EBD91177954E8236}Prefabs/Systems/ScenarioFramework/Components/SlotWaypoint.et" {
+       l1002_WP01_Cycle_V01 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_Waypoint SCR_ScenarioFrameworkWaypointCycle "{6AD734E5C4485B48}" {
+           m_aLayersWithWaypointsToCycle {
+            "l1002_WPS_V01"
+           }
+           m_bUseRandomOrder 1
+          }
+         }
+        }
+        coords 0 0 0
+       }
+       l1002_WP01_Move_V01 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_Waypoint SCR_ScenarioFrameworkWaypointMove "{6AD734E5D0E162AC}" {
+           m_fCompletionRadius 10
+          }
+         }
+        }
+        coords 5531.321 -444.719 4099.577
+       }
+       l1002_WP01_Move_V02 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_Waypoint SCR_ScenarioFrameworkWaypointMove "{6AD734E5D0E162AC}" {
+           m_fCompletionRadius 10
+          }
+         }
+        }
+        coords 4021.857 -450.392 3135.806
+       }
+       l1002_WP01_Move_V03 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_Waypoint SCR_ScenarioFrameworkWaypointMove "{6AD734E5D0E162AC}" {
+           m_fCompletionRadius 10
+          }
+         }
+        }
+        coords 4335.213 -339.204 3951.67
+       }
+       l1002_WP01_Move_V04 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_Waypoint SCR_ScenarioFrameworkWaypointMove "{6AD734E5D0E162AC}" {
+           m_fCompletionRadius 10
+          }
+         }
+        }
+        coords 3484.276 -445.298 2534.949
+       }
+       l1002_WP01_Move_V05 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_Waypoint SCR_ScenarioFrameworkWaypointMove "{6AD734E5D0E162AC}" {
+           m_fCompletionRadius 10
+          }
+         }
+        }
+        coords 3667.815 -323.433 3715.245
+       }
+       l1002_WP01_Move_V06 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_Waypoint SCR_ScenarioFrameworkWaypointMove "{6AD734E5D0E162AC}" {
+           m_fCompletionRadius 10
+          }
+         }
+        }
+        coords 3104.608 -322.834 3658.286
+       }
+       l1002_WP01_Move_V07 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_Waypoint SCR_ScenarioFrameworkWaypointMove "{6AD734E5D0E162AC}" {
+           m_fCompletionRadius 10
+          }
+         }
+        }
+        coords 2862.407 -349.237 3481.109
+       }
+       l1002_WP01_Move_V08 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_Waypoint SCR_ScenarioFrameworkWaypointMove "{6AD734E5D0E162AC}" {
+           m_fCompletionRadius 10
+          }
+         }
+        }
+        coords 3097.312 -439.857 2121.606
+       }
+       l1002_WP01_Move_V09 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_Waypoint SCR_ScenarioFrameworkWaypointMove "{6AD734E5D0E162AC}" {
+           m_fCompletionRadius 10
+          }
+         }
+        }
+        coords 2530.497 -350.666 2249.265
+       }
+       l1002_WP01_Move_V10 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_Waypoint SCR_ScenarioFrameworkWaypointMove "{6AD734E5D0E162AC}" {
+           m_fCompletionRadius 10
+          }
+         }
+        }
+        coords 2117.671 -354.298 2985.458
+       }
+       l1002_WP01_Move_V11 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_Waypoint SCR_ScenarioFrameworkWaypointMove "{6AD734E5D0E162AC}" {
+           m_fCompletionRadius 10
+          }
+         }
+        }
+        coords 2373.708 -440.225 1214.55
+       }
+       l1002_WP01_Move_V12 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_Waypoint SCR_ScenarioFrameworkWaypointMove "{6AD734E5D0E162AC}" {
+           m_fCompletionRadius 10
+          }
+         }
+        }
+        coords 2101.693 -422.423 738.235
+       }
+       l1002_WP01_Move_V13 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_Waypoint SCR_ScenarioFrameworkWaypointMove "{6AD734E5D0E162AC}" {
+           m_fCompletionRadius 10
+          }
+         }
+        }
+        coords 1215.351 -252.419 481.697
+       }
+       l1002_WP01_Move_V14 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_Waypoint SCR_ScenarioFrameworkWaypointMove "{6AD734E5D0E162AC}" {
+           m_fCompletionRadius 10
+          }
+         }
+        }
+        coords 1827.696 -421.91 -182.058
+       }
+       l1002_WP01_Move_V15 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_Waypoint SCR_ScenarioFrameworkWaypointMove "{6AD734E5D0E162AC}" {
+           m_fCompletionRadius 10
+          }
+         }
+        }
+        coords 1358.867 -140.243 1632.67
+       }
+       l1002_WP01_Move_V16 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_Waypoint SCR_ScenarioFrameworkWaypointMove "{6AD734E5D0E162AC}" {
+           m_fCompletionRadius 10
+          }
+         }
+        }
+        coords -97.196 -446.984 2017.723
+       }
+       l1002_WP01_Move_V17 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_Waypoint SCR_ScenarioFrameworkWaypointMove "{6AD734E5D0E162AC}" {
+           m_fCompletionRadius 10
+          }
+         }
+        }
+        coords -981.005 -444.199 1684.341
+       }
+       l1002_WP01_Move_V18 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_Waypoint SCR_ScenarioFrameworkWaypointMove "{6AD734E5D0E162AC}" {
+           m_fCompletionRadius 10
+          }
+         }
+        }
+        coords 426.915 -13.923 293.217
+       }
+       l1002_WP01_Move_V19 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_Waypoint SCR_ScenarioFrameworkWaypointMove "{6AD734E5D0E162AC}" {
+           m_fCompletionRadius 10
+          }
+         }
+        }
+        coords 1185.372 -424.392 -1250.386
+       }
+       l1002_WP01_Move_V20 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_Waypoint SCR_ScenarioFrameworkWaypointMove "{6AD734E5D0E162AC}" {
+           m_fCompletionRadius 10
+          }
+         }
+        }
+        coords 654.687 -433.204 -2129.868
+       }
+       l1002_WP01_Move_V21 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_Waypoint SCR_ScenarioFrameworkWaypointMove "{6AD734E5D0E162AC}" {
+           m_fCompletionRadius 10
+          }
+         }
+        }
+        coords -250.073 -440.548 -3164.786
+       }
+       l1002_WP01_Move_V22 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_Waypoint SCR_ScenarioFrameworkWaypointMove "{6AD734E5D0E162AC}" {
+           m_fCompletionRadius 10
+          }
+         }
+        }
+        coords -1865.385 -187.337 686.294
+       }
+       l1002_WP01_Move_V23 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_Waypoint SCR_ScenarioFrameworkWaypointMove "{6AD734E5D0E162AC}" {
+           m_fCompletionRadius 10
+          }
+         }
+        }
+        coords -2657.438 -450.173 1517.143
+       }
+       l1002_WP01_Move_V24 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_Waypoint SCR_ScenarioFrameworkWaypointMove "{6AD734E5D0E162AC}" {
+           m_fCompletionRadius 10
+          }
+         }
+        }
+        coords -2643.09 -253.102 904.935
+       }
+       l1002_WP01_Move_V25 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_Waypoint SCR_ScenarioFrameworkWaypointMove "{6AD734E5D0E162AC}" {
+           m_fCompletionRadius 10
+          }
+         }
+        }
+        coords -4250.843 -326.091 909.712
+       }
+       l1002_WP01_Move_V26 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_Waypoint SCR_ScenarioFrameworkWaypointMove "{6AD734E5D0E162AC}" {
+           m_fCompletionRadius 10
+          }
+         }
+        }
+        coords -3090.596 -179.952 162.969
+       }
+       l1002_WP01_Move_V27 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_Waypoint SCR_ScenarioFrameworkWaypointMove "{6AD734E5D0E162AC}" {
+           m_fCompletionRadius 10
+          }
+         }
+        }
+        coords -3807.257 -428.062 -732.67
+       }
+       l1002_WP01_Move_V28 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_Waypoint SCR_ScenarioFrameworkWaypointMove "{6AD734E5D0E162AC}" {
+           m_fCompletionRadius 10
+          }
+         }
+        }
+        coords -3333.688 -425.423 -1566.762
+       }
+       l1002_WP01_Move_V29 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_Waypoint SCR_ScenarioFrameworkWaypointMove "{6AD734E5D0E162AC}" {
+           m_fCompletionRadius 10
+          }
+         }
+        }
+        coords -1276.893 -42.11 -1096.305
+       }
+       l1002_WP01_Move_V30 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_Waypoint SCR_ScenarioFrameworkWaypointMove "{6AD734E5D0E162AC}" {
+           m_fCompletionRadius 10
+          }
+         }
+        }
+        coords -1929.595 -412.11 -2965.177
+       }
+      }
+     }
+    }
+    l1004_WPS_P01 {
+     coords 0 0 0
+     {
+      GenericEntity l1002_WP01_Cycle_P01 : "{EBD91177954E8236}Prefabs/Systems/ScenarioFramework/Components/SlotWaypoint.et" {
+       coords 0 0 0
+      }
+     }
+    }
+    l1001_Vehicles {
+     coords 0 0 0
+     {
+      $grp GenericEntity : "{5F9FFF4BF027B3A3}Prefabs/Systems/ScenarioFramework/Components/Layer.et" {
+       l1001_Patrol_V01 {
+        coords -3554.729 -428.111 -1402.269
+        {
+         GenericEntity USSRSlotAI_1001_01 : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
+          components {
+           SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+            m_aActivationActions {
+             SCR_ScenarioFrameworkActionWaitAndExecute "{6AD734E8BCA9C0B4}" {
+              m_iDelayInSeconds 2
+              m_iDelayInSecondsMax 4
+             }
+            }
+            m_sObjectToSpawn "{CB58D90EA14430AD}Prefabs/Groups/OPFOR/Group_USSR_SentryTeam.et"
+            m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{6AD734EB36BEE031}" {
+             m_aLayerName {
+              "l1001_WP01_V01"
+              "l1002_WP01_Cycle_V01"
+             }
+            }
+           }
+          }
+          coords -3.011 0 -1.49
+         }
+         GenericEntity USSRSlot_1001_01 : "{AA01691FDC4E9167}Prefabs/Systems/ScenarioFramework/Components/Slot.et" {
+          components {
+           SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+            m_aActivationActions {
+             SCR_ScenarioFrameworkActionSetFuelConsumption "{6AD734E88A8133E0}" {
+              m_fFuelConsumption 0
+              m_fFuelConsumptionIdle 0
+             }
+            }
+            m_sObjectToSpawn "{0B4DEA8078B78A9B}Prefabs/Vehicles/Wheeled/UAZ469/UAZ469_PKM.et"
+           }
+          }
+         }
+         GenericEntity l1001_WP01_V01 : "{EBD91177954E8236}Prefabs/Systems/ScenarioFramework/Components/SlotWaypoint.et" {
+          components {
+           SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+            m_Waypoint SCR_ScenarioFrameworkWaypointGetInNearest "{6AD734E9FE0A9606}" {
+            }
+           }
+          }
+          coords 0 0 0
+         }
+        }
+       }
+       l1001_Patrol_V02 {
+        coords -126.04 -446.544 1994.404
+        {
+         GenericEntity USSRSlotAI_1001_02 : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
+          components {
+           SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+            m_aActivationActions {
+             SCR_ScenarioFrameworkActionWaitAndExecute "{6AD734E8BCA9C0B4}" {
+              m_iDelayInSeconds 2
+              m_iDelayInSecondsMax 4
+             }
+            }
+            m_sObjectToSpawn "{CB58D90EA14430AD}Prefabs/Groups/OPFOR/Group_USSR_SentryTeam.et"
+            m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{6AD734EB36BEE031}" {
+             m_aLayerName {
+              "l1001_WP01_V02"
+              "l1002_WP01_Cycle_V01"
+             }
+            }
+           }
+          }
+          coords -3.011 -0.049 -1.49
+         }
+         GenericEntity USSRSlot_1001_02 : "{AA01691FDC4E9167}Prefabs/Systems/ScenarioFramework/Components/Slot.et" {
+          components {
+           SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+            m_aActivationActions {
+             SCR_ScenarioFrameworkActionSetFuelConsumption "{6AD734E88A8133E0}" {
+              m_fFuelConsumption 0
+              m_fFuelConsumptionIdle 0
+             }
+            }
+            m_sObjectToSpawn "{0B4DEA8078B78A9B}Prefabs/Vehicles/Wheeled/UAZ469/UAZ469_PKM.et"
+           }
+          }
+          coords 0 -0 0
+         }
+         GenericEntity l1001_WP01_V02 : "{EBD91177954E8236}Prefabs/Systems/ScenarioFramework/Components/SlotWaypoint.et" {
+          components {
+           SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+            m_Waypoint SCR_ScenarioFrameworkWaypointGetInNearest "{6AD734E9FE0A9606}" {
+            }
+           }
+          }
+          coords 0 0 0
+         }
+        }
+       }
+       l1001_Patrol_V03 {
+        coords 203.934 -449.142 -2920.033
+        angles 0 -124.872 0
+        {
+         GenericEntity USSRSlotAI_1001_03 : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
+          components {
+           SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+            m_aActivationActions {
+             SCR_ScenarioFrameworkActionWaitAndExecute "{6AD734E8BCA9C0B4}" {
+              m_iDelayInSeconds 2
+              m_iDelayInSecondsMax 4
+             }
+            }
+            m_sObjectToSpawn "{CB58D90EA14430AD}Prefabs/Groups/OPFOR/Group_USSR_SentryTeam.et"
+            m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{6AD734EB36BEE031}" {
+             m_aLayerName {
+              "l1001_WP01_V03"
+              "l1002_WP01_Cycle_V01"
+             }
+            }
+           }
+          }
+          coords -3.011 -0.001 -1.491
+         }
+         GenericEntity USSRSlot_1001_03 : "{AA01691FDC4E9167}Prefabs/Systems/ScenarioFramework/Components/Slot.et" {
+          components {
+           SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+            m_aActivationActions {
+             SCR_ScenarioFrameworkActionSetFuelConsumption "{6AD734E88A8133E0}" {
+              m_fFuelConsumption 0
+              m_fFuelConsumptionIdle 0
+             }
+            }
+            m_sObjectToSpawn "{0B4DEA8078B78A9B}Prefabs/Vehicles/Wheeled/UAZ469/UAZ469_PKM.et"
+           }
+          }
+          coords 0 0 0
+         }
+         GenericEntity l1001_WP01_V03 : "{EBD91177954E8236}Prefabs/Systems/ScenarioFramework/Components/SlotWaypoint.et" {
+          components {
+           SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+            m_Waypoint SCR_ScenarioFrameworkWaypointGetInNearest "{6AD734E9FE0A9606}" {
+            }
+           }
+          }
+          coords 0 0 0
+         }
+        }
+       }
+       l1001_Patrol_V04 {
+        coords -787.935 -32.101 494.083
+        angles 0 174.196 0
+        {
+         GenericEntity USSRSlotAI_1001_04 : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
+          components {
+           SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+            m_aActivationActions {
+             SCR_ScenarioFrameworkActionWaitAndExecute "{6AD734E8BCA9C0B4}" {
+              m_iDelayInSeconds 2
+              m_iDelayInSecondsMax 4
+             }
+            }
+            m_sObjectToSpawn "{CB58D90EA14430AD}Prefabs/Groups/OPFOR/Group_USSR_SentryTeam.et"
+            m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{6AD734EB36BEE031}" {
+             m_aLayerName {
+              "l1001_WP01_V04"
+              "l1002_WP01_Cycle_V01"
+             }
+            }
+           }
+          }
+          coords -3.011 -0.033 -1.491
+         }
+         GenericEntity USSRSlot_1001_04 : "{AA01691FDC4E9167}Prefabs/Systems/ScenarioFramework/Components/Slot.et" {
+          components {
+           SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+            m_aActivationActions {
+             SCR_ScenarioFrameworkActionSetFuelConsumption "{6AD734E88A8133E0}" {
+              m_fFuelConsumption 0
+              m_fFuelConsumptionIdle 0
+             }
+            }
+            m_sObjectToSpawn "{0B4DEA8078B78A9B}Prefabs/Vehicles/Wheeled/UAZ469/UAZ469_PKM.et"
+           }
+          }
+          coords 0 0 0
+         }
+         GenericEntity l1001_WP01_V04 : "{EBD91177954E8236}Prefabs/Systems/ScenarioFramework/Components/SlotWaypoint.et" {
+          components {
+           SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+            m_Waypoint SCR_ScenarioFrameworkWaypointGetInNearest "{6AD734E9FE0A9606}" {
+            }
+           }
+          }
+          coords 0 0 0
+         }
+        }
+       }
+       l1001_Patrol_V05 {
+        coords 5540.284 -448.911 4242.245
+        {
+         GenericEntity USSRSlotAI_1001_05 : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
+          components {
+           SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+            m_aActivationActions {
+             SCR_ScenarioFrameworkActionWaitAndExecute "{6AD734E8BCA9C0B4}" {
+              m_iDelayInSeconds 2
+              m_iDelayInSecondsMax 4
+             }
+            }
+            m_sObjectToSpawn "{CB58D90EA14430AD}Prefabs/Groups/OPFOR/Group_USSR_SentryTeam.et"
+            m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{6AD734EB36BEE031}" {
+             m_aLayerName {
+              "l1001_WP01_V05"
+              "l1002_WP01_Cycle_V01"
+             }
+            }
+           }
+          }
+          coords -3.011 0.147 -1.49
+         }
+         GenericEntity USSRSlot_1001_05 : "{AA01691FDC4E9167}Prefabs/Systems/ScenarioFramework/Components/Slot.et" {
+          components {
+           SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+            m_aActivationActions {
+             SCR_ScenarioFrameworkActionSetFuelConsumption "{6AD734E88A8133E0}" {
+              m_fFuelConsumption 0
+              m_fFuelConsumptionIdle 0
+             }
+            }
+            m_sObjectToSpawn "{0B4DEA8078B78A9B}Prefabs/Vehicles/Wheeled/UAZ469/UAZ469_PKM.et"
+           }
+          }
+          coords 0 0 0
+         }
+         GenericEntity l1001_WP01_V05 : "{EBD91177954E8236}Prefabs/Systems/ScenarioFramework/Components/SlotWaypoint.et" {
+          components {
+           SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+            m_Waypoint SCR_ScenarioFrameworkWaypointGetInNearest "{6AD734E9FE0A9606}" {
+            }
+           }
+          }
+          coords 0 0 0
+         }
+        }
+       }
+      }
+     }
+    }
+    l1003_Troops {
+     coords 0 0 0
+    }
+   }
+  }
  }
 }
