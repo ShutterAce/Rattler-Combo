@@ -1,3 +1,25 @@
+GenericEntity {
+ coords 11404.182 28.165 2301.36
+ {
+  $grp GenericEntity : "{5F9FFF4BF027B3A3}Prefabs/Systems/ScenarioFramework/Components/Layer.et" {
+   l9001_Triggers {
+    coords 0 0 0
+   }
+   l9002_Troops {
+    coords 0 0 0
+   }
+   l9003_Vehicles {
+    coords 0 0 0
+   }
+   l9004_Assets {
+    coords 0 0 0
+   }
+   l9005_QRF {
+    coords 0 0 0
+   }
+  }
+ }
+}
 GenericEntity a9001 : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Components/Area.et" {
  components {
   SCR_ScenarioFrameworkArea "{59E8CDC50969206E}" {
