@@ -179,6 +179,148 @@ $grp GenericEntity {
   }
  }
 }
+$grp GenericEntity : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
+ FIASlotAI_1402_12 {
+  components {
+   SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+    m_sFactionKey "FIA"
+    m_bShowDebugShapesInWorkbench 0
+    m_aActivationActions {
+     SCR_ScenarioFrameworkActionAI "{6AD91CDD2234512A}" {
+      m_aAIActions {
+       SCR_ScenarioFrameworkAIActionSetGroupCombatMode "{6AD91CDD2BFA2EA7}" {
+        m_eCombatMode RETURN_FIRE
+       }
+      }
+     }
+    }
+    m_bDynamicDespawn 1
+    m_iDynamicDespawnRange 500
+    m_bRandomizePerFaction 1
+    m_eEntityCatalogType GROUP
+    m_sWPToSpawn "{97FB527ECC7CA49E}Prefabs/AI/Waypoints/AIWaypoint_ObservationPost.et"
+   }
+  }
+  coords 6139.111 246.086 7360.699
+  angles 0 -100.62 0
+ }
+ FIASlotAI_1402_11 {
+  components {
+   SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+    m_sFactionKey "FIA"
+    m_bShowDebugShapesInWorkbench 0
+    m_aActivationActions {
+     SCR_ScenarioFrameworkActionAI "{6AD91CDD2234512A}" {
+      m_aAIActions {
+       SCR_ScenarioFrameworkAIActionSetGroupCombatMode "{6AD91CDD2BFA2EA7}" {
+        m_eCombatMode RETURN_FIRE
+       }
+      }
+     }
+    }
+    m_bDynamicDespawn 1
+    m_iDynamicDespawnRange 500
+    m_sObjectToSpawn "{2E9C920C3ACA2C6F}Prefabs/Groups/INDFOR/Group_FIA_ReconTeam.et"
+    m_sWPToSpawn "{97FB527ECC7CA49E}Prefabs/AI/Waypoints/AIWaypoint_ObservationPost.et"
+   }
+  }
+  coords 6121.652 219.183 7078.675
+  angles 0 -169.282 0
+ }
+ FIASlotAI_1402_10 {
+  components {
+   SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+    m_sFactionKey "FIA"
+    m_bShowDebugShapesInWorkbench 0
+    m_aActivationActions {
+     SCR_ScenarioFrameworkActionAI "{6AD91CDD2234512A}" {
+      m_aAIActions {
+       SCR_ScenarioFrameworkAIActionSetGroupCombatMode "{6AD91CDD2BFA2EA7}" {
+        m_eCombatMode RETURN_FIRE
+       }
+      }
+     }
+    }
+    m_bDynamicDespawn 1
+    m_iDynamicDespawnRange 500
+    m_sObjectToSpawn "{2E9C920C3ACA2C6F}Prefabs/Groups/INDFOR/Group_FIA_ReconTeam.et"
+    m_sWPToSpawn "{97FB527ECC7CA49E}Prefabs/AI/Waypoints/AIWaypoint_ObservationPost.et"
+   }
+  }
+  coords 6710.466 329.134 7028.739
+  angles 0 -93.72 0
+ }
+ FIASlotAI_1402_9 {
+  components {
+   SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+    m_sFactionKey "FIA"
+    m_bShowDebugShapesInWorkbench 0
+    m_aActivationActions {
+     SCR_ScenarioFrameworkActionAI "{6AD91CDD2234512A}" {
+      m_aAIActions {
+       SCR_ScenarioFrameworkAIActionSetGroupCombatMode "{6AD91CDD2BFA2EA7}" {
+        m_eCombatMode RETURN_FIRE
+       }
+      }
+     }
+    }
+    m_bDynamicDespawn 1
+    m_iDynamicDespawnRange 500
+    m_sObjectToSpawn "{2E9C920C3ACA2C6F}Prefabs/Groups/INDFOR/Group_FIA_ReconTeam.et"
+    m_sWPToSpawn "{97FB527ECC7CA49E}Prefabs/AI/Waypoints/AIWaypoint_ObservationPost.et"
+   }
+  }
+  coords 6628.201 202.537 7792.055
+  angles 0 173.554 0
+ }
+ FIASlotAI_1402_8 {
+  components {
+   SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+    m_sFactionKey "FIA"
+    m_bShowDebugShapesInWorkbench 0
+    m_aActivationActions {
+     SCR_ScenarioFrameworkActionAI "{6AD91CDD2234512A}" {
+      m_aAIActions {
+       SCR_ScenarioFrameworkAIActionSetGroupCombatMode "{6AD91CDD2BFA2EA7}" {
+        m_eCombatMode RETURN_FIRE
+       }
+      }
+     }
+    }
+    m_bDynamicDespawn 1
+    m_iDynamicDespawnRange 500
+    m_sObjectToSpawn "{2E9C920C3ACA2C6F}Prefabs/Groups/INDFOR/Group_FIA_ReconTeam.et"
+    m_sWPToSpawn "{97FB527ECC7CA49E}Prefabs/AI/Waypoints/AIWaypoint_ObservationPost.et"
+   }
+  }
+  coords 5733.999 201.758 7549.854
+  angles 0 177.964 0
+ }
+ FIASlotAI_1402_13 {
+  components {
+   SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+    m_sFactionKey "FIA"
+    m_bShowDebugShapesInWorkbench 0
+    m_aActivationActions {
+     SCR_ScenarioFrameworkActionAI "{6AD91CDD2234512A}" {
+      m_aAIActions {
+       SCR_ScenarioFrameworkAIActionSetGroupCombatMode "{6AD91CDD2BFA2EA7}" {
+        m_eCombatMode RETURN_FIRE
+       }
+      }
+     }
+    }
+    m_bDynamicDespawn 1
+    m_iDynamicDespawnRange 500
+    m_bRandomizePerFaction 1
+    m_eEntityCatalogType GROUP
+    m_sWPToSpawn "{97FB527ECC7CA49E}Prefabs/AI/Waypoints/AIWaypoint_ObservationPost.et"
+   }
+  }
+  coords 6336.052 249.688 7400.104
+  angles 0 87.183 0
+ }
+}
 GenericEntity a9001 : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Components/Area.et" {
  components {
   SCR_ScenarioFrameworkArea "{59E8CDC50969206E}" {
