@@ -322,10 +322,10 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
   }
  }
  a0300_Udarnik {
-  coords 4523.922 39.858 3432.419
+  coords 4983.804 89.563 3506.87
  }
  a0400_Ugoldar {
-  coords 6413.146 47.944 4111.955
+  coords 6884.529 72.042 4605.139
  }
  a0500_Gorshkovo {
   components {
