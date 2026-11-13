@@ -26,52 +26,6 @@ $grp GenericEntity {
   angles 0 -85.494 0
   {
    $grp GenericEntity : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
-    FIASlotAI_0000_02 {
-     components {
-      SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
-       m_sFactionKey "FIA"
-       m_bShowDebugShapesInWorkbench 0
-       m_aActivationActions {
-        SCR_ScenarioFrameworkActionAI "{6AD91CDD2234512A}" {
-         m_aAIActions {
-          SCR_ScenarioFrameworkAIActionSetGroupCombatMode "{6AD91CDD2BFA2EA7}" {
-           m_eCombatMode RETURN_FIRE
-          }
-         }
-        }
-       }
-       m_bDynamicDespawn 1
-       m_iDynamicDespawnRange 500
-       m_sObjectToSpawn "{2E9C920C3ACA2C6F}Prefabs/Groups/INDFOR/Group_FIA_ReconTeam.et"
-       m_sWPToSpawn "{97FB527ECC7CA49E}Prefabs/AI/Waypoints/AIWaypoint_ObservationPost.et"
-      }
-     }
-     coords -37.917 -23.101 1161.035
-     angles 0 85.494 0
-    }
-    FIASlotAI_0000_03 {
-     components {
-      SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
-       m_sFactionKey "FIA"
-       m_bShowDebugShapesInWorkbench 0
-       m_aActivationActions {
-        SCR_ScenarioFrameworkActionAI "{6AD91CDD2234512A}" {
-         m_aAIActions {
-          SCR_ScenarioFrameworkAIActionSetGroupCombatMode "{6AD91CDD2BFA2EA7}" {
-           m_eCombatMode RETURN_FIRE
-          }
-         }
-        }
-       }
-       m_bDynamicDespawn 1
-       m_iDynamicDespawnRange 500
-       m_sObjectToSpawn "{2E9C920C3ACA2C6F}Prefabs/Groups/INDFOR/Group_FIA_ReconTeam.et"
-       m_sWPToSpawn "{97FB527ECC7CA49E}Prefabs/AI/Waypoints/AIWaypoint_ObservationPost.et"
-      }
-     }
-     coords -191 99.358 -271.594
-     angles 0 85.494 0
-    }
     USSRSlotAI_0000_05 {
      components {
       SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
@@ -172,7 +126,53 @@ $grp GenericEntity {
        m_sWPToSpawn "{97FB527ECC7CA49E}Prefabs/AI/Waypoints/AIWaypoint_ObservationPost.et"
       }
      }
-     coords 670.603 108.05 319.358
+     coords 670.602 108.049 319.358
+     angles 0 85.494 0
+    }
+    FIASlotAI_0000_02 {
+     components {
+      SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+       m_sFactionKey "FIA"
+       m_bShowDebugShapesInWorkbench 0
+       m_aActivationActions {
+        SCR_ScenarioFrameworkActionAI "{6AD91CDD2234512A}" {
+         m_aAIActions {
+          SCR_ScenarioFrameworkAIActionSetGroupCombatMode "{6AD91CDD2BFA2EA7}" {
+           m_eCombatMode RETURN_FIRE
+          }
+         }
+        }
+       }
+       m_bDynamicDespawn 1
+       m_iDynamicDespawnRange 500
+       m_sObjectToSpawn "{2E9C920C3ACA2C6F}Prefabs/Groups/INDFOR/Group_FIA_ReconTeam.et"
+       m_sWPToSpawn "{97FB527ECC7CA49E}Prefabs/AI/Waypoints/AIWaypoint_ObservationPost.et"
+      }
+     }
+     coords -37.918 -23.102 1161.035
+     angles 0 85.494 0
+    }
+    FIASlotAI_0000_03 {
+     components {
+      SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+       m_sFactionKey "FIA"
+       m_bShowDebugShapesInWorkbench 0
+       m_aActivationActions {
+        SCR_ScenarioFrameworkActionAI "{6AD91CDD2234512A}" {
+         m_aAIActions {
+          SCR_ScenarioFrameworkAIActionSetGroupCombatMode "{6AD91CDD2BFA2EA7}" {
+           m_eCombatMode RETURN_FIRE
+          }
+         }
+        }
+       }
+       m_bDynamicDespawn 1
+       m_iDynamicDespawnRange 500
+       m_sObjectToSpawn "{2E9C920C3ACA2C6F}Prefabs/Groups/INDFOR/Group_FIA_ReconTeam.et"
+       m_sWPToSpawn "{97FB527ECC7CA49E}Prefabs/AI/Waypoints/AIWaypoint_ObservationPost.et"
+      }
+     }
+     coords -191 99.358 -271.593
      angles 0 85.494 0
     }
    }
