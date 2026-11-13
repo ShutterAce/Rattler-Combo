@@ -178,6 +178,50 @@ $grp GenericEntity {
    }
   }
  }
+ {
+  coords 4927.233 1196.372 2481.474
+  {
+   $grp GenericEntity : "{5F9FFF4BF027B3A3}Prefabs/Systems/ScenarioFramework/Components/Layer.et" {
+    l9001_Triggers4 {
+     coords 0 0 0
+    }
+    l9002_Troops4 {
+     coords 0 0 0
+    }
+    l9003_Vehicles4 {
+     coords 0 0 0
+    }
+    l9004_Assets4 {
+     coords 0 0 0
+    }
+    l9005_QRF4 {
+     coords 0 0 0
+    }
+   }
+  }
+ }
+ {
+  coords 4927.233 1196.372 2481.474
+  {
+   $grp GenericEntity : "{5F9FFF4BF027B3A3}Prefabs/Systems/ScenarioFramework/Components/Layer.et" {
+    l9001_Triggers3 {
+     coords 0 0 0
+    }
+    l9002_Troops3 {
+     coords 0 0 0
+    }
+    l9003_Vehicles3 {
+     coords 0 0 0
+    }
+    l9004_Assets3 {
+     coords 0 0 0
+    }
+    l9005_QRF3 {
+     coords 0 0 0
+    }
+   }
+  }
+ }
 }
 $grp GenericEntity : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
  FIASlotAI_1402_12 {
