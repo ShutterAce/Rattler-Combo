@@ -33,6 +33,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           m_sWPToSpawn "{97FB527ECC7CA49E}Prefabs/AI/Waypoints/AIWaypoint_ObservationPost.et"
          }
         }
+        coords 594.898 228.838 917.706
        }
        FIASlotAI_0102_02 {
         components {
@@ -50,10 +51,12 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           }
           m_bDynamicDespawn 1
           m_iDynamicDespawnRange 500
-          m_sObjectToSpawn "{2E9C920C3ACA2C6F}Prefabs/Groups/INDFOR/Group_FIA_ReconTeam.et"
+          m_bRandomizePerFaction 1
+          m_eEntityCatalogType GROUP
           m_sWPToSpawn "{97FB527ECC7CA49E}Prefabs/AI/Waypoints/AIWaypoint_ObservationPost.et"
          }
         }
+        coords 577.881 239.1 1051.925
        }
        FIASlotAI_0102_03 {
         components {
@@ -75,6 +78,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           m_sWPToSpawn "{97FB527ECC7CA49E}Prefabs/AI/Waypoints/AIWaypoint_ObservationPost.et"
          }
         }
+        coords 940.202 273.786 646.269
        }
        FIASlotAI_0102_04 {
         components {
@@ -96,6 +100,8 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           m_sWPToSpawn "{97FB527ECC7CA49E}Prefabs/AI/Waypoints/AIWaypoint_ObservationPost.et"
          }
         }
+        coords 1422.943 377.793 517.399
+        angles 0 -98.844 0
        }
        FIASlotAI_0102_05 {
         components {
@@ -117,6 +123,8 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           m_sWPToSpawn "{97FB527ECC7CA49E}Prefabs/AI/Waypoints/AIWaypoint_ObservationPost.et"
          }
         }
+        coords 1362.483 350.773 365.651
+        angles 0 -75.22 0
        }
        FIASlotAI_0102_06 {
         components {
@@ -138,6 +146,8 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           m_sWPToSpawn "{97FB527ECC7CA49E}Prefabs/AI/Waypoints/AIWaypoint_ObservationPost.et"
          }
         }
+        coords 1071.465 215.55 -65.714
+        angles 0 -97.481 0
        }
        USSRSlotAI_0102_01 {
         components {
@@ -149,6 +159,8 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           m_sObjectToSpawn "{CB58D90EA14430AD}Prefabs/Groups/OPFOR/Group_USSR_SentryTeam.et"
          }
         }
+        coords -190.758 -7.938 475.448
+        angles 0 -56.075 0
        }
        USSRSlotAI_0102_02 {
         components {
@@ -161,6 +173,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           m_eEntityCatalogType GROUP
          }
         }
+        coords -211.338 -8.217 403.489
        }
        USSRSlotAI_0102_03 {
         components {
@@ -173,6 +186,8 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           m_eEntityCatalogType GROUP
          }
         }
+        coords -74.233 -7.748 399.241
+        angles 0 -179.948 0
        }
        USSRSlotAI_0102_04 {
         components {
@@ -185,6 +200,8 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           m_eEntityCatalogType GROUP
          }
         }
+        coords -53.977 -8.217 183.65
+        angles 0 -83.263 0
        }
        USSRSlotAI_0102_05 {
         components {
@@ -196,6 +213,8 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           m_sObjectToSpawn "{CB58D90EA14430AD}Prefabs/Groups/OPFOR/Group_USSR_SentryTeam.et"
          }
         }
+        coords -15.786 6.052 96.344
+        angles 0 79.55 0
        }
        USSRSlotAI_0102_06 {
         components {
@@ -207,6 +226,8 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           m_sObjectToSpawn "{CB58D90EA14430AD}Prefabs/Groups/OPFOR/Group_USSR_SentryTeam.et"
          }
         }
+        coords -63.18 4.204 5.009
+        angles 0 86.108 0
        }
        USSRSlotAI_0102_07 {
         components {
@@ -218,6 +239,8 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           m_sObjectToSpawn "{CB58D90EA14430AD}Prefabs/Groups/OPFOR/Group_USSR_SentryTeam.et"
          }
         }
+        coords 228.914 -5.536 -295.737
+        angles 0 136.204 0
        }
        USSRSlotAI_0102_08 {
         components {
@@ -229,6 +252,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           m_sObjectToSpawn "{CB58D90EA14430AD}Prefabs/Groups/OPFOR/Group_USSR_SentryTeam.et"
          }
         }
+        coords 60.667 -8.216 -113.452
        }
        USSRSlotAI_0102_09 {
         components {
@@ -240,6 +264,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           m_sObjectToSpawn "{CB58D90EA14430AD}Prefabs/Groups/OPFOR/Group_USSR_SentryTeam.et"
          }
         }
+        coords 256.023 -8.216 -424.925
        }
        USSRSlotAI_0102_10 {
         components {
@@ -252,6 +277,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           m_eEntityCatalogType GROUP
          }
         }
+        coords 378.114 18.041 -245.039
        }
        USSRSlotAI_0102_11 {
         components {
@@ -264,6 +290,8 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           m_eEntityCatalogType GROUP
          }
         }
+        coords 827.084 147.121 21.008
+        angles 0 -108.306 0
        }
        USSRSlotAI_0102_12 {
         components {
@@ -276,6 +304,8 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           m_eEntityCatalogType GROUP
          }
         }
+        coords 702.103 94.622 -165.484
+        angles 0 -108.7 0
        }
       }
      }
