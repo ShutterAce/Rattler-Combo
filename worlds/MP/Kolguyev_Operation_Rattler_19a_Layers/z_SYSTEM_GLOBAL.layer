@@ -52,12 +52,12 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
         m_bDynamicDespawn 1
        }
        SCR_TimeAndWeatherHandlerComponent "{6ADB10E062197645}" {
-        m_iRangeHoursStart 6
         m_bUsePredefineStartingTimeAndWeather 1
         m_aStartingWeatherAndTime {
          SCR_TimeAndWeatherState "{6ADB10EDE51D8C1A}" {
           m_sWeatherPresetName "Cloudy"
-          m_iStartingHour 5
+          m_iStartingHour 4
+          m_iStartingMinutes 45
          }
         }
         m_bRandomWeatherChanges 1
@@ -66,7 +66,7 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
         m_fWindSpeed 6
         m_fWindDirection 0.25
         m_bFogOverride 1
-        m_fFogAmount 0.694
+        m_fFogAmount 0.7
         m_fFogHeightDensity 0.6
         m_bDateOverride 1
         m_iDay 16
@@ -122,7 +122,7 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
          DisplayName "ALPHA"
         }
        }
-       coords 5289.874 -442.113 -3971.152
+       coords 5289.874 -441.928 -3971.152
        m_Info SCR_UIInfo "{56B4CC4ECACA2C37}" {
         Name "ALPHA"
        }
@@ -144,7 +144,7 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
          DisplayName "IDA"
         }
        }
-       coords 3636.179 -452.546 -4451.499
+       coords 3636.179 -452.262 -4451.499
        m_Info SCR_UIInfo "{56B4CC4ECACA2C37}" {
         Name "IDA"
        }

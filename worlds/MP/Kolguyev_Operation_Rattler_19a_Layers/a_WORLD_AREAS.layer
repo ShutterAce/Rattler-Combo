@@ -4586,7 +4586,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           m_bExcludeFromDynamicDespawn 1
          }
         }
-        coords 0 0 0
+        coords 0 0.024 0
         {
          $grp GenericEntity : "{EBD91177954E8236}Prefabs/Systems/ScenarioFramework/Components/SlotWaypoint.et" {
           l1706_WP01_Cycle {
@@ -4603,7 +4603,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
              }
             }
            }
-           coords 345.659 -32.825 830.474
+           coords 345.659 -32.849 830.474
           }
           l1706_WP01_Patrol_02 {
            components {
@@ -4615,7 +4615,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
              }
             }
            }
-           coords -141.434 2.098 -54.539
+           coords -141.434 2.074 -54.539
           }
           l1706_WP01_Patrol_03 {
            components {
@@ -4627,7 +4627,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
              }
             }
            }
-           coords 30.657 -13.073 -386.67
+           coords 30.657 -13.097 -386.67
           }
           l1706_WP01_Patrol_04 {
            components {
@@ -4639,52 +4639,56 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
              }
             }
            }
-           coords -45.582 -18.484 -410.272
+           coords -45.582 -18.508 -410.272
            angles 0 60.974 0
           }
           l1706_WP01_Patrol_06 {
            components {
             SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+             m_sFactionKey "USSR"
              m_bShowDebugShapesInWorkbench 0
              m_bExcludeFromDynamicDespawn 1
              m_Waypoint SCR_ScenarioFrameworkWaypointMove "{6ADB10E419193549}" {
              }
             }
            }
-           coords -1055.179 -9.53 94.077
+           coords -1055.179 -9.553 94.077
           }
           l1706_WP01_Patrol_07 {
            components {
             SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+             m_sFactionKey "USSR"
              m_bShowDebugShapesInWorkbench 0
              m_bExcludeFromDynamicDespawn 1
              m_Waypoint SCR_ScenarioFrameworkWaypointMove "{6ADB10E419193549}" {
              }
             }
            }
-           coords -56.458 0.252 -27.095
+           coords -56.458 0.228 -27.095
           }
           l1706_WP01_Patrol_05 {
            components {
             SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+             m_sFactionKey "USSR"
              m_bShowDebugShapesInWorkbench 0
              m_bExcludeFromDynamicDespawn 1
              m_Waypoint SCR_ScenarioFrameworkWaypointMove "{6ADB10E419193549}" {
              }
             }
            }
-           coords -172.127 2.239 -65.101
+           coords -172.127 2.216 -65.101
           }
           l1706_WP01_Patrol_01 {
            components {
             SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+             m_sFactionKey "USSR"
              m_bShowDebugShapesInWorkbench 0
              m_bExcludeFromDynamicDespawn 1
              m_Waypoint SCR_ScenarioFrameworkWaypointMove "{6ADB10E419193549}" {
              }
             }
            }
-           coords 290.086 -16.581 686.251
+           coords 290.086 -16.605 686.251
           }
          }
         }
@@ -4701,6 +4705,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           l1706_WP09_RTB {
            components {
             SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+             m_sFactionKey "USSR"
              m_bShowDebugShapesInWorkbench 0
              m_aActivationActions {
               SCR_ScenarioFrameworkActionAI "{6AD3144F84DA48D1}" {
@@ -4721,6 +4726,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           l1706_WP10_GetOut {
            components {
             SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+             m_sFactionKey "USSR"
              m_bShowDebugShapesInWorkbench 0
              m_bExcludeFromDynamicDespawn 1
              m_Waypoint SCR_ScenarioFrameworkWaypointGetOut "{6AD3144E9135D035}" {
@@ -4732,6 +4738,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           l1706_WP11_Defend {
            components {
             SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+             m_sFactionKey "USSR"
              m_bShowDebugShapesInWorkbench 0
              m_bExcludeFromDynamicDespawn 1
              m_Waypoint SCR_ScenarioFrameworkWaypointDefend "{6AD3144E9ECE3212}" {
@@ -4777,7 +4784,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
              }
             }
            }
-           coords -1055.375 -9.529 95.028
+           coords -1055.375 -9.53 95.028
           }
          }
         }
@@ -4867,7 +4874,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
              }
             }
            }
-           coords 9.618 0 -9.481
+           coords 9.619 0.118 -9.48
            angles 0 132.06 0
           }
           USSRSlotAI_1706_02 {
@@ -4901,7 +4908,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
              }
             }
            }
-           coords 7.017 0 -13.501
+           coords 7.018 0.15 -13.501
            angles 0 132.06 0
           }
          }
@@ -4922,7 +4929,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
             m_sOverrideObjectDisplayName "USSRSlot_1706_01"
            }
           }
-          coords 9.11 0 -12.901
+          coords 9.11 0.103 -12.901
           angles 0 139.989 0
          }
         }
@@ -5012,7 +5019,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
              }
             }
            }
-           coords 9.618 -0.001 -9.481
+           coords 9.616 0.075 -9.481
            angles 0 132.06 0
           }
           USSRSlotAI_1706_4 {
@@ -5046,7 +5053,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
              }
             }
            }
-           coords 7.017 -0.001 -13.501
+           coords 7.017 0.074 -13.501
            angles 0 132.06 0
           }
          }
@@ -5067,7 +5074,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
             m_sOverrideObjectDisplayName "USSRSlot_1706_02"
            }
           }
-          coords 9.11 0 -12.901
+          coords 9.11 0.029 -12.901
           angles 0 139.989 0
          }
         }
