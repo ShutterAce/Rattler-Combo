@@ -1,6 +1,439 @@
 $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Components/Area.et" {
  a0100_Airfield {
+  components {
+   SCR_ScenarioFrameworkArea "{59E8CDC50969206E}" {
+    m_bDynamicDespawn 1
+   }
+  }
   coords 2840.592 32.435 5212.026
+  {
+   $grp GenericEntity : "{5F9FFF4BF027B3A3}Prefabs/Systems/ScenarioFramework/Components/Layer.et" {
+    l0101_Triggers {
+    }
+    l0102_Troops {
+     {
+      $grp GenericEntity : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
+       FIASlotAI_0102_01 {
+        components {
+         SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+          m_sFactionKey "FIA"
+          m_bShowDebugShapesInWorkbench 0
+          m_aActivationActions {
+           SCR_ScenarioFrameworkActionAI "{6AD91CDD2234512A}" {
+            m_aAIActions {
+             SCR_ScenarioFrameworkAIActionSetGroupCombatMode "{6AD91CDD2BFA2EA7}" {
+              m_eCombatMode RETURN_FIRE
+             }
+            }
+           }
+          }
+          m_bDynamicDespawn 1
+          m_iDynamicDespawnRange 500
+          m_sObjectToSpawn "{2E9C920C3ACA2C6F}Prefabs/Groups/INDFOR/Group_FIA_ReconTeam.et"
+          m_sWPToSpawn "{97FB527ECC7CA49E}Prefabs/AI/Waypoints/AIWaypoint_ObservationPost.et"
+         }
+        }
+       }
+       FIASlotAI_0102_02 {
+        components {
+         SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+          m_sFactionKey "FIA"
+          m_bShowDebugShapesInWorkbench 0
+          m_aActivationActions {
+           SCR_ScenarioFrameworkActionAI "{6AD91CDD2234512A}" {
+            m_aAIActions {
+             SCR_ScenarioFrameworkAIActionSetGroupCombatMode "{6AD91CDD2BFA2EA7}" {
+              m_eCombatMode RETURN_FIRE
+             }
+            }
+           }
+          }
+          m_bDynamicDespawn 1
+          m_iDynamicDespawnRange 500
+          m_sObjectToSpawn "{2E9C920C3ACA2C6F}Prefabs/Groups/INDFOR/Group_FIA_ReconTeam.et"
+          m_sWPToSpawn "{97FB527ECC7CA49E}Prefabs/AI/Waypoints/AIWaypoint_ObservationPost.et"
+         }
+        }
+       }
+       FIASlotAI_0102_03 {
+        components {
+         SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+          m_sFactionKey "FIA"
+          m_bShowDebugShapesInWorkbench 0
+          m_aActivationActions {
+           SCR_ScenarioFrameworkActionAI "{6AD91CDD2234512A}" {
+            m_aAIActions {
+             SCR_ScenarioFrameworkAIActionSetGroupCombatMode "{6AD91CDD2BFA2EA7}" {
+              m_eCombatMode RETURN_FIRE
+             }
+            }
+           }
+          }
+          m_bDynamicDespawn 1
+          m_iDynamicDespawnRange 500
+          m_sObjectToSpawn "{2E9C920C3ACA2C6F}Prefabs/Groups/INDFOR/Group_FIA_ReconTeam.et"
+          m_sWPToSpawn "{97FB527ECC7CA49E}Prefabs/AI/Waypoints/AIWaypoint_ObservationPost.et"
+         }
+        }
+       }
+       FIASlotAI_0102_04 {
+        components {
+         SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+          m_sFactionKey "FIA"
+          m_bShowDebugShapesInWorkbench 0
+          m_aActivationActions {
+           SCR_ScenarioFrameworkActionAI "{6AD91CDD2234512A}" {
+            m_aAIActions {
+             SCR_ScenarioFrameworkAIActionSetGroupCombatMode "{6AD91CDD2BFA2EA7}" {
+              m_eCombatMode RETURN_FIRE
+             }
+            }
+           }
+          }
+          m_bDynamicDespawn 1
+          m_iDynamicDespawnRange 500
+          m_sObjectToSpawn "{2E9C920C3ACA2C6F}Prefabs/Groups/INDFOR/Group_FIA_ReconTeam.et"
+          m_sWPToSpawn "{97FB527ECC7CA49E}Prefabs/AI/Waypoints/AIWaypoint_ObservationPost.et"
+         }
+        }
+       }
+       FIASlotAI_0102_05 {
+        components {
+         SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+          m_sFactionKey "FIA"
+          m_bShowDebugShapesInWorkbench 0
+          m_aActivationActions {
+           SCR_ScenarioFrameworkActionAI "{6AD91CDD2234512A}" {
+            m_aAIActions {
+             SCR_ScenarioFrameworkAIActionSetGroupCombatMode "{6AD91CDD2BFA2EA7}" {
+              m_eCombatMode RETURN_FIRE
+             }
+            }
+           }
+          }
+          m_bDynamicDespawn 1
+          m_iDynamicDespawnRange 500
+          m_sObjectToSpawn "{2E9C920C3ACA2C6F}Prefabs/Groups/INDFOR/Group_FIA_ReconTeam.et"
+          m_sWPToSpawn "{97FB527ECC7CA49E}Prefabs/AI/Waypoints/AIWaypoint_ObservationPost.et"
+         }
+        }
+       }
+       FIASlotAI_0102_06 {
+        components {
+         SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+          m_sFactionKey "FIA"
+          m_bShowDebugShapesInWorkbench 0
+          m_aActivationActions {
+           SCR_ScenarioFrameworkActionAI "{6AD91CDD2234512A}" {
+            m_aAIActions {
+             SCR_ScenarioFrameworkAIActionSetGroupCombatMode "{6AD91CDD2BFA2EA7}" {
+              m_eCombatMode RETURN_FIRE
+             }
+            }
+           }
+          }
+          m_bDynamicDespawn 1
+          m_iDynamicDespawnRange 500
+          m_sObjectToSpawn "{2E9C920C3ACA2C6F}Prefabs/Groups/INDFOR/Group_FIA_ReconTeam.et"
+          m_sWPToSpawn "{97FB527ECC7CA49E}Prefabs/AI/Waypoints/AIWaypoint_ObservationPost.et"
+         }
+        }
+       }
+       USSRSlotAI_0102_01 {
+        components {
+         SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+          m_sFactionKey "USSR"
+          m_bShowDebugShapesInWorkbench 0
+          m_bDynamicDespawn 1
+          m_iDynamicDespawnRange 500
+          m_sObjectToSpawn "{CB58D90EA14430AD}Prefabs/Groups/OPFOR/Group_USSR_SentryTeam.et"
+         }
+        }
+       }
+       USSRSlotAI_0102_02 {
+        components {
+         SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+          m_sFactionKey "USSR"
+          m_bShowDebugShapesInWorkbench 0
+          m_bDynamicDespawn 1
+          m_iDynamicDespawnRange 500
+          m_bRandomizePerFaction 1
+          m_eEntityCatalogType GROUP
+         }
+        }
+       }
+       USSRSlotAI_0102_03 {
+        components {
+         SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+          m_sFactionKey "USSR"
+          m_bShowDebugShapesInWorkbench 0
+          m_bDynamicDespawn 1
+          m_iDynamicDespawnRange 500
+          m_bRandomizePerFaction 1
+          m_eEntityCatalogType GROUP
+         }
+        }
+       }
+       USSRSlotAI_0102_04 {
+        components {
+         SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+          m_sFactionKey "USSR"
+          m_bShowDebugShapesInWorkbench 0
+          m_bDynamicDespawn 1
+          m_iDynamicDespawnRange 500
+          m_bRandomizePerFaction 1
+          m_eEntityCatalogType GROUP
+         }
+        }
+       }
+       USSRSlotAI_0102_05 {
+        components {
+         SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+          m_sFactionKey "USSR"
+          m_bShowDebugShapesInWorkbench 0
+          m_bDynamicDespawn 1
+          m_iDynamicDespawnRange 500
+          m_sObjectToSpawn "{CB58D90EA14430AD}Prefabs/Groups/OPFOR/Group_USSR_SentryTeam.et"
+         }
+        }
+       }
+       USSRSlotAI_0102_06 {
+        components {
+         SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+          m_sFactionKey "USSR"
+          m_bShowDebugShapesInWorkbench 0
+          m_bDynamicDespawn 1
+          m_iDynamicDespawnRange 500
+          m_sObjectToSpawn "{CB58D90EA14430AD}Prefabs/Groups/OPFOR/Group_USSR_SentryTeam.et"
+         }
+        }
+       }
+       USSRSlotAI_0102_07 {
+        components {
+         SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+          m_sFactionKey "USSR"
+          m_bShowDebugShapesInWorkbench 0
+          m_bDynamicDespawn 1
+          m_iDynamicDespawnRange 500
+          m_sObjectToSpawn "{CB58D90EA14430AD}Prefabs/Groups/OPFOR/Group_USSR_SentryTeam.et"
+         }
+        }
+       }
+       USSRSlotAI_0102_08 {
+        components {
+         SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+          m_sFactionKey "USSR"
+          m_bShowDebugShapesInWorkbench 0
+          m_bDynamicDespawn 1
+          m_iDynamicDespawnRange 500
+          m_sObjectToSpawn "{CB58D90EA14430AD}Prefabs/Groups/OPFOR/Group_USSR_SentryTeam.et"
+         }
+        }
+       }
+       USSRSlotAI_0102_09 {
+        components {
+         SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+          m_sFactionKey "USSR"
+          m_bShowDebugShapesInWorkbench 0
+          m_bDynamicDespawn 1
+          m_iDynamicDespawnRange 500
+          m_sObjectToSpawn "{CB58D90EA14430AD}Prefabs/Groups/OPFOR/Group_USSR_SentryTeam.et"
+         }
+        }
+       }
+       USSRSlotAI_0102_10 {
+        components {
+         SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+          m_sFactionKey "USSR"
+          m_bShowDebugShapesInWorkbench 0
+          m_bDynamicDespawn 1
+          m_iDynamicDespawnRange 500
+          m_bRandomizePerFaction 1
+          m_eEntityCatalogType GROUP
+         }
+        }
+       }
+       USSRSlotAI_0102_11 {
+        components {
+         SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+          m_sFactionKey "USSR"
+          m_bShowDebugShapesInWorkbench 0
+          m_bDynamicDespawn 1
+          m_iDynamicDespawnRange 500
+          m_bRandomizePerFaction 1
+          m_eEntityCatalogType GROUP
+         }
+        }
+       }
+       USSRSlotAI_0102_12 {
+        components {
+         SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+          m_sFactionKey "USSR"
+          m_bShowDebugShapesInWorkbench 0
+          m_bDynamicDespawn 1
+          m_iDynamicDespawnRange 500
+          m_bRandomizePerFaction 1
+          m_eEntityCatalogType GROUP
+         }
+        }
+       }
+      }
+     }
+    }
+    l0103_Vehicles {
+     {
+      $grp GenericEntity : "{AA01691FDC4E9167}Prefabs/Systems/ScenarioFramework/Components/Slot.et" {
+       USSRSlot_0103_01 {
+        components {
+         SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+          m_sFactionKey "USSR"
+          m_bShowDebugShapesInWorkbench 0
+          m_bDynamicDespawn 1
+          m_sObjectToSpawn "{B845B8B82C76BA68}Prefabs/Vehicles/Wheeled/Ural4320/Ural4320_transport_filled.et"
+         }
+        }
+        coords -121.903 -8.206 359.957
+        angles 1.789 -0.028 -0.896
+       }
+       USSRSlot_0103_07 {
+        components {
+         SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+          m_sFactionKey "USSR"
+          m_bShowDebugShapesInWorkbench 0
+          m_bDynamicDespawn 1
+          m_aPlugins {
+           SCR_ScenarioFrameworkPluginOnDestroyEvent "{6ACF12286DD13D0A}" {
+            m_aActionsOnDestroy {
+             SCR_ScenarioFrameworkActionSpawnObjects "{6ACF1228757772BC}" {
+              m_aNameOfObjectsToSpawnOnActivation {
+               "USSRSlot_1703_05_02"
+              }
+             }
+            }
+           }
+          }
+          m_sObjectToSpawn "{DF5CCB7C0FF049F4}Prefabs/Vehicles/Helicopters/Mi8MT/Mi8MT_unarmed_transport.et"
+         }
+        }
+        coords -205.077 -8.216 309.046
+        angles 0 -45.29 0
+       }
+       USSRSlot_0103_02 {
+        components {
+         SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+          m_sFactionKey "USSR"
+          m_bShowDebugShapesInWorkbench 0
+          m_bDynamicDespawn 1
+          m_sObjectToSpawn "{1FBB492E86002BF5}Prefabs/Vehicles/Wheeled/UAZ452/UAZ452_transport.et"
+         }
+        }
+        coords 225.051 -5.622 -282.632
+        angles 0 -40.61 0
+       }
+       USSRSlot_0103_03 {
+        components {
+         SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+          m_sFactionKey "USSR"
+          m_bShowDebugShapesInWorkbench 0
+          m_bDynamicDespawn 1
+          m_sObjectToSpawn "{9DD4FD3527CB46C8}Prefabs/Vehicles/Wheeled/Ural4320/Ural4320_transport_covered_closed.et"
+         }
+        }
+        coords -125.555 -8.242 359.433
+        angles 2.684 0 0
+       }
+       USSRSlot_0103_04 {
+        components {
+         SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+          m_sFactionKey "USSR"
+          m_bShowDebugShapesInWorkbench 0
+          m_bDynamicDespawn 1
+          m_sObjectToSpawn "{6E9142CD2471741C}Prefabs/Vehicles/Wheeled/Ural4320/Ural4320_engineer.et"
+         }
+        }
+        coords -128.999 -8.307 358.972
+        angles 2.681 -0.084 -1.792
+       }
+       USSRSlot_0103_05 {
+        components {
+         SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+          m_sFactionKey "USSR"
+          m_bShowDebugShapesInWorkbench 0
+          m_bDynamicDespawn 1
+          m_sObjectToSpawn "{1FBB492E86002BF5}Prefabs/Vehicles/Wheeled/UAZ452/UAZ452_transport.et"
+         }
+        }
+        coords -197.493 -8.216 139.27
+       }
+       USSRSlot_0103_08 {
+        components {
+         SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+          m_sFactionKey "USSR"
+          m_bShowDebugShapesInWorkbench 0
+          m_eActivationType ON_TRIGGER_ACTIVATION
+          m_bDynamicDespawn 1
+          m_sObjectToSpawn "{DF5CCB7C0FF049F4}Prefabs/Vehicles/Helicopters/Mi8MT/Mi8MT_unarmed_transport.et"
+         }
+        }
+        coords -203.608 -8.216 256.863
+        angles 0 48.995 0
+       }
+       USSRSlot_0103_06 {
+        components {
+         SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+          m_sFactionKey "USSR"
+          m_bShowDebugShapesInWorkbench 0
+          m_bDynamicDespawn 1
+          m_sObjectToSpawn "{01F65EFB8D767A91}Prefabs/Vehicles/Wheeled/UAZ452/UAZ452_cargo.et"
+         }
+        }
+        coords -186.377 -7.833 459.124
+        angles -2.684 0 0
+       }
+       USSRSlot_0103_09 {
+        components {
+         SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+          m_sFactionKey "USSR"
+          m_bShowDebugShapesInWorkbench 0
+          m_bDynamicDespawn 1
+          m_aPlugins {
+           SCR_ScenarioFrameworkPluginOnDestroyEvent "{6ACF12286DD13D0A}" {
+            m_aActionsOnDestroy {
+             SCR_ScenarioFrameworkActionSpawnObjects "{6ACF1228757772BC}" {
+              m_aNameOfObjectsToSpawnOnActivation {
+               "USSRSlot_1703_07_02"
+              }
+             }
+            }
+           }
+          }
+          m_sObjectToSpawn "{DF5CCB7C0FF049F4}Prefabs/Vehicles/Helicopters/Mi8MT/Mi8MT_unarmed_transport.et"
+         }
+        }
+        coords 68.964 -8.216 -96.377
+        angles 0 143.873 0
+       }
+       USSRSlot_0103_10 {
+        components {
+         SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+          m_sFactionKey "USSR"
+          m_bShowDebugShapesInWorkbench 0
+          m_eActivationType ON_TRIGGER_ACTIVATION
+          m_bDynamicDespawn 1
+          m_sObjectToSpawn "{DF5CCB7C0FF049F4}Prefabs/Vehicles/Helicopters/Mi8MT/Mi8MT_unarmed_transport.et"
+         }
+        }
+        coords 46.873 -8.216 -153.708
+       }
+      }
+     }
+    }
+    l0104_Assets {
+    }
+    l0105_QRF {
+    }
+   }
+  }
  }
  a0200_PikPobedy {
   coords 5060.874 698.457 6324.911
