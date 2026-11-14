@@ -51,8 +51,6 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
        SCR_GameModeSFManager "{5A96783ABCA252AE}" {
         m_bDynamicDespawn 1
        }
-       SCR_RespawnSystemComponent "{56B2B4793051E7C9}" {
-       }
       }
       coords -139.268 -24.027 -88.481
      }
@@ -117,6 +115,7 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
        m_Info SCR_UIInfo "{56B4CC4ECACA2C37}" {
         Name "DAVID"
        }
+       m_bSpawnPointEnabled 0
       }
       {
        components {

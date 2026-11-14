@@ -3976,6 +3976,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
   components {
    SCR_ScenarioFrameworkArea "{59E8CDC50969206E}" {
     m_bDynamicDespawn 1
+    m_iDynamicDespawnRange 1400
    }
   }
   coords 11121.302 35.529 1743.122
@@ -4580,7 +4581,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
        m_bExcludeFromDynamicDespawn 1
       }
      }
-     coords 0 0 0
+     coords 0 -0 0
      {
       $grp GenericEntity : "{5F9FFF4BF027B3A3}Prefabs/Systems/ScenarioFramework/Components/Layer.et" {
        l1706_Patrol_V01_WPS {
@@ -4696,15 +4697,6 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
            components {
             SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
              m_bShowDebugShapesInWorkbench 0
-             m_aActivationActions {
-              SCR_ScenarioFrameworkActionAI "{6AD3144F84DA48D1}" {
-               m_aAIActions {
-                SCR_ScenarioFrameworkAIActionOnWaypointCompleted "{6AD3144F83570A70}" {
-                 m_bRemoveOnCompleted 0
-                }
-               }
-              }
-             }
              m_bExcludeFromDynamicDespawn 1
              m_Waypoint SCR_ScenarioFrameworkWaypointForcedMove "{6AD3144E8B71FD71}" {
              }
@@ -4779,20 +4771,6 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
        l1706_Patrol_V01_Slots {
         components {
          SCR_ScenarioFrameworkLayerBase "{5A2283EA2A0B4B14}" {
-          m_aActivationActions {
-           SCR_ScenarioFrameworkActionWaitAndExecute "{6AD55574141BFC53}" {
-            m_iDelayInSeconds 10
-            m_iDelayInSecondsMax 15
-            m_aActions {
-             SCR_ScenarioFrameworkActionSpawnObjects "{6AD55574656C62DF}" {
-              m_iMaxNumberOfActivations 1
-              m_aNameOfObjectsToSpawnOnActivation {
-               "l1706_Patrol_V01_Slots2"
-              }
-             }
-            }
-           }
-          }
           m_bExcludeFromDynamicDespawn 1
          }
         }
@@ -4924,20 +4902,6 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
        l1706_Patrol_V01_Slots2 {
         components {
          SCR_ScenarioFrameworkLayerBase "{5A2283EA2A0B4B14}" {
-          m_aActivationActions {
-           SCR_ScenarioFrameworkActionWaitAndExecute "{6AD55574141BFC53}" {
-            m_iDelayInSeconds 10
-            m_iDelayInSecondsMax 15
-            m_aActions {
-             SCR_ScenarioFrameworkActionSpawnObjects "{6AD55574656C62DF}" {
-              m_iMaxNumberOfActivations 1
-              m_aNameOfObjectsToSpawnOnActivation {
-               "l1706_Patrol_V01_Slots2"
-              }
-             }
-            }
-           }
-          }
           m_bExcludeFromDynamicDespawn 1
          }
         }
@@ -4972,7 +4936,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
                m_aActionsOnDestroy {
                 SCR_ScenarioFrameworkActionAI "{6AD3144EF9B3E3A8}" {
                  m_Getter SCR_ScenarioFrameworkGetEntityByName "{6AD3144EC0A028A4}" {
-                  m_sEntityName "USSRSlotAI_1706_02"
+                  m_sEntityName "USSRSlotAI_1706_04"
                  }
                  m_aAIActions {
                   SCR_ScenarioFrameworkAIAddWaypoint "{6AD3144ED7B8CBF1}" {
