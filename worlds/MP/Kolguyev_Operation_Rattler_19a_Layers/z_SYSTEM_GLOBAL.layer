@@ -100,7 +100,7 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
          DisplayName "ALPHA"
         }
        }
-       coords 5289.874 -442.113 -3971.152
+       coords 5289.874 -441.928 -3971.152
        m_Info SCR_UIInfo "{56B4CC4ECACA2C37}" {
         Name "ALPHA"
        }
@@ -123,7 +123,7 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
          DisplayName "IDA"
         }
        }
-       coords 3636.179 -452.546 -4451.499
+       coords 3636.179 -452.262 -4451.499
        m_Info SCR_UIInfo "{56B4CC4ECACA2C37}" {
         Name "IDA"
        }
