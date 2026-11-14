@@ -10804,7 +10804,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
               }
               coords 320.175 -6.991 0.086
              }
-             SlotAI3 {
+             USSRSlotAI32 {
               components {
                SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
                 m_bShowDebugShapesInWorkbench 0
@@ -10813,7 +10813,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
                 m_sObjectToSpawn "{0931E70E253F9606}Prefabs/Groups/OPFOR/DXTR_Group_USSR_SentryTeam.et"
                }
               }
-              coords 28.365 -10.351 268.38
+              coords 28.365 -10.149 268.38
              }
              SlotAI4 {
               components {
