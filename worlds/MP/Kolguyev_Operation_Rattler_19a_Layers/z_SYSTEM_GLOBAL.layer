@@ -51,6 +51,27 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
        SCR_GameModeSFManager "{5A96783ABCA252AE}" {
         m_bDynamicDespawn 1
        }
+       SCR_TimeAndWeatherHandlerComponent "{6ADC109F815C2265}" {
+        m_bUsePredefineStartingTimeAndWeather 1
+        m_aStartingWeatherAndTime {
+         SCR_TimeAndWeatherState "{6ADC109FC1BB71AF}" {
+          m_sWeatherPresetName "Cloudy"
+          m_iStartingHour 4
+          m_iStartingMinutes 45
+         }
+        }
+        m_bAllowHeaderSettings 1
+        m_bWindOverride 1
+        m_fWindSpeed 7
+        m_fWindDirection 0.25
+        m_bFogOverride 1
+        m_fFogAmount 1
+        m_fFogHeightDensity 0.6
+        m_bDateOverride 1
+        m_iDay 16
+        m_iMonth 4
+        m_iYear 1991
+       }
       }
       coords -139.268 -24.027 -88.481
      }
