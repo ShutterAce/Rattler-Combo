@@ -3,7 +3,7 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
  {
   $grp GenericEntity : "{5F9FFF4BF027B3A3}Prefabs/Systems/ScenarioFramework/Components/Layer.et" {
    l001_Managers {
-    coords 0 0 0
+    coords 0 -0 0
     {
      SCR_AIWorld : "{672531FAC0834C06}Prefabs/AI/SCR_AIWorld_Cain.et" {
       components {
@@ -22,10 +22,10 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
         }
        }
       }
-      coords -138.027 -23.282 -83.688
+      coords -138.027 -23.281 -83.688
      }
      SCR_FactionManager FactionManager_Editor1 : "{4A188E44289B9A50}Prefabs/MP/Managers/Factions/FactionManager_Editor.et" {
-      coords -135.724 -23.096 -81.299
+      coords -135.724 -23.097 -81.299
       Factions {
        SCR_Faction "{56DEAC40D2DBC8B1}" {
         m_bIsPlayable 1
@@ -48,23 +48,26 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
         m_sTargetFactions "USSR,US,FIA"
         m_fFlareHeight 60
        }
+       DXTR_WeatherProgressionComponent "{6ADD670B959753E7}" {
+        Enabled 0
+        m_fWindSpeed 8
+        m_iFogStartHour 4
+       }
        SCR_GameModeSFManager "{5A96783ABCA252AE}" {
         m_bDynamicDespawn 1
        }
        SCR_TimeAndWeatherHandlerComponent "{6ADC109F815C2265}" {
-        m_bUsePredefineStartingTimeAndWeather 1
+        m_iStartingHours 5
         m_aStartingWeatherAndTime {
-         SCR_TimeAndWeatherState "{6ADC109FC1BB71AF}" {
+         SCR_TimeAndWeatherState "{6ADD6700A7E4AE13}" {
           m_sWeatherPresetName "Cloudy"
-          m_iStartingHour 5
          }
         }
-        m_bAllowHeaderSettings 1
         m_bWindOverride 1
-        m_fWindSpeed 7
-        m_fWindDirection 0.25
+        m_fWindSpeed 8.5
+        m_fWindDirection 0.75
         m_bFogOverride 1
-        m_fFogAmount 0.9
+        m_fFogAmount 0.85
         m_fFogHeightDensity 0.6
         m_bDateOverride 1
         m_iDay 16
@@ -75,7 +78,7 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
       coords -139.268 -24.027 -88.481
      }
      ScriptedChatEntity ScriptedChatEntity : "{F69BC912AC8236F9}Prefabs/MP/ScriptedChatEntity.et" {
-      coords -139.268 -23.223 -82.481
+      coords -139.268 -23.224 -82.481
      }
      SCR_LoadoutManager : "{8650E199722679BF}Prefabs/MP/Managers/Loadouts/LoadoutManager_DXTR.et" {
       coords -136.166 -23.253 -83.519
@@ -83,7 +86,12 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
     }
    }
    l002_Misc {
-    coords 0 0 0
+    components {
+     SCR_ScenarioFrameworkLayerBase "{5A2283EA2A0B4B14}" {
+      Enabled 0
+     }
+    }
+    coords 0 -0 0
     {
      GenericEntity aMapCenter : "{E537867C6E760514}Prefabs/Systems/ScenarioFramework/Components/SlotMarker.et" {
       components {
@@ -97,7 +105,12 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
     }
    }
    l003_Counters {
-    coords 0 0 0
+    components {
+     SCR_ScenarioFrameworkLayerBase "{5A2283EA2A0B4B14}" {
+      Enabled 0
+     }
+    }
+    coords 0 -0 0
     {
      SCR_ScenarioFrameworkLogicCounter SpawnCounterUSSR : "{6C1792C71DCAFD55}Prefabs/Systems/ScenarioFramework/Components/Logic/LogicCounter.et" {
       coords 0 0 0
@@ -111,7 +124,7 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
       m_sFactionKey "US"
      }
     }
-    coords 0 0 0
+    coords 0 0.001 0
     {
      $grp SCR_SpawnPoint : "{439B48ED0381E388}Prefabs/MP/Spawning/DXTR_SpawnPoint_US.et" {
       {
@@ -120,7 +133,7 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
          DisplayName "ALPHA"
         }
        }
-       coords 5289.874 -441.928 -3971.152
+       coords 5289.874 -442.114 -3971.152
        m_Info SCR_UIInfo "{56B4CC4ECACA2C37}" {
         Name "ALPHA"
        }
@@ -131,7 +144,7 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
          DisplayName "DAVID"
         }
        }
-       coords 4681.872 -452.136 -5335.054
+       coords 4681.872 -452.137 -5335.054
        m_Info SCR_UIInfo "{56B4CC4ECACA2C37}" {
         Name "DAVID"
        }
@@ -143,7 +156,7 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
          DisplayName "IDA"
         }
        }
-       coords 3636.179 -452.262 -4451.499
+       coords 3636.179 -452.546 -4451.499
        m_Info SCR_UIInfo "{56B4CC4ECACA2C37}" {
         Name "IDA"
        }
