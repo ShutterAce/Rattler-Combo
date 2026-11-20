@@ -4819,7 +4819,8 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           m_sObjectToSpawn "{128253A267BE9424}Prefabs/Vehicles/Wheeled/S105/S105_randomized.et"
          }
         }
-        coords -220.036 -63.643 -434.402
+        coords -220.84 -64.479 -439.443
+        angles -9.774 101.932 3.351
        }
        Slot54 {
         components {
