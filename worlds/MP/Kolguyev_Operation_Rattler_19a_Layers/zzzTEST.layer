@@ -7,6 +7,31 @@ GenericEntity a9001 : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compo
  }
  coords 11404.182 28.165 2301.36
  {
+  GenericEntity {
+   coords -7094.755 24.486 882.468
+   angles 0 -174.297 0
+   {
+    GenericEntity USSRSlotAI_0302_5 : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
+     components {
+      SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+       m_sFactionKey "USSR"
+       m_bShowDebugShapesInWorkbench 0
+       m_aActivationActions {
+        SCR_ScenarioFrameworkActionWaitAndExecute "{6ADE29E71D389B4A}" {
+         m_iDelayInSeconds 1
+         m_iDelayInSecondsMax 3
+        }
+       }
+       m_bDynamicDespawn 1
+       m_iDynamicDespawnRange 500
+       m_bRandomizePerFaction 1
+       m_eEntityCatalogType GROUP
+      }
+     }
+     coords 0 0 0
+    }
+   }
+  }
   GenericEntity l9001_Patrol_V01_Slots2 : "{5F9FFF4BF027B3A3}Prefabs/Systems/ScenarioFramework/Components/Layer.et" {
    coords 0 0 0
    {
