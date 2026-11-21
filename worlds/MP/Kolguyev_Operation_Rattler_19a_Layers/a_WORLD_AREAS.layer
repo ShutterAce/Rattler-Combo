@@ -1181,6 +1181,36 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
      }
     }
     l0304_Assets {
+     {
+      $grp GenericEntity : "{AA01691FDC4E9167}Prefabs/Systems/ScenarioFramework/Components/Slot.et" {
+       USSRSlot_0304_01 {
+        components {
+         SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+          m_sObjectToSpawn "{27F6A0815E6FF6EF}Prefabs/Compositions/Slotted/SlotRoadMedium/Barricade_M_USSR_01.et"
+         }
+        }
+        coords -1039.228 -79.876 118.566
+       }
+       USSRSlot_0304_02 {
+        components {
+         SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+          m_sObjectToSpawn "{8828CD32EB83F737}Prefabs/Compositions/Misc/SubCompositions/Sandbag_Barricade_USSR_06.et"
+         }
+        }
+        coords -435.432 -78.74 -520.536
+        angles 1.766 9.293 0.289
+       }
+       USSRSlot_0304_03 {
+        components {
+         SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+          m_sObjectToSpawn "{605A7848CB4D361A}Prefabs/Compositions/Misc/SubCompositions/Fortifications/Sandbag_Bunker_Camouflaged_USSR_01.et"
+         }
+        }
+        coords -555.472 -41.854 -156.122
+        angles -3.576 0.056 -0.897
+       }
+      }
+     }
     }
     l0305_QRF {
      {
