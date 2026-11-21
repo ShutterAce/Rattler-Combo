@@ -1143,6 +1143,32 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
         coords -658.079 -68.787 -544.521
         angles -0.893 3.76 -0.059
        }
+       USSRSlotAI_0302_07 {
+        components {
+         DXTR_SentryFlareLogicComponent "{6AEB0E177F66D93B}" {
+          m_sTargetFactions "US,FIA,CIV"
+          m_fFlareHeight 60
+         }
+         SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+          m_sObjectToSpawn "{2E59ECDA9ED0B993}Prefabs/Groups/OPFOR/Group_USSR_Team_LAT.et"
+         }
+        }
+        coords -287.557 -55.312 -168.411
+        angles -4.518 175.994 -0.579
+       }
+       USSRSlotAI_0302_08 {
+        components {
+         DXTR_SentryFlareLogicComponent "{6AEB0E169993DA93}" {
+          m_sTargetFactions "US,FIA,CIV"
+          m_fFlareHeight 60
+         }
+         SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+          m_sObjectToSpawn "{2E59ECDA9ED0B993}Prefabs/Groups/OPFOR/Group_USSR_Team_LAT.et"
+         }
+        }
+        coords -827.376 -53.196 270.959
+        angles -2.742 -57.351 -0.694
+       }
       }
      }
     }
@@ -1208,6 +1234,33 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
         }
         coords -555.472 -41.854 -156.122
         angles -3.576 0.056 -0.897
+       }
+       USSRSlot_0304_04 {
+        components {
+         SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+          m_sObjectToSpawn "{9F9924B626C5FA2C}Prefabs/Compositions/Slotted/SlotRoadLarge/Checkpoint_L_USSR_01.et"
+         }
+        }
+        coords -828.165 -53.228 271.05
+        angles -2.483 -56.098 0.487
+       }
+       USSRSlot_0304_05 {
+        components {
+         SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+          m_sObjectToSpawn "{9F9924B626C5FA2C}Prefabs/Compositions/Slotted/SlotRoadLarge/Checkpoint_L_USSR_01.et"
+         }
+        }
+        coords -287.368 -55.376 -169.197
+        angles -4.553 170.428 -0.138
+       }
+       USSRSlot_0304_06 {
+        components {
+         SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+          m_sObjectToSpawn "{084825E68F0FAF86}Prefabs/Compositions/Slotted/SlotFlatSmall/MachineGunNest_Scoped_S_USSR_01.et"
+         }
+        }
+        coords -454.483 -49.558 -66.532
+        angles -0.84 159.711 0.31
        }
       }
      }

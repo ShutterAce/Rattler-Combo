@@ -3,7 +3,7 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
  {
   $grp GenericEntity : "{5F9FFF4BF027B3A3}Prefabs/Systems/ScenarioFramework/Components/Layer.et" {
    l001_Managers {
-    coords 0 -0 0
+    coords 0 0 0
     {
      SCR_AIWorld : "{672531FAC0834C06}Prefabs/AI/SCR_AIWorld_Cain.et" {
       components {
@@ -56,6 +56,21 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
        SCR_GameModeSFManager "{5A96783ABCA252AE}" {
         m_bDynamicDespawn 1
        }
+       SCR_RespawnSystemComponent "{56B2B4793051E7C9}" {
+        Enabled 0
+       }
+       SCR_RespawnSystemComponent "{6AEB0E0F6E0A3CBB}" {
+        components {
+         SCR_FreeSpawnHandlerComponent "{6AEB0E0F7FF3E6FA}" {
+         }
+         SCR_PossessSpawnHandlerComponent "{6AEB0E0F4D33232F}" {
+         }
+         SCR_SpawnPointSpawnHandlerComponent "{6AEB0E0F5875F911}" {
+         }
+        }
+        m_SpawnLogic SCR_MenuSpawnLogic "{6AEB0E0EA5CCDBB3}" {
+        }
+       }
        SCR_TimeAndWeatherHandlerComponent "{6ADC109F815C2265}" {
         m_iStartingHours 5
         m_aStartingWeatherAndTime {
@@ -91,7 +106,7 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
       Enabled 0
      }
     }
-    coords 0 -0 0
+    coords 0 0 0
     {
      GenericEntity aMapCenter : "{E537867C6E760514}Prefabs/Systems/ScenarioFramework/Components/SlotMarker.et" {
       components {
@@ -110,7 +125,7 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
       Enabled 0
      }
     }
-    coords 0 -0 0
+    coords 0 0 0
     {
      SCR_ScenarioFrameworkLogicCounter SpawnCounterUSSR : "{6C1792C71DCAFD55}Prefabs/Systems/ScenarioFramework/Components/Logic/LogicCounter.et" {
       coords 0 0 0
@@ -120,7 +135,6 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
    l004_Spawns {
     components {
      SCR_ScenarioFrameworkLayerBase "{5A2283EA2A0B4B14}" {
-      m_SpawnChildren RANDOM_ONE
       m_sFactionKey "US"
      }
     }
@@ -148,7 +162,6 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
        m_Info SCR_UIInfo "{56B4CC4ECACA2C37}" {
         Name "DAVID"
        }
-       m_bSpawnPointEnabled 0
       }
       {
        components {
