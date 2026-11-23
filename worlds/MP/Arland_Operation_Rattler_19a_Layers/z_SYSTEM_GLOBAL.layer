@@ -1844,10 +1844,10 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
        SCR_Faction "{69CA5EAF3034C1E6}" : "{EC9A543C6C7CB634}Configs/Factions/Patriot.conf" {
         FactionKey "Patriot"
         UIInfo SCR_FactionUIInfo "{69C963D2B8FD63ED}" {
-         Icon "{4E5BFF6F7DEF0153}UI/DXTR_Images/PatriotsFlag56x56.edds"
+         Icon "{4E5BFF6F7DEF0153}UI/Textures/EditorPreviews/PatriotsFlag56x56.edds"
         }
         m_iOrder 2100
-        m_sFactionFlag "{5C945F0987C986F4}UI/DXTR_Images/PatriotsFlag2048x1024.edds"
+        m_sFactionFlag "{5C945F0987C986F4}UI/Textures/EditorPreviews/PatriotsFlag2048x1024.edds"
         m_FactionFlagMaterial "{6E9DA07CBCE6BE7F}Assets/Props/Fabric/Flags/Data/Flag_1_2_White.emat"
         m_eShowInWelcomeScreenOverride NEVERSHOW
         m_sParentFactionId "US"
@@ -1947,7 +1947,7 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
            m_OptionalParams SCR_BaseGameOverScreenInfoOptional "{56EEDCE2B507E635}" {
             m_sTitle "OPERATIONS CONCLUDED"
             m_sSubtitle "Anomalous mission outcome recorded. Maintain radio silence and report to Command for immediate debriefing."
-            m_sImageTexture "{8EEC5A50EFC735B8}UI/DXTR_Images/Background4kUH1Hprimed.edds"
+            m_sImageTexture "{8EEC5A50EFC735B8}UI/Textures/EditorPreviews/Background4kUH1Hprimed.edds"
             m_sDebriefing "#AR-Campaign_MatchResult_VictoryDetail_Score"
            }
           }
@@ -1957,7 +1957,7 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
            m_OptionalParams SCR_BaseGameOverScreenInfoOptional "{69626065CF1CC9D9}" {
             m_sTitle "MISSION COMPROMISED"
             m_sSubtitle "Collateral damage confirmed: civilian casualties reported. Risk aversion protocols active. Abort and withdraw immediately."
-            m_sImageTexture "{ADABC1168F8495B7}UI/DXTR_Images/Background4kNightPatrolGullBayDock.edds"
+            m_sImageTexture "{ADABC1168F8495B7}UI/Textures/EditorPreviews/Background4kNightPatrolGullBayDock.edds"
             m_sDebriefing "#AR-Campaign_MatchResult_DefeatDetail_Score"
             m_sAudioOneShot "SOUND_ONDEFEAT"
            }
@@ -1968,7 +1968,7 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
            m_OptionalParams SCR_BaseGameOverScreenInfoOptional "{696293659164B4C7}" {
             m_sTitle "STRATEGIC OBJECTIVE ACHIEVED"
             m_sSubtitle "Primary objectives secure. Escalation parameters successfully established. Acknowledge and prepare for extraction."
-            m_sImageTexture "{6E59CFC369F79254}UI/DXTR_Images/Background4kSandBeachSunrise.edds"
+            m_sImageTexture "{6E59CFC369F79254}UI/Textures/EditorPreviews/Background4kSandBeachSunrise.edds"
             m_sDebriefing "#AR-Campaign_MatchResult_VictoryDetail_Score"
             m_sAudioOneShot "SOUND_ONVICTORY"
            }
@@ -1979,7 +1979,7 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
            m_OptionalParams SCR_BaseGameOverScreenInfoOptional "{696293657B6E8653}" {
             m_sTitle "OPERATIONS CONCLUDED"
             m_sSubtitle "Anomalous mission outcome recorded. Maintain radio silence and report to Command for immediate debriefing."
-            m_sImageTexture "{5494A17F932848F8}UI/DXTR_Images/PatriotsFlag256x128.edds"
+            m_sImageTexture "{5494A17F932848F8}UI/Textures/EditorPreviews/PatriotsFlag256x128.edds"
             m_sDebriefing "#AR-Campaign_MatchResult_VictoryDetail_Score"
            }
           }
@@ -1990,7 +1990,6 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
         m_sDefaultGroupPrefab "{8AB93294BC1B8AAF}Prefabs/Groups/BLUFOR/GreenBerets/DXTR_Group_US_SF_Rattler.et"
        }
        SCR_NametagConfigComponent "{571AA9E54FC9210D}" {
-        Enabled 0
         m_sConfigPath "{9516C74A27F2010F}Configs/NameTags/DXTR_NametagFriendlies.conf"
        }
        SCR_NightModeGameModeComponent "{5D50E84688D5A408}" {
