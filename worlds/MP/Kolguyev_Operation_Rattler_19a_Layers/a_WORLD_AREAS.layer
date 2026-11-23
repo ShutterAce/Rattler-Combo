@@ -4640,6 +4640,116 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
   {
    $grp GenericEntity : "{5F9FFF4BF027B3A3}Prefabs/Systems/ScenarioFramework/Components/Layer.et" {
     l1701_Triggers {
+     {
+      $grp GenericEntity : "{D183AFE8DAF9793D}Prefabs/Systems/ScenarioFramework/Components/SlotPlayerTrigger.et" {
+       USSlotPlayerTrigger_1701_01 {
+        components {
+         SCR_ScenarioFrameworkSlotTrigger "{5A4B5098DE424991}" {
+          m_bShowDebugShapesInWorkbench 0
+          m_aPlugins {
+           SCR_ScenarioFrameworkPluginTrigger "{5AC53D73FCB1F805}" {
+            m_fAreaRadius 100
+            m_bOnce 1
+            m_aEntityEnteredActions {
+             SCR_ScenarioFrameworkActionDeleteEntity "{6AEF1CF6D2F422D2}" {
+              m_Getter SCR_ScenarioFrameworkGetEntityByName "{6AEF1CF624EB2FD8}" {
+               m_sEntityName "DXTR_SpawnPoint_US_02"
+              }
+             }
+             SCR_ScenarioFrameworkActionDeleteEntity "{6AEF1CF62FA249D6}" {
+              m_Getter SCR_ScenarioFrameworkGetEntityByName "{6AEF1CF635C0118B}" {
+               m_sEntityName "USSlotPlayerTrigger_1701_02"
+              }
+             }
+             SCR_ScenarioFrameworkActionDeleteEntity "{6AEF1CF731749475}" {
+              m_Getter SCR_ScenarioFrameworkGetEntityByName "{6AEF1CF73A4D477C}" {
+               m_sEntityName "DXTR_SpawnPoint_US_03"
+              }
+             }
+             SCR_ScenarioFrameworkActionDeleteEntity "{6AEF1CF73C4FD591}" {
+              m_Getter SCR_ScenarioFrameworkGetEntityByName "{6AEF1CF706116A83}" {
+               m_sEntityName "USSlotPlayerTrigger_1701_03"
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+        coords 605.557 -23.243 739.419
+       }
+       USSlotPlayerTrigger_1701_03 {
+        components {
+         SCR_ScenarioFrameworkSlotTrigger "{5A4B5098DE424991}" {
+          m_bShowDebugShapesInWorkbench 0
+          m_aPlugins {
+           SCR_ScenarioFrameworkPluginTrigger "{5AC53D73FCB1F805}" {
+            m_fAreaRadius 100
+            m_aEntityEnteredActions {
+             SCR_ScenarioFrameworkActionDeleteEntity "{6AEF1CF6D2F422D2}" {
+              m_Getter SCR_ScenarioFrameworkGetEntityByName "{6AEF1CF624EB2FD8}" {
+               m_sEntityName "DXTR_SpawnPoint_US_01"
+              }
+             }
+             SCR_ScenarioFrameworkActionDeleteEntity "{6AEF1CF62FA249D6}" {
+              m_Getter SCR_ScenarioFrameworkGetEntityByName "{6AEF1CF635C0118B}" {
+               m_sEntityName "USSlotPlayerTrigger_1701_01"
+              }
+             }
+             SCR_ScenarioFrameworkActionDeleteEntity "{6AEF1CF0AA4F1523}" {
+              m_Getter SCR_ScenarioFrameworkGetEntityByName "{6AEF1CF0B3511EE4}" {
+               m_sEntityName "DXTR_SpawnPoint_US_02"
+              }
+             }
+             SCR_ScenarioFrameworkActionDeleteEntity "{6AEF1CF0B5591AC2}" {
+              m_Getter SCR_ScenarioFrameworkGetEntityByName "{6AEF1CF0BFFC5E0D}" {
+               m_sEntityName "USSlotPlayerTrigger_1701_03"
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+        coords -1047.946 -33.693 258.721
+       }
+       USSlotPlayerTrigger_1701_02 {
+        components {
+         SCR_ScenarioFrameworkSlotTrigger "{5A4B5098DE424991}" {
+          m_bShowDebugShapesInWorkbench 0
+          m_aPlugins {
+           SCR_ScenarioFrameworkPluginTrigger "{5AC53D73FCB1F805}" {
+            m_fAreaRadius 100
+            m_aEntityEnteredActions {
+             SCR_ScenarioFrameworkActionDeleteEntity "{6AEF1CF6D2F422D2}" {
+              m_Getter SCR_ScenarioFrameworkGetEntityByName "{6AEF1CF624EB2FD8}" {
+               m_sEntityName "DXTR_SpawnPoint_US_01"
+              }
+             }
+             SCR_ScenarioFrameworkActionDeleteEntity "{6AEF1CF62FA249D6}" {
+              m_Getter SCR_ScenarioFrameworkGetEntityByName "{6AEF1CF635C0118B}" {
+               m_sEntityName "USSlotPlayerTrigger_1701_01"
+              }
+             }
+             SCR_ScenarioFrameworkActionDeleteEntity "{6AEF1CF76FAA2735}" {
+              m_Getter SCR_ScenarioFrameworkGetEntityByName "{6AEF1CF773E78513}" {
+               m_sEntityName "DXTR_SpawnPoint_US_03"
+              }
+             }
+             SCR_ScenarioFrameworkActionDeleteEntity "{6AEF1CF76ACD4784}" {
+              m_Getter SCR_ScenarioFrameworkGetEntityByName "{6AEF1CF778DE28FA}" {
+               m_sEntityName "USSlotPlayerTrigger_1701_03"
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+        coords -2.376 -33.28 -624.779
+       }
+      }
+     }
     }
     l1704_Assets {
     }

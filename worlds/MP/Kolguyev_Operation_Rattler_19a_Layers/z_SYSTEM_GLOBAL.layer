@@ -141,7 +141,7 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
     coords 0 0.001 0
     {
      $grp SCR_SpawnPoint : "{439B48ED0381E388}Prefabs/MP/Spawning/DXTR_SpawnPoint_US.et" {
-      {
+      DXTR_SpawnPoint_US_01 {
        components {
         SCR_MapDescriptorComponent "{54C659A97C47BDE2}" {
          DisplayName "ALPHA"
@@ -152,7 +152,7 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
         Name "ALPHA"
        }
       }
-      {
+      DXTR_SpawnPoint_US_02 {
        components {
         SCR_MapDescriptorComponent "{54C659A97C47BDE2}" {
          DisplayName "DAVID"
@@ -163,7 +163,7 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
         Name "DAVID"
        }
       }
-      {
+      DXTR_SpawnPoint_US_03 {
        components {
         SCR_MapDescriptorComponent "{54C659A97C47BDE2}" {
          DisplayName "IDA"
