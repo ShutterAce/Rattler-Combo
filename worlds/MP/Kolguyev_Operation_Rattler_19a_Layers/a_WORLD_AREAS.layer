@@ -580,6 +580,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
          DXTR_SentryFlareLogicComponent "{6ACF12659FEA9171}" {
           m_sTargetFactions "US,FIA"
           m_fFlareHeight 60
+          m_bDebugMode 0
          }
          SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
           m_sFactionKey "USSR"
@@ -601,6 +602,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
          DXTR_SentryFlareLogicComponent "{6ACF1263D8EA5764}" {
           m_sTargetFactions "US,FIA"
           m_fFlareHeight 60
+          m_bDebugMode 0
          }
          SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
           m_bShowDebugShapesInWorkbench 0
@@ -631,6 +633,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
          DXTR_SentryFlareLogicComponent "{6ACF12659FEA9171}" {
           m_sTargetFactions "US,FIA"
           m_fFlareHeight 60
+          m_bDebugMode 0
          }
          SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
           m_sFactionKey "USSR"
@@ -663,6 +666,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
          DXTR_SentryFlareLogicComponent "{6ACF1263D8EA5764}" {
           m_sTargetFactions "US,FIA"
           m_fFlareHeight 60
+          m_bDebugMode 0
          }
          SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
           m_bShowDebugShapesInWorkbench 0
@@ -693,6 +697,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
          DXTR_SentryFlareLogicComponent "{6ACF12659FEA9171}" {
           m_sTargetFactions "US,FIA"
           m_fFlareHeight 60
+          m_bDebugMode 0
          }
          SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
           m_sFactionKey "USSR"
@@ -713,6 +718,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
          DXTR_SentryFlareLogicComponent "{6ACF1263D8EA5764}" {
           m_sTargetFactions "US,FIA"
           m_fFlareHeight 60
+          m_bDebugMode 0
          }
          SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
           m_bShowDebugShapesInWorkbench 0
@@ -1153,6 +1159,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
          DXTR_SentryFlareLogicComponent "{6AEB0E177F66D93B}" {
           m_sTargetFactions "US,FIA,CIV"
           m_fFlareHeight 60
+          m_bDebugMode 0
          }
          SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
           m_sObjectToSpawn "{2E59ECDA9ED0B993}Prefabs/Groups/OPFOR/Group_USSR_Team_LAT.et"
@@ -1166,6 +1173,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
          DXTR_SentryFlareLogicComponent "{6AEB0E169993DA93}" {
           m_sTargetFactions "US,FIA,CIV"
           m_fFlareHeight 60
+          m_bDebugMode 0
          }
          SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
           m_sObjectToSpawn "{2E59ECDA9ED0B993}Prefabs/Groups/OPFOR/Group_USSR_Team_LAT.et"
@@ -4385,6 +4393,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
          DXTR_SentryFlareLogicComponent "{6ACF12659FEA9171}" {
           m_sTargetFactions "US,FIA"
           m_fFlareHeight 60
+          m_bDebugMode 0
          }
          SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
           m_sFactionKey "USSR"
@@ -4418,6 +4427,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
          DXTR_SentryFlareLogicComponent "{6ACF1263D8EA5764}" {
           m_sTargetFactions "US,FIA"
           m_fFlareHeight 60
+          m_bDebugMode 0
          }
          SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
           m_bShowDebugShapesInWorkbench 0
@@ -4449,6 +4459,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
          DXTR_SentryFlareLogicComponent "{6ACF12659FEA9171}" {
           m_sTargetFactions "US,FIA"
           m_fFlareHeight 60
+          m_bDebugMode 0
          }
          SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
           m_sFactionKey "USSR"
@@ -4482,6 +4493,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
          DXTR_SentryFlareLogicComponent "{6ACF1263D8EA5764}" {
           m_sTargetFactions "US,FIA"
           m_fFlareHeight 60
+          m_bDebugMode 0
          }
          SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
           m_bShowDebugShapesInWorkbench 0
@@ -4502,6 +4514,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
          DXTR_SentryFlareLogicComponent "{6ACF12659FEA9171}" {
           m_sTargetFactions "US,FIA"
           m_fFlareHeight 60
+          m_bDebugMode 0
          }
          SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
           m_sFactionKey "USSR"
@@ -4524,6 +4537,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
          DXTR_SentryFlareLogicComponent "{6ACF1263D8EA5764}" {
           m_sTargetFactions "US,FIA"
           m_fFlareHeight 60
+          m_bDebugMode 0
          }
          SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
           m_bShowDebugShapesInWorkbench 0
@@ -4819,6 +4833,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
          DXTR_SentryFlareLogicComponent "{6ACF12659FEA9171}" {
           m_sTargetFactions "US,FIA"
           m_fFlareHeight 60
+          m_bDebugMode 0
          }
          SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
           m_sFactionKey "USSR"
@@ -4855,6 +4870,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
          DXTR_SentryFlareLogicComponent "{6ACF1263D8EA5764}" {
           m_sTargetFactions "US,FIA"
           m_fFlareHeight 60
+          m_bDebugMode 0
          }
          SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
           m_bShowDebugShapesInWorkbench 0
@@ -4878,6 +4894,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
          DXTR_SentryFlareLogicComponent "{6ACF12659FEA9171}" {
           m_sTargetFactions "US,FIA"
           m_fFlareHeight 60
+          m_bDebugMode 0
          }
          SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
           m_sFactionKey "USSR"
@@ -4903,6 +4920,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
          DXTR_SentryFlareLogicComponent "{6ACF1263D8EA5764}" {
           m_sTargetFactions "US,FIA"
           m_fFlareHeight 60
+          m_bDebugMode 0
          }
          SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
           m_bShowDebugShapesInWorkbench 0
@@ -4937,6 +4955,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
          DXTR_SentryFlareLogicComponent "{6ACF12659FEA9171}" {
           m_sTargetFactions "US,FIA"
           m_fFlareHeight 60
+          m_bDebugMode 0
          }
          SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
           m_sFactionKey "USSR"
@@ -4962,6 +4981,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
          DXTR_SentryFlareLogicComponent "{6ACF1263D8EA5764}" {
           m_sTargetFactions "US,FIA"
           m_fFlareHeight 60
+          m_bDebugMode 0
          }
          SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
           m_bShowDebugShapesInWorkbench 0
@@ -4985,6 +5005,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
          DXTR_SentryFlareLogicComponent "{6ACF12659FEA9171}" {
           m_sTargetFactions "US,FIA"
           m_fFlareHeight 60
+          m_bDebugMode 0
          }
          SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
           m_sFactionKey "USSR"
@@ -5021,6 +5042,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
          DXTR_SentryFlareLogicComponent "{6ACF1263D8EA5764}" {
           m_sTargetFactions "US,FIA"
           m_fFlareHeight 60
+          m_bDebugMode 0
          }
          SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
           m_bShowDebugShapesInWorkbench 0
@@ -5055,6 +5077,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
          DXTR_SentryFlareLogicComponent "{6ACF12659FEA9171}" {
           m_sTargetFactions "US,FIA"
           m_fFlareHeight 60
+          m_bDebugMode 0
          }
          SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
           m_sFactionKey "USSR"
@@ -5080,6 +5103,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
          DXTR_SentryFlareLogicComponent "{6ACF1263D8EA5764}" {
           m_sTargetFactions "US,FIA"
           m_fFlareHeight 60
+          m_bDebugMode 0
          }
          SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
           m_bShowDebugShapesInWorkbench 0
@@ -5103,6 +5127,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
          DXTR_SentryFlareLogicComponent "{6ACF12659FEA9171}" {
           m_sTargetFactions "US,FIA"
           m_fFlareHeight 60
+          m_bDebugMode 0
          }
          SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
           m_sFactionKey "USSR"
@@ -5139,6 +5164,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
          DXTR_SentryFlareLogicComponent "{6ACF1263D8EA5764}" {
           m_sTargetFactions "US,FIA"
           m_fFlareHeight 60
+          m_bDebugMode 0
          }
          SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
           m_bShowDebugShapesInWorkbench 0
@@ -5671,6 +5697,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
             DXTR_SentryFlareLogicComponent "{6AD23994524ED570}" {
              m_sTargetFactions "US,FIA"
              m_fFlareHeight 60
+             m_bDebugMode 0
             }
             SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
              m_sFactionKey "USSR"
@@ -5693,24 +5720,24 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
                m_aActionsOnDestroy {
                 SCR_ScenarioFrameworkActionAI "{6AD3144EF9B3E3A8}" {
                  m_Getter SCR_ScenarioFrameworkGetEntityByName "{6AD3144EC0A028A4}" {
-                  m_sEntityName "USSRSlotAI_1706_02"
+                  m_sEntityName "a0_USSRSlotAI_1706_02"
                  }
                  m_aAIActions {
                   SCR_ScenarioFrameworkAIAddWaypoint "{6AD3144ED7B8CBF1}" {
                    m_Getter SCR_ScenarioFrameworkGetEntityByName "{6AD3144E2F64C450}" {
-                    m_sEntityName "l1706_WP09_RTB"
+                    m_sEntityName "a0_l1706_WP09_RTB"
                    }
                    m_bAddOnTopOfQueue 1
                    m_bClearPreviousWaypoints 1
                   }
                   SCR_ScenarioFrameworkAIAddWaypoint "{6AD373C0B72BC573}" {
                    m_Getter SCR_ScenarioFrameworkGetEntityByName "{6AD373C0972D1C67}" {
-                    m_sEntityName "l1706_WP10_GetOut"
+                    m_sEntityName "a0_l1706_WP10_GetOut"
                    }
                   }
                   SCR_ScenarioFrameworkAIAddWaypoint "{6AD373C0BCA540B0}" {
                    m_Getter SCR_ScenarioFrameworkGetEntityByName "{6AD373C093EE4CCF}" {
-                    m_sEntityName "l1706_WP11_Defend"
+                    m_sEntityName "a0_l1706_WP11_Defend"
                    }
                   }
                  }
@@ -5721,8 +5748,8 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
              m_sObjectToSpawn "{DCB41B3746FDD1BE}Prefabs/Characters/Factions/OPFOR/USSR_Army/Character_USSR_Rifleman.et"
              m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{6AD424DC52A8F963}" {
               m_aLayerName {
-               "l1706_WP01_GetInNearest"
-               "l1706_WP01_Cycle"
+               "a0_l1706_WP01_GetInNearest"
+               "a0_l1706_WP01_Cycle"
               }
              }
             }
@@ -5735,6 +5762,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
             DXTR_SentryFlareLogicComponent "{6AD23994524ED570}" {
              m_sTargetFactions "US,FIA"
              m_fFlareHeight 60
+             m_bDebugMode 0
             }
             SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
              m_sFactionKey "USSR"
@@ -5755,8 +5783,8 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
              m_sObjectToSpawn "{DCB41B3746FDD1BE}Prefabs/Characters/Factions/OPFOR/USSR_Army/Character_USSR_Rifleman.et"
              m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{6AD424DC52A8F963}" {
               m_aLayerName {
-               "l1706_WP01_GetInNearest"
-               "l1706_WP01_Cycle"
+               "a0_l1706_WP01_GetInNearest"
+               "a0_l1706_WP01_Cycle"
               }
              }
             }
@@ -5802,6 +5830,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
             DXTR_SentryFlareLogicComponent "{6AD23994524ED570}" {
              m_sTargetFactions "US,FIA"
              m_fFlareHeight 60
+             m_bDebugMode 0
             }
             SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
              m_sFactionKey "USSR"
@@ -5866,6 +5895,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
             DXTR_SentryFlareLogicComponent "{6AD23994524ED570}" {
              m_sTargetFactions "US,FIA"
              m_fFlareHeight 60
+             m_bDebugMode 0
             }
             SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
              m_sFactionKey "USSR"
@@ -5934,6 +5964,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
          DXTR_SentryFlareLogicComponent "{6ACF1263D8EA5764}" {
           m_sTargetFactions "US,FIA"
           m_fFlareHeight 60
+          m_bDebugMode 0
          }
          SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
           m_bShowDebugShapesInWorkbench 0
@@ -5968,6 +5999,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
          DXTR_SentryFlareLogicComponent "{6ACF12659FEA9171}" {
           m_sTargetFactions "US,FIA"
           m_fFlareHeight 60
+          m_bDebugMode 0
          }
          SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
           m_sFactionKey "USSR"
@@ -5993,6 +6025,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
          DXTR_SentryFlareLogicComponent "{6ACF1263D8EA5764}" {
           m_sTargetFactions "US,FIA"
           m_fFlareHeight 60
+          m_bDebugMode 0
          }
          SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
           m_bShowDebugShapesInWorkbench 0
@@ -6016,6 +6049,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
          DXTR_SentryFlareLogicComponent "{6ACF12659FEA9171}" {
           m_sTargetFactions "US,FIA"
           m_fFlareHeight 60
+          m_bDebugMode 0
          }
          SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
           m_sFactionKey "USSR"
@@ -6052,6 +6086,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
          DXTR_SentryFlareLogicComponent "{6ACF1263D8EA5764}" {
           m_sTargetFactions "US,FIA"
           m_fFlareHeight 60
+          m_bDebugMode 0
          }
          SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
           m_bShowDebugShapesInWorkbench 0
@@ -6181,6 +6216,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
          DXTR_SentryFlareLogicComponent "{6ACF12659FEA9171}" {
           m_sTargetFactions "US,FIA"
           m_fFlareHeight 60
+          m_bDebugMode 0
          }
          SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
           m_sFactionKey "USSR"
@@ -6195,17 +6231,6 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
            }
           }
           m_iDynamicDespawnRange 600
-          m_aPlugins {
-           SCR_ScenarioFrameworkPluginOnDestroyEvent "{6ACF126013CC42C6}" {
-            m_aActionsOnDestroy {
-             SCR_ScenarioFrameworkActionSpawnObjects "{6ACF12601993DA5E}" {
-              m_aNameOfObjectsToSpawnOnActivation {
-               "a0_USSRSlotAI_1705_QRF_06"
-              }
-             }
-            }
-           }
-          }
           m_sObjectToSpawn "{0931E70E253F9606}Prefabs/Groups/OPFOR/DXTR_Group_USSR_SentryTeam.et"
          }
         }
@@ -6216,6 +6241,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
          DXTR_SentryFlareLogicComponent "{6ACF1263D8EA5764}" {
           m_sTargetFactions "US,FIA"
           m_fFlareHeight 60
+          m_bDebugMode 0
          }
          SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
           m_sFactionKey "USSR"
@@ -6240,6 +6266,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
          DXTR_SentryFlareLogicComponent "{6ACF12659FEA9171}" {
           m_sTargetFactions "US,FIA"
           m_fFlareHeight 60
+          m_bDebugMode 0
          }
          SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
           m_sFactionKey "USSR"
@@ -6274,17 +6301,6 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
            }
           }
           m_iDynamicDespawnRange 600
-          m_aPlugins {
-           SCR_ScenarioFrameworkPluginOnDestroyEvent "{6ACF120C8BDDEBB9}" {
-            m_aActionsOnDestroy {
-             SCR_ScenarioFrameworkActionSpawnObjects "{6ACF120C90950094}" {
-              m_aNameOfObjectsToSpawnOnActivation {
-               "a0_USSRSlotAI_1705_QRF_05"
-              }
-             }
-            }
-           }
-          }
           m_sObjectToSpawn "{E552DABF3636C2AD}Prefabs/Groups/OPFOR/Group_USSR_RifleSquad.et"
          }
         }
@@ -6316,6 +6332,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
          DXTR_SentryFlareLogicComponent "{6ACF12659FEA9171}" {
           m_sTargetFactions "US,FIA"
           m_fFlareHeight 60
+          m_bDebugMode 0
          }
          SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
           m_sFactionKey "USSR"
@@ -6349,6 +6366,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
          DXTR_SentryFlareLogicComponent "{6ACF1263D8EA5764}" {
           m_sTargetFactions "US,FIA"
           m_fFlareHeight 60
+          m_bDebugMode 0
          }
          SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
           m_bShowDebugShapesInWorkbench 0
@@ -6431,6 +6449,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
          DXTR_SentryFlareLogicComponent "{6ACF12659FEA9171}" {
           m_sTargetFactions "US,FIA"
           m_fFlareHeight 60
+          m_bDebugMode 0
          }
          SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
           m_sFactionKey "USSR"
@@ -6464,6 +6483,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
          DXTR_SentryFlareLogicComponent "{6ACF1263D8EA5764}" {
           m_sTargetFactions "US,FIA"
           m_fFlareHeight 60
+          m_bDebugMode 0
          }
          SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
           m_bShowDebugShapesInWorkbench 0
