@@ -28,7 +28,7 @@ class DXTR_KolguyevCampaignSaveData : JsonApiStruct
 	}
 }
 
-[ComponentEditorProps(category: "DXTR/GameMode", description: "Tracks multi-act campaign completion via JSON and enforces Act prerequisites.")]
+[ComponentEditorProps(category: "DXTR/GameMode", description: "Tracks multi-act campaign completion via JSON, enforces Act prerequisites, and activates additive a0_-a4_ threat layers.")]
 class DXTR_CampaignProgressComponentClass : SCR_BaseGameModeComponentClass
 {
 }
@@ -36,12 +36,12 @@ class DXTR_CampaignProgressComponentClass : SCR_BaseGameModeComponentClass
 class DXTR_CampaignProgressComponent : SCR_BaseGameModeComponent
 {
 	[Attribute("Act01", UIWidgets.ComboBox, "Select which Act this Mission Header represents.", "", {
-		new ParamEnum("Act01 - Skalisty Island", "Act01"),
+		new ParamEnum("Act01 - Skalisty Island (FOB)", "Act01"),
 		new ParamEnum("Act02 - Udarnik", "Act02"),
 		new ParamEnum("Act03 - Ugoldar", "Act03"),
 		new ParamEnum("Act04 - Gorshkovo", "Act04"),
 		new ParamEnum("Act05 - Mineraly", "Act05"),
-		new ParamEnum("Act06 - Airfield Finale", "Act06")
+		new ParamEnum("Act06 - Airfield Diversion", "Act06")
 	})]
 	protected string m_sCurrentActID;
 
@@ -51,8 +51,11 @@ class DXTR_CampaignProgressComponent : SCR_BaseGameModeComponent
 	[Attribute("true", UIWidgets.CheckBox, "Automatically record this Act as completed when the scenario ends in victory.")]
 	protected bool m_bAutoSaveOnVictory;
 
-	[Attribute("true", UIWidgets.CheckBox, "Reset the entire campaign JSON back to fresh state once Act06 (Airfield) is completed.")]
+	[Attribute("false", UIWidgets.CheckBox, "Reset the entire campaign JSON back to fresh state once all main Acts are completed.")]
 	protected bool m_bResetCampaignAfterFinale;
+
+	[Attribute("-1", UIWidgets.EditBox, "Force Threat Tier for solo testing (-1 = Auto, 0 = a0 Base, 1 = +a1 Green, 2 = +a2 Yellow, 3 = +a3 Orange, 4 = +a4 Red)")]
+	protected int m_iDebugForceThreatTier;
 
 	protected ref DXTR_KolguyevCampaignSaveData m_CampaignData;
 
@@ -84,6 +87,8 @@ class DXTR_CampaignProgressComponent : SCR_BaseGameModeComponent
 		{
 			Print(string.Format("[DXTR Campaign] Prerequisites verified for '%1'. Act active.", m_sCurrentActID), LogLevel.NORMAL);
 		}
+
+		ConfigureActiveActAndThreatLayers();
 	}
 
 	override void OnGameModeEnd(SCR_GameModeEndData data)
@@ -97,6 +102,111 @@ class DXTR_CampaignProgressComponent : SCR_BaseGameModeComponent
 		{
 			MarkActCompleted(m_sCurrentActID);
 		}
+	}
+
+	//------------------------------------------------------------------------------------------------
+	//! Determines active target Area and Threat Tier (0-4), then activates matching a0_-a4_ layers
+	void ConfigureActiveActAndThreatLayers()
+	{
+		if (!Replication.IsServer())
+			return;
+
+		string targetAreaName = GetAreaNameForAct(m_sCurrentActID);
+		if (targetAreaName.IsEmpty())
+			return;
+
+		int tier = m_iDebugForceThreatTier;
+
+		if (tier < 0)
+		{
+			if (m_sCurrentActID == "Act01")
+			{
+				// Act 01 (Skalisty Island): Scale a0_-a4_ by connected player count
+				int playerCount = 1;
+				PlayerManager pm = GetGame().GetPlayerManager();
+				if (pm)
+					playerCount = pm.GetPlayerCount();
+
+				if (playerCount <= 2)
+					tier = 0; // a0_ Base
+				else if (playerCount <= 4)
+					tier = 1; // + a1_ Green
+				else if (playerCount <= 6)
+					tier = 2; // + a2_ Yellow
+				else if (playerCount <= 8)
+					tier = 3; // + a3_ Orange
+				else
+					tier = 4; // + a4_ Red
+			}
+			else
+			{
+				// Acts 02-06 (Mainland): Scale a0_-a4_ by Soviet Alert Level (mines completed minus Airfield diversion)
+				tier = GetSovietAlertLevel(m_CampaignData.m_bAct06_Airfield);
+			}
+		}
+
+		ApplyThreatLayersToArea(targetAreaName, tier);
+	}
+
+	//------------------------------------------------------------------------------------------------
+	//! Iterates direct child layers of areaName and initializes any layer prefixed with a0_..a<maxTier>_
+	void ApplyThreatLayersToArea(string areaName, int maxTier)
+	{
+		IEntity areaEnt = GetGame().GetWorld().FindEntityByName(areaName);
+		if (!areaEnt)
+		{
+			Print(string.Format("[DXTR Campaign] Target Area '%1' not found in world.", areaName), LogLevel.WARNING);
+			return;
+		}
+
+		int activatedCount = 0;
+		IEntity child = areaEnt.GetChildren();
+		while (child)
+		{
+			string childName = child.GetName();
+			int layerTier = GetPrefixTier(childName);
+
+			// Activate if layer has no tier prefix (always-on) or if its tier <= maxTier
+			if (layerTier == -1 || layerTier <= maxTier)
+			{
+				SCR_ScenarioFrameworkLayerBase sfLayer = SCR_ScenarioFrameworkLayerBase.Cast(child.FindComponent(SCR_ScenarioFrameworkLayerBase));
+				if (sfLayer)
+				{
+					sfLayer.Init(null, SCR_ScenarioFrameworkEActivationType.ON_TRIGGER_ACTIVATION);
+					activatedCount++;
+				}
+			}
+
+			child = child.GetSibling();
+		}
+
+		Print(string.Format("[DXTR Campaign] Area '%1' initialized at Threat Tier %2 (%3 layers active).", areaName, maxTier, activatedCount), LogLevel.NORMAL);
+	}
+
+	//------------------------------------------------------------------------------------------------
+	protected int GetPrefixTier(string layerName)
+	{
+		if (layerName.StartsWith("a0_")) return 0;
+		if (layerName.StartsWith("a1_")) return 1;
+		if (layerName.StartsWith("a2_")) return 2;
+		if (layerName.StartsWith("a3_")) return 3;
+		if (layerName.StartsWith("a4_")) return 4;
+		return -1;
+	}
+
+	//------------------------------------------------------------------------------------------------
+	protected string GetAreaNameForAct(string actID)
+	{
+		switch (actID)
+		{
+			case "Act01": return "a1700_SkalistyIsland";
+			case "Act02": return "a0300_Udarnik";
+			case "Act03": return "a0400_Ugoldar";
+			case "Act04": return "a0500_Gorshkovo";
+			case "Act05": return "a1100_Mineraly";
+			case "Act06": return "a0100_Airfield";
+		}
+		return string.Empty;
 	}
 
 	//------------------------------------------------------------------------------------------------
@@ -115,20 +225,44 @@ class DXTR_CampaignProgressComponent : SCR_BaseGameModeComponent
 			case "Act03": m_CampaignData.m_bAct03_Ugoldar = true; break;
 			case "Act04": m_CampaignData.m_bAct04_Gorshkovo = true; break;
 			case "Act05": m_CampaignData.m_bAct05_Mineraly = true; break;
-			case "Act06":
-			{
-				m_CampaignData.m_bAct06_Airfield = true;
-				if (m_bResetCampaignAfterFinale)
-				{
-					Print("[DXTR Campaign] Finale (Act06) completed! Resetting campaign progression for next cycle.", LogLevel.NORMAL);
-					m_CampaignData.ResetAll();
-				}
-				break;
-			}
+			case "Act06": m_CampaignData.m_bAct06_Airfield = true; break;
+		}
+
+		if (m_bResetCampaignAfterFinale && m_CampaignData.m_bAct01_Skalisty
+			&& m_CampaignData.m_bAct02_Udarnik && m_CampaignData.m_bAct03_Ugoldar
+			&& m_CampaignData.m_bAct04_Gorshkovo && m_CampaignData.m_bAct05_Mineraly)
+		{
+			Print("[DXTR Campaign] All main objectives completed! Resetting campaign progression for next cycle.", LogLevel.NORMAL);
+			m_CampaignData.ResetAll();
 		}
 
 		SaveCampaignData();
 		Print(string.Format("[DXTR Campaign] Progress saved: '%1' marked COMPLETE.", actID), LogLevel.NORMAL);
+	}
+
+	//------------------------------------------------------------------------------------------------
+	int GetCompletedMainlandActsCount()
+	{
+		if (!m_CampaignData)
+			LoadCampaignData();
+
+		int count = 0;
+		if (m_CampaignData.m_bAct02_Udarnik) count++;
+		if (m_CampaignData.m_bAct03_Ugoldar) count++;
+		if (m_CampaignData.m_bAct04_Gorshkovo) count++;
+		if (m_CampaignData.m_bAct05_Mineraly) count++;
+
+		return count;
+	}
+
+	//------------------------------------------------------------------------------------------------
+	int GetSovietAlertLevel(bool decoyCompleted = false)
+	{
+		int alertLevel = GetCompletedMainlandActsCount();
+		if (decoyCompleted && alertLevel > 0)
+			alertLevel--;
+
+		return alertLevel;
 	}
 
 	//------------------------------------------------------------------------------------------------
@@ -140,17 +274,8 @@ class DXTR_CampaignProgressComponent : SCR_BaseGameModeComponent
 		if (actID == "Act01")
 			return true;
 
-		if (actID == "Act02" || actID == "Act03" || actID == "Act04" || actID == "Act05")
+		if (actID == "Act02" || actID == "Act03" || actID == "Act04" || actID == "Act05" || actID == "Act06")
 			return m_CampaignData.m_bAct01_Skalisty;
-
-		if (actID == "Act06")
-		{
-			return m_CampaignData.m_bAct01_Skalisty
-				&& m_CampaignData.m_bAct02_Udarnik
-				&& m_CampaignData.m_bAct03_Ugoldar
-				&& m_CampaignData.m_bAct04_Gorshkovo
-				&& m_CampaignData.m_bAct05_Mineraly;
-		}
 
 		return false;
 	}
@@ -161,23 +286,12 @@ class DXTR_CampaignProgressComponent : SCR_BaseGameModeComponent
 		if (!m_CampaignData)
 			LoadCampaignData();
 
-		if (!m_CampaignData.m_bAct01_Skalisty)
-			return "Act01";
-
-		if (!m_CampaignData.m_bAct02_Udarnik)
-			return "Act02";
-
-		if (!m_CampaignData.m_bAct03_Ugoldar)
-			return "Act03";
-
-		if (!m_CampaignData.m_bAct04_Gorshkovo)
-			return "Act04";
-
-		if (!m_CampaignData.m_bAct05_Mineraly)
-			return "Act05";
-
-		if (!m_CampaignData.m_bAct06_Airfield)
-			return "Act06";
+		if (!m_CampaignData.m_bAct01_Skalisty) return "Act01";
+		if (!m_CampaignData.m_bAct02_Udarnik) return "Act02";
+		if (!m_CampaignData.m_bAct03_Ugoldar) return "Act03";
+		if (!m_CampaignData.m_bAct04_Gorshkovo) return "Act04";
+		if (!m_CampaignData.m_bAct05_Mineraly) return "Act05";
+		if (!m_CampaignData.m_bAct06_Airfield) return "Act06";
 
 		return "Act01";
 	}
@@ -202,9 +316,7 @@ class DXTR_CampaignProgressComponent : SCR_BaseGameModeComponent
 		m_CampaignData = new DXTR_KolguyevCampaignSaveData();
 
 		if (FileIO.FileExists(m_sSaveFilePath))
-		{
 			m_CampaignData.LoadFromFile(m_sSaveFilePath);
-		}
 		else
 		{
 			m_CampaignData.ResetAll();
@@ -227,7 +339,7 @@ class DXTR_CampaignProgressComponent : SCR_BaseGameModeComponent
 		if (!m_CampaignData)
 			return;
 
-		Print(string.Format("[DXTR Campaign Status] Act01(Skalisty): %1 | Act02(Udarnik): %2 | Act03(Ugoldar): %3 | Act04(Gorshkovo): %4 | Act05(Mineraly): %5 | Act06(Airfield): %6",
+		Print(string.Format("[DXTR Campaign Status] Act01(Skalisty): %1 | Act02(Udarnik): %2 | Act03(Ugoldar): %3 | Act04(Gorshkovo): %4 | Act05(Mineraly): %5 | Act06(AirfieldDiversion): %6",
 			m_CampaignData.m_bAct01_Skalisty,
 			m_CampaignData.m_bAct02_Udarnik,
 			m_CampaignData.m_bAct03_Ugoldar,

@@ -7327,6 +7327,81 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
           }
           coords -1159.697 -37.228 643.798
          }
+         USSRSlotAI25 {
+          components {
+           DXTR_SentryFlareLogicComponent "{6AEF6DB410B1432C}" {
+            m_sTargetFactions "US,FIA,PATRIOT"
+            m_fFlareHeight 60
+           }
+           SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+            m_SpawnChildren RANDOM_BASED_ON_PLAYERS_COUNT
+            m_sFactionKey "USSR"
+            m_iRandomPercent 50
+            m_bShowDebugShapesInWorkbench 0
+            m_eActivationType ON_TRIGGER_ACTIVATION
+            m_aActivationActions {
+             SCR_ScenarioFrameworkActionIncrementCounter "{6A2777971C80A19C}" {
+              m_sCounterName "USSRSpawnCounter_1"
+             }
+            }
+            m_bDynamicDespawn 1
+            m_iDynamicDespawnRange 300
+            m_bRandomizePerFaction 1
+            m_eEntityCatalogType GROUP
+            m_sWPToSpawn "{B3E7B8DC2BAB8ACC}Prefabs/AI/Waypoints/AIWaypoint_SearchAndDestroy.et"
+           }
+          }
+          coords -1531.396 -42.056 680.584
+         }
+         USSRSlotAI28 {
+          components {
+           DXTR_SentryFlareLogicComponent "{6AEF6DB40C812E81}" {
+            m_sTargetFactions "US,FIA,PATRIOT"
+            m_fFlareHeight 60
+           }
+           SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+            m_SpawnChildren RANDOM_BASED_ON_PLAYERS_COUNT
+            m_sFactionKey "USSR"
+            m_iRandomPercent 50
+            m_bShowDebugShapesInWorkbench 0
+            m_eActivationType ON_TRIGGER_ACTIVATION
+            m_aActivationActions {
+             SCR_ScenarioFrameworkActionIncrementCounter "{6A2777971C80A19C}" {
+              m_sCounterName "USSRSpawnCounter_1"
+             }
+            }
+            m_bDynamicDespawn 1
+            m_iDynamicDespawnRange 300
+            m_sObjectToSpawn "{CB58D90EA14430AD}Prefabs/Groups/OPFOR/Group_USSR_SentryTeam.et"
+            m_sWPToSpawn "{B3E7B8DC2BAB8ACC}Prefabs/AI/Waypoints/AIWaypoint_SearchAndDestroy.et"
+           }
+          }
+          coords -1348.488 -55.968 747.194
+         }
+         USSRSlotAI29 {
+          components {
+           DXTR_SentryFlareLogicComponent "{6AEF6DB6339D57E8}" {
+            m_sTargetFactions "US,FIA,PATRIOT"
+            m_fFlareHeight 60
+           }
+           SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+            m_SpawnChildren RANDOM_BASED_ON_PLAYERS_COUNT
+            m_sFactionKey "USSR"
+            m_iRandomPercent 50
+            m_bShowDebugShapesInWorkbench 0
+            m_eActivationType ON_TRIGGER_ACTIVATION
+            m_aActivationActions {
+             SCR_ScenarioFrameworkActionIncrementCounter "{6A2777971C80A19C}" {
+              m_sCounterName "USSRSpawnCounter_1"
+             }
+            }
+            m_bDynamicDespawn 1
+            m_iDynamicDespawnRange 300
+            m_sObjectToSpawn "{CB58D90EA14430AD}Prefabs/Groups/OPFOR/Group_USSR_SentryTeam.et"
+           }
+          }
+          coords -1623.885 -54.617 484.059
+         }
         }
         $grp GenericEntity : "{D183AFE8DAF9793D}Prefabs/Systems/ScenarioFramework/Components/SlotPlayerTrigger.et" {
          USSRSpawnTrigger1 {
@@ -7408,6 +7483,29 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
            }
           }
           coords -1135.534 -19.459 648.334
+         }
+         USSRSpawnTrigger5 {
+          components {
+           SCR_ScenarioFrameworkSlotTrigger "{5A4B5098DE424991}" {
+            m_bShowDebugShapesInWorkbench 0
+            m_aPlugins {
+             SCR_ScenarioFrameworkPluginTrigger "{5AC53D73FCB1F805}" {
+              m_fAreaRadius 100
+              m_bOnce 1
+              m_aEntityEnteredActions {
+               SCR_ScenarioFrameworkActionSpawnObjects "{6AA33259FD11C410}" {
+                m_aNameOfObjectsToSpawnOnActivation {
+                 "USSRSlotAI25"
+                 "USSRSlotAI28"
+                 "USSRSlotAI29"
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+          coords -973.013 -66.804 952.476
          }
         }
        }
