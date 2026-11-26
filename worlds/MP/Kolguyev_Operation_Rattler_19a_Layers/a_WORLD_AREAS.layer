@@ -5754,14 +5754,12 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
         coords 0 0 0
         {
          $grp GenericEntity : "{EBD91177954E8236}Prefabs/Systems/ScenarioFramework/Components/SlotWaypoint.et" {
-          a0_l1706_WP01_GetInNearest {
+          a0_l1706_WP01_GetInNearest_01 {
            components {
             SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
              m_sFactionKey "USSR"
              m_bShowDebugShapesInWorkbench 0
              m_bExcludeFromDynamicDespawn 1
-             m_sID "a0_ll1706_WP_GetInNearest"
-             m_sOverrideObjectDisplayName "a0_ll1706_WP_GetInNearest"
              m_Waypoint SCR_ScenarioFrameworkWaypointGetInNearest "{6AD2399536BCC7F3}" {
               m_fCompletionRadius 10
               m_fHoldingTime 15
@@ -5771,7 +5769,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
            }
            coords 370.514 -32.748 831.89
           }
-          a0_l1706_WP01_GetInNearest2 {
+          a0_l1706_WP01_GetInNearest_02 {
            components {
             SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
              m_bExcludeFromDynamicDespawn 1
@@ -5784,7 +5782,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
          }
         }
        }
-       a0_l1706_Patrol_V01_Slots {
+       a0_l1706_Patrol_V01_Slots_01 {
         components {
          SCR_ScenarioFrameworkLayerBase "{5A2283EA2A0B4B14}" {
           m_bExcludeFromDynamicDespawn 1
@@ -5850,7 +5848,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
              m_sObjectToSpawn "{DCB41B3746FDD1BE}Prefabs/Characters/Factions/OPFOR/USSR_Army/Character_USSR_Rifleman.et"
              m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{6AD424DC52A8F963}" {
               m_aLayerName {
-               "a0_l1706_WP01_GetInNearest"
+               "a0_l1706_WP01_GetInNearest_01"
                "a0_l1706_WP01_Cycle"
               }
              }
@@ -5886,7 +5884,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
              m_sObjectToSpawn "{DCB41B3746FDD1BE}Prefabs/Characters/Factions/OPFOR/USSR_Army/Character_USSR_Rifleman.et"
              m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{6AD424DC52A8F963}" {
               m_aLayerName {
-               "a0_l1706_WP01_GetInNearest"
+               "a0_l1706_WP01_GetInNearest_01"
                "a0_l1706_WP01_Cycle"
               }
              }
@@ -5919,7 +5917,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
          }
         }
        }
-       a0_l1706_Patrol_V01_Slots2 {
+       a0_l1706_Patrol_V01_Slots_02 {
         components {
          SCR_ScenarioFrameworkLayerBase "{5A2283EA2A0B4B14}" {
           m_bExcludeFromDynamicDespawn 1
@@ -5929,7 +5927,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
         angles 0 -12.416 0
         {
          $grp GenericEntity : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
-          a0_USSRSlotAI_1706_3 {
+          a0_USSRSlotAI_1706_03 {
            components {
             DXTR_SentryFlareLogicComponent "{6AD23994524ED570}" {
              m_sTargetFactions "US,FIA"
@@ -5985,7 +5983,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
              m_sObjectToSpawn "{DCB41B3746FDD1BE}Prefabs/Characters/Factions/OPFOR/USSR_Army/Character_USSR_Rifleman.et"
              m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{6AD424DC52A8F963}" {
               m_aLayerName {
-               "a0_l1706_WP01_GetInNearest2"
+               "a0_l1706_WP01_GetInNearest_02"
                "a0_l1706_WP01_Cycle"
               }
              }
@@ -5995,7 +5993,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
            coords 9.616 0.075 -9.481
            angles 0 132.06 0
           }
-          a0_USSRSlotAI_1706_4 {
+          a0_USSRSlotAI_1706_04 {
            components {
             DXTR_SentryFlareLogicComponent "{6AD23994524ED570}" {
              m_sTargetFactions "US,FIA"
@@ -6021,7 +6019,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
              m_sObjectToSpawn "{DCB41B3746FDD1BE}Prefabs/Characters/Factions/OPFOR/USSR_Army/Character_USSR_Rifleman.et"
              m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{6AD424DC52A8F963}" {
               m_aLayerName {
-               "a0_l1706_WP01_GetInNearest2"
+               "a0_l1706_WP01_GetInNearest_02"
                "a0_l1706_WP01_Cycle"
               }
              }
@@ -6032,7 +6030,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
            angles 0 132.06 0
           }
          }
-         GenericEntity a0_USSRSlot_1706_2 : "{AA01691FDC4E9167}Prefabs/Systems/ScenarioFramework/Components/Slot.et" {
+         GenericEntity a0_USSRSlot_1706_02 : "{AA01691FDC4E9167}Prefabs/Systems/ScenarioFramework/Components/Slot.et" {
           components {
            SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
             m_sFactionKey "USSR"
