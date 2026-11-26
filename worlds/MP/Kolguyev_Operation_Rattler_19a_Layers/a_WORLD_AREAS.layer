@@ -4779,6 +4779,34 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
         }
         coords -2.376 -33.28 -624.779
        }
+       a0_USSlotPlayerTrigger_1701_04 {
+        components {
+         SCR_ScenarioFrameworkSlotTrigger "{5A4B5098DE424991}" {
+          Enabled 0
+          m_sFactionKey "US"
+          m_bShowDebugShapesInWorkbench 0
+          m_aActivationActions {
+           SCR_ScenarioFrameworkActionWaitAndExecute "{6AF410433A2C9C4A}" {
+            m_iDelayInSeconds 1
+            m_iDelayInSecondsMax 2
+           }
+          }
+          m_aPlugins {
+           SCR_ScenarioFrameworkPluginTrigger "{5AC53D73FCB1F805}" {
+            m_fAreaRadius 400
+            m_sActivatedByThisFaction "US"
+            m_aFinishedActions {
+             SCR_ScenarioFrameworkActionEndMission "{6AF41043EBDEBDB2}" {
+              m_bOverrideGameOverType 1
+              m_eOverriddenGameOverType VICTORY
+             }
+            }
+           }
+          }
+         }
+        }
+        coords -44.894 0.158 -187.741
+       }
       }
      }
     }
@@ -4860,6 +4888,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
            }
           }
           m_sObjectToSpawn "{0931E70E253F9606}Prefabs/Groups/OPFOR/DXTR_Group_USSR_SentryTeam.et"
+          m_eAISkill VETERAN
          }
         }
         coords -55.1 -0.991 -143.922
@@ -4885,6 +4914,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           }
           m_iDynamicDespawnRange 600
           m_sObjectToSpawn "{0931E70E253F9606}Prefabs/Groups/OPFOR/DXTR_Group_USSR_SentryTeam.et"
+          m_eAISkill VETERAN
          }
         }
         coords 39.971 0.302 36.171
@@ -4910,6 +4940,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           }
           m_iDynamicDespawnRange 600
           m_sObjectToSpawn "{0931E70E253F9606}Prefabs/Groups/OPFOR/DXTR_Group_USSR_SentryTeam.et"
+          m_eAISkill VETERAN
          }
         }
         coords -9.936 0.159 -96.149
@@ -4946,6 +4977,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
            }
           }
           m_sObjectToSpawn "{0931E70E253F9606}Prefabs/Groups/OPFOR/DXTR_Group_USSR_SentryTeam.et"
+          m_eAISkill VETERAN
          }
         }
         coords -1093.623 -4.813 42.834
@@ -4971,6 +5003,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           }
           m_iDynamicDespawnRange 600
           m_sObjectToSpawn "{0931E70E253F9606}Prefabs/Groups/OPFOR/DXTR_Group_USSR_SentryTeam.et"
+          m_eAISkill VETERAN
          }
         }
         coords -498.33 0.453 93.951
@@ -4996,6 +5029,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           }
           m_iDynamicDespawnRange 600
           m_sObjectToSpawn "{0931E70E253F9606}Prefabs/Groups/OPFOR/DXTR_Group_USSR_SentryTeam.et"
+          m_eAISkill VETERAN
          }
         }
         coords -444.575 0.452 -103.336
@@ -5032,6 +5066,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
            }
           }
           m_sObjectToSpawn "{0931E70E253F9606}Prefabs/Groups/OPFOR/DXTR_Group_USSR_SentryTeam.et"
+          m_eAISkill VETERAN
          }
         }
         coords -224.469 -34.541 232.353
@@ -5068,6 +5103,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
            }
           }
           m_sObjectToSpawn "{0931E70E253F9606}Prefabs/Groups/OPFOR/DXTR_Group_USSR_SentryTeam.et"
+          m_eAISkill VETERAN
          }
         }
         coords 539.899 -18.939 962.095
@@ -5093,6 +5129,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           }
           m_iDynamicDespawnRange 600
           m_sObjectToSpawn "{0931E70E253F9606}Prefabs/Groups/OPFOR/DXTR_Group_USSR_SentryTeam.et"
+          m_eAISkill VETERAN
          }
         }
         coords 428.597 15.971 531.398
@@ -5118,6 +5155,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           }
           m_iDynamicDespawnRange 600
           m_sObjectToSpawn "{0931E70E253F9606}Prefabs/Groups/OPFOR/DXTR_Group_USSR_SentryTeam.et"
+          m_eAISkill VETERAN
          }
         }
         coords 329.428 -3.285 220.811
@@ -5154,6 +5192,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
            }
           }
           m_sObjectToSpawn "{0931E70E253F9606}Prefabs/Groups/OPFOR/DXTR_Group_USSR_SentryTeam.et"
+          m_eAISkill VETERAN
          }
         }
         coords 80.704 1.127 -504.74
@@ -5190,9 +5229,56 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
            }
           }
           m_sObjectToSpawn "{0931E70E253F9606}Prefabs/Groups/OPFOR/DXTR_Group_USSR_SentryTeam.et"
+          m_eAISkill VETERAN
          }
         }
         coords -56.086 0.315 -33.911
+       }
+       a0_USSRSlotAI_1702_13 {
+        components {
+         SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+          m_sFactionKey "USSR"
+          m_bShowDebugShapesInWorkbench 0
+          m_aActivationActions {
+           SCR_ScenarioFrameworkActionWaitAndExecute "{6ADE29E71D389B4A}" {
+            m_iDelayInSeconds 1
+            m_iDelayInSecondsMax 3
+           }
+           SCR_ScenarioFrameworkActionIncrementCounter "{6AF357087B2724B0}" {
+            m_sCounterName "SpawnCounterUSSR"
+           }
+          }
+          m_iDynamicDespawnRange 500
+          m_bRandomizePerFaction 1
+          m_eEntityCatalogType GROUP
+          m_eAISkill VETERAN
+         }
+        }
+        coords 299.861 -32.716 817.716
+        angles 0 -112.545 0
+       }
+       a0_USSRSlotAI_1702_14 {
+        components {
+         SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+          m_sFactionKey "USSR"
+          m_bShowDebugShapesInWorkbench 0
+          m_eActivationType ON_TRIGGER_ACTIVATION
+          m_aActivationActions {
+           SCR_ScenarioFrameworkActionWaitAndExecute "{6ADE29E71D389B4A}" {
+            m_iDelayInSeconds 1
+            m_iDelayInSecondsMax 3
+           }
+           SCR_ScenarioFrameworkActionIncrementCounter "{6AF4105833427954}" {
+            m_sCounterName "SpawnCounterUSSR"
+           }
+          }
+          m_iDynamicDespawnRange 500
+          m_bRandomizePerFaction 1
+          m_eEntityCatalogType GROUP
+          m_eAISkill VETERAN
+         }
+        }
+        coords 240.048 -32.737 822.303
        }
       }
      }
@@ -5217,9 +5303,10 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
            }
           }
           m_sObjectToSpawn "{1A5F0D93609DA5DA}Prefabs/Groups/OPFOR/Group_USSR_ManeuverGroup.et"
+          m_eAISkill VETERAN
          }
         }
-        coords -894.005 -15.113 21.822
+        coords -894.005 -15.071 26.227
        }
        a0_USSRSlotAI_1705_QRF_02 {
         components {
@@ -5233,9 +5320,10 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
            }
           }
           m_sObjectToSpawn "{1A5F0D93609DA5DA}Prefabs/Groups/OPFOR/Group_USSR_ManeuverGroup.et"
+          m_eAISkill VETERAN
          }
         }
-        coords 513.912 -20.132 787.142
+        coords 484.479 6.837 666.248
        }
        a0_USSRSlotAI_1705_QRF_03 {
         components {
@@ -5249,9 +5337,10 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
            }
           }
           m_sObjectToSpawn "{1A5F0D93609DA5DA}Prefabs/Groups/OPFOR/Group_USSR_ManeuverGroup.et"
+          m_eAISkill VETERAN
          }
         }
-        coords -221.672 -19.883 121.393
+        coords -219.454 -19.884 121.393
        }
        a0_USSRSlotAI_1705_QRF_04 {
         components {
@@ -5265,6 +5354,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
            }
           }
           m_sObjectToSpawn "{1A5F0D93609DA5DA}Prefabs/Groups/OPFOR/Group_USSR_ManeuverGroup.et"
+          m_eAISkill VETERAN
          }
         }
         coords -7.686 -15.104 -286.406
@@ -5281,9 +5371,10 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
            }
           }
           m_sObjectToSpawn "{1A5F0D93609DA5DA}Prefabs/Groups/OPFOR/Group_USSR_ManeuverGroup.et"
+          m_eAISkill VETERAN
          }
         }
-        coords -90.935 0.441 -84.488
+        coords -90.935 0.44 -84.488
        }
        a0_USSRSlotAI_1705_QRF_06 {
         components {
@@ -5297,6 +5388,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
            }
           }
           m_sObjectToSpawn "{1A5F0D93609DA5DA}Prefabs/Groups/OPFOR/Group_USSR_ManeuverGroup.et"
+          m_eAISkill VETERAN
          }
         }
         coords -43.171 -0.874 -141.59
@@ -5331,6 +5423,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
        a0_USSRSlot_1703_05_01 {
         components {
          SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+          Enabled 0
           m_sFactionKey "USSR"
           m_bShowDebugShapesInWorkbench 0
           m_iDynamicDespawnRange 300
@@ -5415,8 +5508,8 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           m_sObjectToSpawn "{DF5CCB7C0FF049F4}Prefabs/Vehicles/Helicopters/Mi8MT/Mi8MT_unarmed_transport.et"
          }
         }
-        coords -26.105 -3.022 -110.037
-        angles -1.77 -59.853 -4.796
+        coords -26.029 -4.799 -109.972
+        angles 2.857 -60.249 -4.894
        }
        a0_USSRSlot_1703_08 {
         components {
@@ -5434,6 +5527,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
        a0_USSRSlot_1703_07_01 {
         components {
          SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+          Enabled 0
           m_sFactionKey "USSR"
           m_bShowDebugShapesInWorkbench 0
           m_iDynamicDespawnRange 300
@@ -5466,8 +5560,8 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           m_sObjectToSpawn "{DF5CCB7C0FF049F4}Prefabs/Vehicles/Helicopters/Mi8MT/Mi8MT_unarmed_transport.et"
          }
         }
-        coords 16.962 0.606 -11.165
-        angles -3.173 -133.949 0.576
+        coords 16.965 0.479 -11.165
+        angles -1.06 -133.928 0.575
        }
       }
      }
@@ -5752,6 +5846,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
                "a0_l1706_WP01_Cycle"
               }
              }
+             m_eAISkill VETERAN
             }
            }
            coords 9.619 0.118 -9.48
@@ -5787,6 +5882,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
                "a0_l1706_WP01_Cycle"
               }
              }
+             m_eAISkill VETERAN
             }
            }
            coords 7.018 0.15 -13.501
@@ -5885,6 +5981,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
                "a0_l1706_WP01_Cycle"
               }
              }
+             m_eAISkill VETERAN
             }
            }
            coords 9.616 0.075 -9.481
@@ -5920,6 +6017,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
                "a0_l1706_WP01_Cycle"
               }
              }
+             m_eAISkill VETERAN
             }
            }
            coords 7.017 0.074 -13.501
@@ -5990,6 +6088,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
            }
           }
           m_sObjectToSpawn "{0931E70E253F9606}Prefabs/Groups/OPFOR/DXTR_Group_USSR_SentryTeam.et"
+          m_eAISkill VETERAN
          }
         }
         coords -1123.784 -20.457 176.969
@@ -6015,6 +6114,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           }
           m_iDynamicDespawnRange 600
           m_sObjectToSpawn "{0931E70E253F9606}Prefabs/Groups/OPFOR/DXTR_Group_USSR_SentryTeam.et"
+          m_eAISkill VETERAN
          }
         }
         coords 100.635 -1.121 470.238
@@ -6040,6 +6140,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           }
           m_iDynamicDespawnRange 600
           m_sObjectToSpawn "{0931E70E253F9606}Prefabs/Groups/OPFOR/DXTR_Group_USSR_SentryTeam.et"
+          m_eAISkill VETERAN
          }
         }
         coords -658.16 -34.07 -195.056
@@ -6076,6 +6177,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
            }
           }
           m_sObjectToSpawn "{0931E70E253F9606}Prefabs/Groups/OPFOR/DXTR_Group_USSR_SentryTeam.et"
+          m_eAISkill VETERAN
          }
         }
         coords -650.809 -26.749 147.999
@@ -6112,6 +6214,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
            }
           }
           m_sObjectToSpawn "{0931E70E253F9606}Prefabs/Groups/OPFOR/DXTR_Group_USSR_SentryTeam.et"
+          m_eAISkill VETERAN
          }
         }
         coords 461.847 -25.577 908.987
@@ -6232,6 +6335,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           }
           m_iDynamicDespawnRange 600
           m_sObjectToSpawn "{0931E70E253F9606}Prefabs/Groups/OPFOR/DXTR_Group_USSR_SentryTeam.et"
+          m_eAISkill VETERAN
          }
         }
         coords -105.467 -6.207 -207.231
@@ -6257,6 +6361,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           }
           m_iDynamicDespawnRange 600
           m_sObjectToSpawn "{0931E70E253F9606}Prefabs/Groups/OPFOR/DXTR_Group_USSR_SentryTeam.et"
+          m_eAISkill VETERAN
          }
         }
         coords -172.655 2.231 -63.569
@@ -6282,6 +6387,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           }
           m_iDynamicDespawnRange 600
           m_sObjectToSpawn "{0931E70E253F9606}Prefabs/Groups/OPFOR/DXTR_Group_USSR_SentryTeam.et"
+          m_eAISkill VETERAN
          }
         }
         coords 46.695 0.865 56.124
@@ -6302,9 +6408,127 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           }
           m_iDynamicDespawnRange 600
           m_sObjectToSpawn "{E552DABF3636C2AD}Prefabs/Groups/OPFOR/Group_USSR_RifleSquad.et"
+          m_eAISkill VETERAN
          }
         }
         coords -50.815 0.002 -84.291
+       }
+      }
+     }
+    }
+    a0_l1707_Tasks {
+     coords -49.444 -0.009 -85.849
+     {
+      $grp GenericEntity : "{CDC0845AD90BA073}Prefabs/Systems/ScenarioFramework/Components/LayerTaskClearArea.et" {
+       a0_LayerTaskClearArea_1707_01 {
+        components {
+         SCR_ScenarioFrameworkLayerTaskClearArea "{5A6513F46D132331}" {
+          m_sTaskTitle "PRIORITY 1: SEIZE OPFOR FACILITY"
+          m_sTaskDescription "ESTABLISH FOB"
+          m_bCalculateProgressBarOnCompletedTasks 0
+          m_iNumberOfRequieredTasksToFinish 2
+          m_sSubtasksDescription "CLEAR AO"
+          m_sParentLayerTask "a0_LayerTaskClearArea_1707_0"
+          m_aTriggerActionsOnFinish {
+           SCR_ScenarioFrameworkActionWaitAndExecute "{6AF4104AF1FC55FD}" {
+            m_iDelayInSeconds 2
+            m_aActions {
+             SCR_ScenarioFrameworkActionShowPopupNotification "{6AF4104AF9374473}" {
+              m_sTitle "PRIORITY 1 OBJECTIVE COMPLETE"
+              m_sText "SECURE AND ESTABLISH FOB"
+              m_sFactionKey "US"
+             }
+             SCR_ScenarioFrameworkActionWaitAndExecute "{6AF410483525447C}" {
+              m_iDelayInSeconds 1
+              m_aActions {
+               SCR_ScenarioFrameworkActionSpawnObjects "{6AF4105200610B5D}" {
+                m_aNameOfObjectsToSpawnOnActivation {
+                 "a0_LayerTaskClearArea_1707_02"
+                 "a0_USSRSlotAI_1702_14"
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+        coords 0 0 0
+        {
+         GenericEntity a0_USSlotClearArea_1707_01 : "{E53456990A756229}Prefabs/Systems/ScenarioFramework/Components/SlotClearArea.et" {
+          components {
+           SCR_ScenarioFrameworkSlotClearArea "{5A633AF525D5B972}" {
+            m_sFactionKey "US"
+            m_bShowDebugShapesInWorkbench 0
+            m_aPlugins {
+             SCR_ScenarioFrameworkPluginTrigger "{5A633AF5368D26A3}" {
+              m_fAreaRadius 200
+              m_sActivatedByThisFaction "US"
+              m_fMinimumPlayersNeededPercentage 1
+             }
+            }
+            m_sTaskTitle "PRIORITY 1: CLEAR AO"
+            m_sTaskDescription "SEIZE AO AND ESTABLISH FOB"
+           }
+          }
+         }
+        }
+       }
+       a0_LayerTaskClearArea_1707_02 {
+        components {
+         SCR_ScenarioFrameworkLayerTaskClearArea "{5A6513F46D132331}" {
+          m_eActivationType ON_TRIGGER_ACTIVATION
+          m_sTaskTitle "PRIORITY 2: CLEAR AO"
+          m_sTaskDescription "CLEAR AO"
+          m_bCalculateProgressBarOnCompletedTasks 0
+          m_iNumberOfRequieredTasksToFinish 2
+          m_sSubtasksDescription "CLEAR AO"
+          m_sParentLayerTask "a0_LayerTaskClearArea_1707_0"
+          m_aTriggerActionsOnFinish {
+           SCR_ScenarioFrameworkActionWaitAndExecute "{6AF4104AF1FC55FD}" {
+            m_iDelayInSeconds 2
+            m_aActions {
+             SCR_ScenarioFrameworkActionShowPopupNotification "{6AF4104AF9374473}" {
+              m_sTitle "PRIORITY 1 OBJECTIVE COMPLETE"
+              m_sText "SECURE AND ESTABLISH FOB"
+              m_sFactionKey "US"
+             }
+             SCR_ScenarioFrameworkActionWaitAndExecute "{6AF410483525447C}" {
+              m_iDelayInSeconds 1
+              m_aActions {
+               SCR_ScenarioFrameworkActionEndMission "{6AF410521B4D57DF}" {
+                m_bOverrideGameOverType 1
+                m_eOverriddenGameOverType FACTION_VICTORY_SCORE
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+        coords 379.368 -20.65 862.396
+        {
+         GenericEntity a0_USSlotClearArea_1707_02 : "{E53456990A756229}Prefabs/Systems/ScenarioFramework/Components/SlotClearArea.et" {
+          components {
+           SCR_ScenarioFrameworkSlotClearArea "{5A633AF525D5B972}" {
+            m_sFactionKey "US"
+            m_bShowDebugShapesInWorkbench 0
+            m_aPlugins {
+             SCR_ScenarioFrameworkPluginTrigger "{5A633AF5368D26A3}" {
+              m_fAreaRadius 150
+              m_sActivatedByThisFaction "US"
+              m_fMinimumPlayersNeededPercentage 1
+             }
+            }
+            m_sTaskTitle "PRIORITY 2: CLEAR AO"
+            m_sTaskDescription "CLEAR OPFOR FROM AO"
+           }
+          }
+          coords 0 -10.615 0
+         }
+        }
        }
       }
      }
@@ -6886,6 +7110,11 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
         {
          GenericEntity USSRSlotAI_1001_01 : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
           components {
+           DXTR_SentryFlareLogicComponent "{6AF3570A9E191C19}" {
+            m_sTargetFactions "US,FIA"
+            m_fFlareHeight 60
+            m_bDebugMode 0
+           }
            SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
             m_bShowDebugShapesInWorkbench 0
             m_aActivationActions {
@@ -6934,6 +7163,11 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
         {
          GenericEntity USSRSlotAI_1001_02 : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
           components {
+           DXTR_SentryFlareLogicComponent "{6AF3570AF892F221}" {
+            m_sTargetFactions "US,FIA"
+            m_fFlareHeight 60
+            m_bDebugMode 0
+           }
            SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
             m_bShowDebugShapesInWorkbench 0
             m_aActivationActions {
@@ -6984,6 +7218,11 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
         {
          GenericEntity USSRSlotAI_1001_03 : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
           components {
+           DXTR_SentryFlareLogicComponent "{6AF3570ACE9FDFCE}" {
+            m_sTargetFactions "US,FIA"
+            m_fFlareHeight 60
+            m_bDebugMode 0
+           }
            SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
             m_bShowDebugShapesInWorkbench 0
             m_aActivationActions {
@@ -7034,6 +7273,11 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
         {
          GenericEntity USSRSlotAI_1001_04 : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
           components {
+           DXTR_SentryFlareLogicComponent "{6AF3570AD2F45510}" {
+            m_sTargetFactions "US,FIA"
+            m_fFlareHeight 60
+            m_bDebugMode 0
+           }
            SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
             m_bShowDebugShapesInWorkbench 0
             m_aActivationActions {
@@ -7083,6 +7327,11 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
         {
          GenericEntity USSRSlotAI_1001_05 : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
           components {
+           DXTR_SentryFlareLogicComponent "{6AF3570A2493B67A}" {
+            m_sTargetFactions "US,FIA"
+            m_fFlareHeight 60
+            m_bDebugMode 0
+           }
            SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
             m_bShowDebugShapesInWorkbench 0
             m_aActivationActions {

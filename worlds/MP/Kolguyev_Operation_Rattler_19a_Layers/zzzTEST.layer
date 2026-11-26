@@ -23,7 +23,6 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           m_iDelayInSecondsMax 3
          }
         }
-        m_bDynamicDespawn 1
         m_iDynamicDespawnRange 500
         m_bRandomizePerFaction 1
         m_eEntityCatalogType GROUP
