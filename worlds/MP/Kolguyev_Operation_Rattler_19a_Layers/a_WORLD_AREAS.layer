@@ -4676,10 +4676,12 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
        a0_USSlotPlayerTrigger_1701_01 {
         components {
          SCR_ScenarioFrameworkSlotTrigger "{5A4B5098DE424991}" {
+          m_sFactionKey "US"
           m_bShowDebugShapesInWorkbench 0
           m_aPlugins {
            SCR_ScenarioFrameworkPluginTrigger "{5AC53D73FCB1F805}" {
             m_fAreaRadius 100
+            m_sActivatedByThisFaction "US"
             m_bOnce 1
             m_aEntityEnteredActions {
              SCR_ScenarioFrameworkActionDeleteEntity "{6AEF1CF6D2F422D2}" {
@@ -4712,10 +4714,13 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
        a0_USSlotPlayerTrigger_1701_03 {
         components {
          SCR_ScenarioFrameworkSlotTrigger "{5A4B5098DE424991}" {
+          m_sFactionKey "US"
           m_bShowDebugShapesInWorkbench 0
           m_aPlugins {
            SCR_ScenarioFrameworkPluginTrigger "{5AC53D73FCB1F805}" {
             m_fAreaRadius 100
+            m_sActivatedByThisFaction "US"
+            m_bOnce 1
             m_aEntityEnteredActions {
              SCR_ScenarioFrameworkActionDeleteEntity "{6AEF1CF6D2F422D2}" {
               m_Getter SCR_ScenarioFrameworkGetEntityByName "{6AEF1CF624EB2FD8}" {
@@ -4734,7 +4739,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
              }
              SCR_ScenarioFrameworkActionDeleteEntity "{6AEF1CF0B5591AC2}" {
               m_Getter SCR_ScenarioFrameworkGetEntityByName "{6AEF1CF0BFFC5E0D}" {
-               m_sEntityName "a0_USSlotPlayerTrigger_1701_03"
+               m_sEntityName "a0_USSlotPlayerTrigger_1701_02"
               }
              }
             }
@@ -4747,10 +4752,13 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
        a0_USSlotPlayerTrigger_1701_02 {
         components {
          SCR_ScenarioFrameworkSlotTrigger "{5A4B5098DE424991}" {
+          m_sFactionKey "US"
           m_bShowDebugShapesInWorkbench 0
           m_aPlugins {
            SCR_ScenarioFrameworkPluginTrigger "{5AC53D73FCB1F805}" {
             m_fAreaRadius 100
+            m_sActivatedByThisFaction "US"
+            m_bOnce 1
             m_aEntityEnteredActions {
              SCR_ScenarioFrameworkActionDeleteEntity "{6AEF1CF6D2F422D2}" {
               m_Getter SCR_ScenarioFrameworkGetEntityByName "{6AEF1CF624EB2FD8}" {
@@ -6499,7 +6507,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
               m_aActions {
                SCR_ScenarioFrameworkActionEndMission "{6AF410521B4D57DF}" {
                 m_bOverrideGameOverType 1
-                m_eOverriddenGameOverType FACTION_VICTORY_SCORE
+                m_eOverriddenGameOverType EDITOR_FACTION_VICTORY
                }
               }
              }
