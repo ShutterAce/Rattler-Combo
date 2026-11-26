@@ -9,7 +9,6 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
   coords 11404.182 28.165 2301.36
   {
    GenericEntity {
-    coords -7094.755 24.486 882.468
     angles 0 -174.297 0
     {
      GenericEntity USSRSlotAI_0302_5 : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
