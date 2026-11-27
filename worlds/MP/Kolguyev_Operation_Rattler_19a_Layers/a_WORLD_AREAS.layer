@@ -5475,7 +5475,6 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
        a0_USSRSlot_1703_05_01 {
         components {
          SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
-          Enabled 0
           m_sFactionKey "USSR"
           m_bShowDebugShapesInWorkbench 0
           m_iDynamicDespawnRange 300
@@ -5494,7 +5493,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           m_sObjectToSpawn "{DF5CCB7C0FF049F4}Prefabs/Vehicles/Helicopters/Mi8MT/Mi8MT_unarmed_transport.et"
          }
         }
-        coords -26.991 -4.829 -111.697
+        coords -26.991 -4.83 -111.697
         angles -4.584 -109.866 -2.145
        }
        a0_USSRSlot_1703_06 {
@@ -5507,7 +5506,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           m_sObjectToSpawn "{1FBB492E86002BF5}Prefabs/Vehicles/Wheeled/UAZ452/UAZ452_transport.et"
          }
         }
-        coords 23.487 -1.507 -88.667
+        coords 23.487 -1.508 -88.667
         angles -2.045 -174.323 2.494
        }
        a0_USSRSlot_1703_01 {
@@ -5520,7 +5519,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           m_sObjectToSpawn "{9DD4FD3527CB46C8}Prefabs/Vehicles/Wheeled/Ural4320/Ural4320_transport_covered_closed.et"
          }
         }
-        coords 331.675 8.309 811.495
+        coords 331.675 8.308 811.495
         angles 0.602 -31.203 -2.456
        }
        a0_USSRSlot_1703_02 {
@@ -5533,7 +5532,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           m_sObjectToSpawn "{6E9142CD2471741C}Prefabs/Vehicles/Wheeled/Ural4320/Ural4320_engineer.et"
          }
         }
-        coords 384.284 10.876 821.812
+        coords 384.284 10.875 821.812
         angles 0.62 -22.58 -3.164
        }
        a0_USSRSlot_1703_03 {
@@ -5546,7 +5545,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           m_sObjectToSpawn "{1FBB492E86002BF5}Prefabs/Vehicles/Wheeled/UAZ452/UAZ452_transport.et"
          }
         }
-        coords -1084.101 -56.07 60.193
+        coords -1084.102 -56.069 60.193
         angles -0.831 -128.794 1.818
        }
        a0_USSRSlot_1703_05_02 {
@@ -5557,11 +5556,11 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           m_eActivationType ON_TRIGGER_ACTIVATION
           m_iDynamicDespawnRange 300
           m_bExcludeFromDynamicDespawn 1
-          m_sObjectToSpawn "{DF5CCB7C0FF049F4}Prefabs/Vehicles/Helicopters/Mi8MT/Mi8MT_unarmed_transport.et"
+          m_sObjectToSpawn "{0DAC01167163C052}PrefabLibrary/CainLibrary/Props/Military/Mi8MT_wreck_static.et"
          }
         }
-        coords -26.029 -4.799 -109.972
-        angles 2.857 -60.249 -4.894
+        coords -121.402 -8.179 -84.699
+        angles 1.077 -14.149 -3.039
        }
        a0_USSRSlot_1703_08 {
         components {
@@ -5573,13 +5572,12 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           m_sObjectToSpawn "{01F65EFB8D767A91}Prefabs/Vehicles/Wheeled/UAZ452/UAZ452_cargo.et"
          }
         }
-        coords 21.036 -22.547 -439.602
+        coords 21.035 -22.547 -439.602
         angles -4.47 -128.78 0.152
        }
        a0_USSRSlot_1703_07_01 {
         components {
          SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
-          Enabled 0
           m_sFactionKey "USSR"
           m_bShowDebugShapesInWorkbench 0
           m_iDynamicDespawnRange 300
@@ -5612,8 +5610,8 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           m_sObjectToSpawn "{DF5CCB7C0FF049F4}Prefabs/Vehicles/Helicopters/Mi8MT/Mi8MT_unarmed_transport.et"
          }
         }
-        coords 16.965 0.479 -11.165
-        angles -1.06 -133.928 0.575
+        coords 277.998 5.903 815.846
+        angles -1.919 -171.819 2.585
        }
       }
      }
@@ -6298,7 +6296,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           m_sObjectToSpawn "{1FBB492E86002BF5}Prefabs/Vehicles/Wheeled/UAZ452/UAZ452_transport.et"
          }
         }
-        coords -66.927 -5.035 -65.817
+        coords -66.928 -5.035 -65.817
         angles -1.695 178.044 2.743
        }
        a1_a0_USSRSlot_1703_03 {
@@ -6310,7 +6308,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           m_sObjectToSpawn "{9DD4FD3527CB46C8}Prefabs/Vehicles/Wheeled/Ural4320/Ural4320_transport_covered_closed.et"
          }
         }
-        coords 339.482 8.655 814.959
+        coords 339.481 8.655 814.959
         angles -0.626 -31.144 -2.757
        }
        a1_a0_USSRSlot_1703_06 {
