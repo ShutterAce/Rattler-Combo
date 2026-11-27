@@ -81,11 +81,11 @@ class DXTR_CampaignProgressComponent : SCR_BaseGameModeComponent
 
 		if (!ArePrerequisitesMet(m_sCurrentActID))
 		{
-			Print(string.Format("[DXTR Campaign] WARNING: Prerequisites for '%1' are NOT yet met!", m_sCurrentActID), LogLevel.WARNING);
+			Print(string.Format("[DXTR_Campaign] WARNING: Prerequisites for '%1' are NOT yet met!", m_sCurrentActID), LogLevel.WARNING);
 		}
 		else
 		{
-			Print(string.Format("[DXTR Campaign] Prerequisites verified for '%1'. Act active.", m_sCurrentActID), LogLevel.NORMAL);
+			Print(string.Format("[DXTR_Campaign] Prerequisites verified for '%1'. Act active.", m_sCurrentActID), LogLevel.NORMAL);
 		}
 
 		ConfigureActiveActAndThreatLayers();
@@ -155,7 +155,7 @@ class DXTR_CampaignProgressComponent : SCR_BaseGameModeComponent
 		IEntity areaEnt = GetGame().GetWorld().FindEntityByName(areaName);
 		if (!areaEnt)
 		{
-			Print(string.Format("[DXTR Campaign] Target Area '%1' not found in world.", areaName), LogLevel.WARNING);
+			Print(string.Format("[DXTR_Campaign] Target Area '%1' not found in world.", areaName), LogLevel.WARNING);
 			return;
 		}
 
@@ -180,7 +180,7 @@ class DXTR_CampaignProgressComponent : SCR_BaseGameModeComponent
 			child = child.GetSibling();
 		}
 
-		Print(string.Format("[DXTR Campaign] Area '%1' initialized at Threat Tier %2 (%3 layers active).", areaName, maxTier, activatedCount), LogLevel.NORMAL);
+		Print(string.Format("[DXTR_Campaign] Area '%1' initialized at Threat Tier %2 (%3 layers active).", areaName, maxTier, activatedCount), LogLevel.NORMAL);
 	}
 
 	//------------------------------------------------------------------------------------------------
@@ -232,12 +232,12 @@ class DXTR_CampaignProgressComponent : SCR_BaseGameModeComponent
 			&& m_CampaignData.m_bAct02_Udarnik && m_CampaignData.m_bAct03_Ugoldar
 			&& m_CampaignData.m_bAct04_Gorshkovo && m_CampaignData.m_bAct05_Mineraly)
 		{
-			Print("[DXTR Campaign] All main objectives completed! Resetting campaign progression for next cycle.", LogLevel.NORMAL);
+			Print("[DXTR_Campaign] All main objectives completed! Resetting campaign progression for next cycle.", LogLevel.NORMAL);
 			m_CampaignData.ResetAll();
 		}
 
 		SaveCampaignData();
-		Print(string.Format("[DXTR Campaign] Progress saved: '%1' marked COMPLETE.", actID), LogLevel.NORMAL);
+		Print(string.Format("[DXTR_Campaign] Progress saved: '%1' marked COMPLETE.", actID), LogLevel.NORMAL);
 	}
 
 	//------------------------------------------------------------------------------------------------
@@ -307,7 +307,7 @@ class DXTR_CampaignProgressComponent : SCR_BaseGameModeComponent
 
 		m_CampaignData.ResetAll();
 		SaveCampaignData();
-		Print("[DXTR Campaign] Campaign progress manually reset.", LogLevel.NORMAL);
+		Print("[DXTR_Campaign] Campaign progress manually reset.", LogLevel.NORMAL);
 	}
 
 	//------------------------------------------------------------------------------------------------
@@ -339,7 +339,7 @@ class DXTR_CampaignProgressComponent : SCR_BaseGameModeComponent
 		if (!m_CampaignData)
 			return;
 
-		Print(string.Format("[DXTR Campaign Status] Act01(Skalisty): %1 | Act02(Udarnik): %2 | Act03(Ugoldar): %3 | Act04(Gorshkovo): %4 | Act05(Mineraly): %5 | Act06(AirfieldDiversion): %6",
+		Print(string.Format("[DXTR_Campaign_Status] Act01(Skalisty): %1 | Act02(Udarnik): %2 | Act03(Ugoldar): %3 | Act04(Gorshkovo): %4 | Act05(Mineraly): %5 | Act06(AirfieldDiversion): %6",
 			m_CampaignData.m_bAct01_Skalisty,
 			m_CampaignData.m_bAct02_Udarnik,
 			m_CampaignData.m_bAct03_Ugoldar,

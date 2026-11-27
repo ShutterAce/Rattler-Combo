@@ -11,7 +11,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
    GenericEntity {
     angles 0 -174.297 0
     {
-     GenericEntity USSRSlotAI_0302_5 : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
+     GenericEntity a0_USSRSlotAI_0302_5 : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
       components {
        SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
         m_sFactionKey "USSR"
@@ -35,7 +35,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
     coords 0 0 0
     {
      $grp GenericEntity : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
-      USSRSlotAI_9001_1 {
+      a0_USSRSlotAI_9001_1 {
        components {
         DXTR_SentryFlareLogicComponent "{6AD23994524ED570}" {
          m_sTargetFactions "US,FIA"
@@ -62,7 +62,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
        }
        coords -10.474 -0.695 13.192
       }
-      USSRSlotAI_9001_2 {
+      a0_USSRSlotAI_9001_2 {
        components {
         DXTR_SentryFlareLogicComponent "{6AD23994524ED570}" {
          m_sTargetFactions "US,FIA"
@@ -90,7 +90,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
        coords -12.632 -1.003 18.054
       }
      }
-     GenericEntity USSRSlot_9001_1 : "{AA01691FDC4E9167}Prefabs/Systems/ScenarioFramework/Components/Slot.et" {
+     GenericEntity a0_USSRSlot_9001_1 : "{AA01691FDC4E9167}Prefabs/Systems/ScenarioFramework/Components/Slot.et" {
       components {
        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
         m_sFactionKey "USSR"
@@ -103,8 +103,8 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
         }
         m_bDynamicDespawn 1
         m_sObjectToSpawn "{0B4DEA8078B78A9B}Prefabs/Vehicles/Wheeled/UAZ469/UAZ469_PKM.et"
-        m_sID "USSRSlot_9001_1"
-        m_sOverrideObjectDisplayName "USSRSlot_9001_1"
+        m_sID "a0_USSRSlot_9001_1"
+        m_sOverrideObjectDisplayName "a0_USSRSlot_9001_1"
        }
       }
       coords -6.998 -0.565 10.247

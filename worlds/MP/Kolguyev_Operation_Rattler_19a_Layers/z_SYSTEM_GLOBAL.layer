@@ -140,8 +140,15 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
     }
     coords 0 0 0
     {
-     SCR_ScenarioFrameworkLogicCounter SpawnCounterUSSR : "{6C1792C71DCAFD55}Prefabs/Systems/ScenarioFramework/Components/Logic/LogicCounter.et" {
-      coords 0 0 0
+     $grp SCR_ScenarioFrameworkLogicCounter : "{6C1792C71DCAFD55}Prefabs/Systems/ScenarioFramework/Components/Logic/LogicCounter.et" {
+      SpawnCounterUSSR {
+       coords 0 0 0
+       m_iCountTo 1000
+      }
+      SpawnCounterFIA {
+       coords 17.444 1.756 24.103
+       m_iCountTo 1000
+      }
      }
     }
    }
