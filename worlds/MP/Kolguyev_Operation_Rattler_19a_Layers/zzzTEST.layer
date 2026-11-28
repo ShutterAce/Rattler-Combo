@@ -8,26 +8,185 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
   }
   coords 11404.182 28.165 2301.36
   {
-   GenericEntity {
-    angles 0 -174.297 0
+   $grp GenericEntity {
     {
-     GenericEntity a0_USSRSlotAI_0302_5 : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
-      components {
-       SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
-        m_sFactionKey "USSR"
-        m_bShowDebugShapesInWorkbench 0
-        m_aActivationActions {
-         SCR_ScenarioFrameworkActionWaitAndExecute "{6ADE29E71D389B4A}" {
-          m_iDelayInSeconds 1
-          m_iDelayInSecondsMax 3
+     angles 0 -174.297 0
+     {
+      GenericEntity a0_USSRSlotAI_0302_5 : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
+       components {
+        SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+         m_sFactionKey "USSR"
+         m_bShowDebugShapesInWorkbench 0
+         m_aActivationActions {
+          SCR_ScenarioFrameworkActionWaitAndExecute "{6ADE29E71D389B4A}" {
+           m_iDelayInSeconds 1
+           m_iDelayInSecondsMax 3
+          }
+         }
+         m_iDynamicDespawnRange 500
+         m_bRandomizePerFaction 1
+         m_eEntityCatalogType GROUP
+        }
+       }
+       coords 0 0 0
+      }
+     }
+    }
+    {
+     coords -2845.373 -11.054 4288.894
+     {
+      GenericEntity a0_l0309_CIV3 : "{5F9FFF4BF027B3A3}Prefabs/Systems/ScenarioFramework/Components/Layer.et" {
+       components {
+        SCR_ScenarioFrameworkLayerBase "{5A2283EA2A0B4B14}" {
+         Enabled 0
+        }
+       }
+       coords 0 0 0
+       {
+        $grp GenericEntity : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
+         a0_CIVSlotAI_0309_9 {
+          components {
+           SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+            m_sFactionKey "CIV"
+            m_bRandomizePerFaction 1
+            m_eEntityCatalogType CHARACTER
+           }
+          }
+          coords -4.621 7.421 -35.058
+         }
+         a0_CIVSlotAI_0309_10 {
+          components {
+           SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+            m_sFactionKey "CIV"
+            m_bRandomizePerFaction 1
+            m_eEntityCatalogType CHARACTER
+           }
+          }
+          coords -2.401 5.684 -27.444
+         }
+         a0_CIVSlotAI_0309_11 {
+          components {
+           SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+            m_sFactionKey "CIV"
+            m_bRandomizePerFaction 1
+            m_eEntityCatalogType CHARACTER
+           }
+          }
+          coords 5.775 3.96 -28.843
+         }
+         a0_CIVSlotAI_0309_12 {
+          components {
+           SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+            m_sFactionKey "CIV"
+            m_bRandomizePerFaction 1
+            m_eEntityCatalogType CHARACTER
+           }
+          }
+          coords -11.026 3.961 -27.082
+         }
+         a0_CIVSlotAI_0309_13 {
+          components {
+           SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+            m_sFactionKey "CIV"
+            m_bRandomizePerFaction 1
+            m_eEntityCatalogType CHARACTER
+           }
+          }
+          coords -22.88 7.409 -22.898
+         }
+         a0_CIVSlotAI_0309_14 {
+          components {
+           SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+            m_sFactionKey "CIV"
+            m_bRandomizePerFaction 1
+            m_eEntityCatalogType CHARACTER
+           }
+          }
+          coords 3.397 0.509 -31.828
+         }
+         a0_CIVSlotAI_0309_15 {
+          components {
+           SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+            m_sFactionKey "CIV"
+            m_bRandomizePerFaction 1
+            m_eEntityCatalogType CHARACTER
+           }
+          }
+          coords -15.152 -0.347 -18.476
+         }
+         a0_CIVSlotAI_0309_16 {
+          components {
+           SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+            m_sFactionKey "CIV"
+            m_bRandomizePerFaction 1
+            m_eEntityCatalogType CHARACTER
+           }
+          }
+          coords -4.621 7.421 -35.058
+         }
+         a0_CIVSlotAI_0309_17 {
+          components {
+           SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+            m_sFactionKey "CIV"
+            m_bRandomizePerFaction 1
+            m_eEntityCatalogType CHARACTER
+           }
+          }
+          coords -2.401 5.684 -27.444
+         }
+         a0_CIVSlotAI_0309_18 {
+          components {
+           SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+            m_sFactionKey "CIV"
+            m_bRandomizePerFaction 1
+            m_eEntityCatalogType CHARACTER
+           }
+          }
+          coords 5.775 3.96 -28.843
+         }
+         a0_CIVSlotAI_0309_19 {
+          components {
+           SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+            m_sFactionKey "CIV"
+            m_bRandomizePerFaction 1
+            m_eEntityCatalogType CHARACTER
+           }
+          }
+          coords -11.026 3.961 -27.082
+         }
+         a0_CIVSlotAI_0309_20 {
+          components {
+           SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+            m_sFactionKey "CIV"
+            m_bRandomizePerFaction 1
+            m_eEntityCatalogType CHARACTER
+           }
+          }
+          coords -22.88 7.409 -22.898
+         }
+         a0_CIVSlotAI_0309_21 {
+          components {
+           SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+            m_sFactionKey "CIV"
+            m_bRandomizePerFaction 1
+            m_eEntityCatalogType CHARACTER
+           }
+          }
+          coords 3.397 0.509 -31.828
+         }
+         a0_CIVSlotAI_0309_22 {
+          components {
+           SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+            m_sFactionKey "CIV"
+            m_bRandomizePerFaction 1
+            m_eEntityCatalogType CHARACTER
+           }
+          }
+          coords -15.152 -0.347 -18.476
          }
         }
-        m_iDynamicDespawnRange 500
-        m_bRandomizePerFaction 1
-        m_eEntityCatalogType GROUP
        }
       }
-      coords 0 0 0
      }
     }
    }

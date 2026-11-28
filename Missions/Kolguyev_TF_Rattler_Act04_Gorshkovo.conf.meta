@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{C39C7CDC9C09F481}Missions/Kolguyev_TF_Rattler_Act04_Gorshkovo.conf"
+ Configurations {
+  CONFResourceClass PC {
+  }
+  CONFResourceClass XBOX_ONE : PC {
+  }
+  CONFResourceClass XBOX_SERIES : PC {
+  }
+  CONFResourceClass PS4 : PC {
+  }
+  CONFResourceClass PS5 : PC {
+  }
+  CONFResourceClass HEADLESS : PC {
+  }
+ }
+}

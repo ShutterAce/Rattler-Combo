@@ -1,6 +1,197 @@
 GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Components/Area.et" {
  coords 6437.126 454.382 6453.37
  {
+  GenericEntity {
+   coords 2219.158 -442.635 508.465
+   {
+    $grp GenericEntity : "{5F9FFF4BF027B3A3}Prefabs/Systems/ScenarioFramework/Components/Layer.et" {
+     a0_l1700_Spawns3 {
+      components {
+       SCR_ScenarioFrameworkLayerBase "{5A2283EA2A0B4B14}" {
+        m_sFactionKey "US"
+        m_eActivationType ON_TRIGGER_ACTIVATION
+       }
+      }
+      coords 0 0 0
+      {
+       $grp SCR_SpawnPoint : "{439B48ED0381E388}Prefabs/MP/Spawning/DXTR_SpawnPoint_US.et" {
+        a0_USSpawnPoint_1700_5 {
+         components {
+          SCR_MapDescriptorComponent "{54C659A97C47BDE2}" {
+           DisplayName "ALPHA"
+          }
+         }
+         coords 5289.874 -442.114 -3971.152
+         m_Info SCR_UIInfo "{56B4CC4ECACA2C37}" {
+          Name "ALPHA"
+         }
+        }
+        a0_USSpawnPoint_1700_6 {
+         components {
+          SCR_MapDescriptorComponent "{54C659A97C47BDE2}" {
+           DisplayName "DAVID"
+          }
+         }
+         coords 4681.872 -452.137 -5335.054
+         m_Info SCR_UIInfo "{56B4CC4ECACA2C37}" {
+          Name "DAVID"
+         }
+        }
+        a0_USSpawnPoint_1700_7 {
+         components {
+          SCR_MapDescriptorComponent "{54C659A97C47BDE2}" {
+           DisplayName "IDA"
+          }
+         }
+         coords 3636.179 -452.546 -4451.499
+         m_Info SCR_UIInfo "{56B4CC4ECACA2C37}" {
+          Name "IDA"
+         }
+        }
+       }
+      }
+     }
+     a0_l1700_Spawns4 {
+      components {
+       SCR_ScenarioFrameworkLayerBase "{5A2283EA2A0B4B14}" {
+        m_sFactionKey "US"
+        m_eActivationType ON_TRIGGER_ACTIVATION
+       }
+      }
+      coords 0 0 0
+      {
+       $grp SCR_SpawnPoint : "{439B48ED0381E388}Prefabs/MP/Spawning/DXTR_SpawnPoint_US.et" {
+        a0_USSpawnPoint_1700_8 {
+         components {
+          SCR_MapDescriptorComponent "{54C659A97C47BDE2}" {
+           DisplayName "ALPHA"
+          }
+         }
+         coords 5289.874 -442.114 -3971.152
+         m_Info SCR_UIInfo "{56B4CC4ECACA2C37}" {
+          Name "ALPHA"
+         }
+        }
+        a0_USSpawnPoint_1700_9 {
+         components {
+          SCR_MapDescriptorComponent "{54C659A97C47BDE2}" {
+           DisplayName "DAVID"
+          }
+         }
+         coords 4681.872 -452.137 -5335.054
+         m_Info SCR_UIInfo "{56B4CC4ECACA2C37}" {
+          Name "DAVID"
+         }
+        }
+        a0_USSpawnPoint_1700_10 {
+         components {
+          SCR_MapDescriptorComponent "{54C659A97C47BDE2}" {
+           DisplayName "IDA"
+          }
+         }
+         coords 3636.179 -452.546 -4451.499
+         m_Info SCR_UIInfo "{56B4CC4ECACA2C37}" {
+          Name "IDA"
+         }
+        }
+       }
+      }
+     }
+     a0_l1700_Spawns5 {
+      components {
+       SCR_ScenarioFrameworkLayerBase "{5A2283EA2A0B4B14}" {
+        m_sFactionKey "US"
+        m_eActivationType ON_TRIGGER_ACTIVATION
+       }
+      }
+      coords 0 0 0
+      {
+       $grp SCR_SpawnPoint : "{439B48ED0381E388}Prefabs/MP/Spawning/DXTR_SpawnPoint_US.et" {
+        a0_USSpawnPoint_1700_11 {
+         components {
+          SCR_MapDescriptorComponent "{54C659A97C47BDE2}" {
+           DisplayName "ALPHA"
+          }
+         }
+         coords 5289.874 -442.114 -3971.152
+         m_Info SCR_UIInfo "{56B4CC4ECACA2C37}" {
+          Name "ALPHA"
+         }
+        }
+        a0_USSpawnPoint_1700_12 {
+         components {
+          SCR_MapDescriptorComponent "{54C659A97C47BDE2}" {
+           DisplayName "DAVID"
+          }
+         }
+         coords 4681.872 -452.137 -5335.054
+         m_Info SCR_UIInfo "{56B4CC4ECACA2C37}" {
+          Name "DAVID"
+         }
+        }
+        a0_USSpawnPoint_1700_13 {
+         components {
+          SCR_MapDescriptorComponent "{54C659A97C47BDE2}" {
+           DisplayName "IDA"
+          }
+         }
+         coords 3636.179 -452.546 -4451.499
+         m_Info SCR_UIInfo "{56B4CC4ECACA2C37}" {
+          Name "IDA"
+         }
+        }
+       }
+      }
+     }
+     a0_l1700_Spawns6 {
+      components {
+       SCR_ScenarioFrameworkLayerBase "{5A2283EA2A0B4B14}" {
+        m_sFactionKey "US"
+        m_eActivationType ON_TRIGGER_ACTIVATION
+       }
+      }
+      coords 0 0 0
+      {
+       $grp SCR_SpawnPoint : "{439B48ED0381E388}Prefabs/MP/Spawning/DXTR_SpawnPoint_US.et" {
+        a0_USSpawnPoint_1700_14 {
+         components {
+          SCR_MapDescriptorComponent "{54C659A97C47BDE2}" {
+           DisplayName "ALPHA"
+          }
+         }
+         coords 5289.874 -442.114 -3971.152
+         m_Info SCR_UIInfo "{56B4CC4ECACA2C37}" {
+          Name "ALPHA"
+         }
+        }
+        a0_USSpawnPoint_1700_15 {
+         components {
+          SCR_MapDescriptorComponent "{54C659A97C47BDE2}" {
+           DisplayName "DAVID"
+          }
+         }
+         coords 4681.872 -452.137 -5335.054
+         m_Info SCR_UIInfo "{56B4CC4ECACA2C37}" {
+          Name "DAVID"
+         }
+        }
+        a0_USSpawnPoint_1700_16 {
+         components {
+          SCR_MapDescriptorComponent "{54C659A97C47BDE2}" {
+           DisplayName "IDA"
+          }
+         }
+         coords 3636.179 -452.546 -4451.499
+         m_Info SCR_UIInfo "{56B4CC4ECACA2C37}" {
+          Name "IDA"
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
   $grp GenericEntity : "{5F9FFF4BF027B3A3}Prefabs/Systems/ScenarioFramework/Components/Layer.et" {
    l001_Managers {
     coords 0 0 0
@@ -148,51 +339,6 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
       SpawnCounterFIA {
        coords 17.444 1.756 24.103
        m_iCountTo 1000
-      }
-     }
-    }
-   }
-   l004_Spawns {
-    components {
-     SCR_ScenarioFrameworkLayerBase "{5A2283EA2A0B4B14}" {
-      m_sFactionKey "US"
-     }
-    }
-    coords 0 0.001 0
-    {
-     $grp SCR_SpawnPoint : "{439B48ED0381E388}Prefabs/MP/Spawning/DXTR_SpawnPoint_US.et" {
-      DXTR_SpawnPoint_US_01 {
-       components {
-        SCR_MapDescriptorComponent "{54C659A97C47BDE2}" {
-         DisplayName "ALPHA"
-        }
-       }
-       coords 5289.874 -442.114 -3971.152
-       m_Info SCR_UIInfo "{56B4CC4ECACA2C37}" {
-        Name "ALPHA"
-       }
-      }
-      DXTR_SpawnPoint_US_02 {
-       components {
-        SCR_MapDescriptorComponent "{54C659A97C47BDE2}" {
-         DisplayName "DAVID"
-        }
-       }
-       coords 4681.872 -452.137 -5335.054
-       m_Info SCR_UIInfo "{56B4CC4ECACA2C37}" {
-        Name "DAVID"
-       }
-      }
-      DXTR_SpawnPoint_US_03 {
-       components {
-        SCR_MapDescriptorComponent "{54C659A97C47BDE2}" {
-         DisplayName "IDA"
-        }
-       }
-       coords 3636.179 -452.546 -4451.499
-       m_Info SCR_UIInfo "{56B4CC4ECACA2C37}" {
-        Name "IDA"
-       }
       }
      }
     }
