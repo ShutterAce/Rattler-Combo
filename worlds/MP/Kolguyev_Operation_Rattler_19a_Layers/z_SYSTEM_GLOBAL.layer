@@ -154,18 +154,18 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
     coords 0 0 0
     {
      $grp SCR_SpawnPoint : "{439B48ED0381E388}Prefabs/MP/Spawning/DXTR_SpawnPoint_US.et" {
-      DXTR_SpawnPoint_Act02_01 {
+      DXTR_SpawnPoint_Act04_01 {
        components {
         SCR_MapDescriptorComponent "{54C659A97C47BDE2}" {
          DisplayName "ALPHA"
         }
        }
-       coords 2268.798 -450.639 28.648
+       coords 2268.798 -451.836 28.648
        m_Info SCR_UIInfo "{56B4CC4ECACA2C37}" {
         Name "ALPHA"
        }
       }
-      DXTR_SpawnPoint_Act02_02 {
+      DXTR_SpawnPoint_Act04_02 {
        components {
         SCR_MapDescriptorComponent "{54C659A97C47BDE2}" {
          DisplayName "DAVID"
@@ -176,13 +176,13 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
         Name "DAVID"
        }
       }
-      DXTR_SpawnPoint_Act02_03 {
+      DXTR_SpawnPoint_Act04_03 {
        components {
         SCR_MapDescriptorComponent "{54C659A97C47BDE2}" {
          DisplayName "IDA"
         }
        }
-       coords 2506.04 -453.344 1339.728
+       coords 2506.04 -453.345 1339.728
        m_Info SCR_UIInfo "{56B4CC4ECACA2C37}" {
         Name "IDA"
        }
@@ -193,7 +193,7 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
          DisplayName "ALPHA"
         }
        }
-       coords 5289.874 -442.113 -3971.152
+       coords 5289.874 -442.112 -3971.152
        m_Info SCR_UIInfo "{56B4CC4ECACA2C37}" {
         Name "ALPHA"
        }
@@ -222,7 +222,7 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
       }
      }
      $grp GenericEntity : "{D183AFE8DAF9793D}Prefabs/Systems/ScenarioFramework/Components/SlotPlayerTrigger.et" {
-      DXTR_SpawnPointTrigger_Act02_01 {
+      DXTR_SpawnPointTrigger_Act04_01 {
        components {
         SCR_ScenarioFrameworkSlotTrigger "{5A4B5098DE424991}" {
          m_sFactionKey "US"
@@ -235,22 +235,22 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
            m_aEntityEnteredActions {
             SCR_ScenarioFrameworkActionDeleteEntity "{6AEF1CF6D2F422D2}" {
              m_Getter SCR_ScenarioFrameworkGetEntityByName "{6AEF1CF624EB2FD8}" {
-              m_sEntityName "DXTR_SpawnPoint_Act02_02"
+              m_sEntityName "DXTR_SpawnPoint_Act04_02"
              }
             }
             SCR_ScenarioFrameworkActionDeleteEntity "{6AEF1CF62FA249D6}" {
              m_Getter SCR_ScenarioFrameworkGetEntityByName "{6AEF1CF635C0118B}" {
-              m_sEntityName "DXTR_SpawnPointTrigger_Act02_02"
+              m_sEntityName "DXTR_SpawnPointTrigger_Act04_02"
              }
             }
             SCR_ScenarioFrameworkActionDeleteEntity "{6AEF1CF731749475}" {
              m_Getter SCR_ScenarioFrameworkGetEntityByName "{6AEF1CF73A4D477C}" {
-              m_sEntityName "DXTR_SpawnPoint_Act02_03"
+              m_sEntityName "DXTR_SpawnPoint_Act04_03"
              }
             }
             SCR_ScenarioFrameworkActionDeleteEntity "{6AEF1CF73C4FD591}" {
              m_Getter SCR_ScenarioFrameworkGetEntityByName "{6AEF1CF706116A83}" {
-              m_sEntityName "DXTR_SpawnPointTrigger_Act02_03"
+              m_sEntityName "DXTR_SpawnPointTrigger_Act04_03"
              }
             }
            }
@@ -258,9 +258,9 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
          }
         }
        }
-       coords 2268.796 -450.645 28.645
+       coords 2268.796 -451.836 28.645
       }
-      DXTR_SpawnPointTrigger_Act02_02 {
+      DXTR_SpawnPointTrigger_Act04_02 {
        components {
         SCR_ScenarioFrameworkSlotTrigger "{5A4B5098DE424991}" {
          m_sFactionKey "US"
@@ -273,22 +273,22 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
            m_aEntityEnteredActions {
             SCR_ScenarioFrameworkActionDeleteEntity "{6AEF1CF6D2F422D2}" {
              m_Getter SCR_ScenarioFrameworkGetEntityByName "{6AEF1CF624EB2FD8}" {
-              m_sEntityName "DXTR_SpawnPoint_Act02_01"
+              m_sEntityName "DXTR_SpawnPoint_Act04_01"
              }
             }
             SCR_ScenarioFrameworkActionDeleteEntity "{6AEF1CF62FA249D6}" {
              m_Getter SCR_ScenarioFrameworkGetEntityByName "{6AEF1CF635C0118B}" {
-              m_sEntityName "DXTR_SpawnPointTrigger_Act02_01"
+              m_sEntityName "DXTR_SpawnPointTrigger_Act04_01"
              }
             }
             SCR_ScenarioFrameworkActionDeleteEntity "{6AEF1CF0AA4F1523}" {
              m_Getter SCR_ScenarioFrameworkGetEntityByName "{6AEF1CF0B3511EE4}" {
-              m_sEntityName "DXTR_SpawnPoint_Act02_03"
+              m_sEntityName "DXTR_SpawnPoint_Act04_03"
              }
             }
             SCR_ScenarioFrameworkActionDeleteEntity "{6AEF1CF0B5591AC2}" {
              m_Getter SCR_ScenarioFrameworkGetEntityByName "{6AEF1CF0BFFC5E0D}" {
-              m_sEntityName "DXTR_SpawnPointTrigger_Act02_03"
+              m_sEntityName "DXTR_SpawnPointTrigger_Act04_03"
              }
             }
            }
@@ -296,9 +296,9 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
          }
         }
        }
-       coords 1881.011 -447.71 -431.99
+       coords 1881.011 -447.706 -431.99
       }
-      DXTR_SpawnPointTrigger_Act02_03 {
+      DXTR_SpawnPointTrigger_Act04_03 {
        components {
         SCR_ScenarioFrameworkSlotTrigger "{5A4B5098DE424991}" {
          m_sFactionKey "US"
@@ -311,22 +311,22 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
            m_aEntityEnteredActions {
             SCR_ScenarioFrameworkActionDeleteEntity "{6AEF1CF6D2F422D2}" {
              m_Getter SCR_ScenarioFrameworkGetEntityByName "{6AEF1CF624EB2FD8}" {
-              m_sEntityName "DXTR_SpawnPoint_Act02_01"
+              m_sEntityName "DXTR_SpawnPoint_Act04_01"
              }
             }
             SCR_ScenarioFrameworkActionDeleteEntity "{6AEF1CF62FA249D6}" {
              m_Getter SCR_ScenarioFrameworkGetEntityByName "{6AEF1CF635C0118B}" {
-              m_sEntityName "DXTR_SpawnPointTrigger_Act02_01"
+              m_sEntityName "DXTR_SpawnPointTrigger_Act04_01"
              }
             }
             SCR_ScenarioFrameworkActionDeleteEntity "{6AEF1CF76FAA2735}" {
              m_Getter SCR_ScenarioFrameworkGetEntityByName "{6AEF1CF773E78513}" {
-              m_sEntityName "DXTR_SpawnPoint_Act02_02"
+              m_sEntityName "DXTR_SpawnPoint_Act04_02"
              }
             }
             SCR_ScenarioFrameworkActionDeleteEntity "{6AEF1CF76ACD4784}" {
              m_Getter SCR_ScenarioFrameworkGetEntityByName "{6AEF1CF778DE28FA}" {
-              m_sEntityName "DXTR_SpawnPointTrigger_Act02_02"
+              m_sEntityName "DXTR_SpawnPointTrigger_Act04_02"
              }
             }
            }
@@ -334,7 +334,7 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
          }
         }
        }
-       coords 2506.043 -453.35 1339.723
+       coords 2506.043 -453.344 1339.723
       }
       DXTR_SpawnPointTrigger_Act01_01 {
        components {
@@ -372,7 +372,7 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
          }
         }
        }
-       coords 5289.732 -442.096 -3970.829
+       coords 5289.731 -442.096 -3970.829
       }
       DXTR_SpawnPointTrigger_Act01_02 {
        components {
