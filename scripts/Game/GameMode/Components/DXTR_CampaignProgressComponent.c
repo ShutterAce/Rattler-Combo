@@ -88,6 +88,9 @@ class DXTR_CampaignProgressComponent : SCR_BaseGameModeComponent
 			Print(string.Format("[DXTR_Campaign] Prerequisites verified for '%1'. Act active.", m_sCurrentActID), LogLevel.NORMAL);
 		}
 
+		// Filter global spawn points so only DXTR_SpawnPoint_<CurrentActID>_* remain active on the deploy map
+		GetGame().GetCallqueue().CallLater(FilterSpawnPointsForCurrentAct, 500, false);
+
 		ConfigureActiveActAndThreatLayers();
 	}
 
@@ -102,6 +105,39 @@ class DXTR_CampaignProgressComponent : SCR_BaseGameModeComponent
 		{
 			MarkActCompleted(m_sCurrentActID);
 		}
+	}
+
+	//------------------------------------------------------------------------------------------------
+	//! Disables any DXTR_SpawnPoint_Act* entities that do not belong to m_sCurrentActID
+	protected void FilterSpawnPointsForCurrentAct()
+	{
+		if (!Replication.IsServer())
+			return;
+
+		array<SCR_SpawnPoint> spawnPoints = SCR_SpawnPoint.GetSpawnPoints();
+		if (!spawnPoints)
+			return;
+
+		string activePrefix = "DXTR_SpawnPoint_" + m_sCurrentActID + "_";
+		int disabledCount = 0;
+
+		foreach (SCR_SpawnPoint sp : spawnPoints)
+		{
+			if (!sp)
+				continue;
+
+			string spName = sp.GetName();
+			if (!spName.StartsWith("DXTR_SpawnPoint_Act"))
+				continue;
+
+			if (!spName.StartsWith(activePrefix))
+			{
+				sp.SetFactionKey("");
+				disabledCount++;
+			}
+		}
+
+		Print(string.Format("[DXTR_Campaign] Spawn filter active for '%1' (disabled %2 inactive Act spawn points).", m_sCurrentActID, disabledCount), LogLevel.NORMAL);
 	}
 
 	//------------------------------------------------------------------------------------------------
