@@ -8,266 +8,386 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
   }
   coords 11404.182 28.165 2301.36
   {
-   $grp GenericEntity {
+   GenericEntity {
+    angles 0 -174.297 0
     {
-     angles 0 -174.297 0
-     {
-      GenericEntity a0_USSRSlotAI_0302_5 : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
-       components {
-        SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
-         m_sFactionKey "USSR"
-         m_bShowDebugShapesInWorkbench 0
-         m_aActivationActions {
-          SCR_ScenarioFrameworkActionWaitAndExecute "{6ADE29E71D389B4A}" {
-           m_iDelayInSeconds 1
-           m_iDelayInSecondsMax 3
-          }
-         }
-         m_iDynamicDespawnRange 500
-         m_bRandomizePerFaction 1
-         m_eEntityCatalogType GROUP
-        }
-       }
-       coords 0 0 0
-      }
-     }
-    }
-    {
-     coords -2845.373 -11.054 4288.894
-     {
-      GenericEntity a0_l0309_CIV3 : "{5F9FFF4BF027B3A3}Prefabs/Systems/ScenarioFramework/Components/Layer.et" {
-       components {
-        SCR_ScenarioFrameworkLayerBase "{5A2283EA2A0B4B14}" {
-         Enabled 0
-        }
-       }
-       coords 0 0 0
-       {
-        $grp GenericEntity : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
-         a0_CIVSlotAI_0309_9 {
-          components {
-           SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
-            m_sFactionKey "CIV"
-            m_bRandomizePerFaction 1
-            m_eEntityCatalogType CHARACTER
-           }
-          }
-          coords -4.621 7.421 -35.058
-         }
-         a0_CIVSlotAI_0309_10 {
-          components {
-           SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
-            m_sFactionKey "CIV"
-            m_bRandomizePerFaction 1
-            m_eEntityCatalogType CHARACTER
-           }
-          }
-          coords -2.401 5.684 -27.444
-         }
-         a0_CIVSlotAI_0309_11 {
-          components {
-           SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
-            m_sFactionKey "CIV"
-            m_bRandomizePerFaction 1
-            m_eEntityCatalogType CHARACTER
-           }
-          }
-          coords 5.775 3.96 -28.843
-         }
-         a0_CIVSlotAI_0309_12 {
-          components {
-           SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
-            m_sFactionKey "CIV"
-            m_bRandomizePerFaction 1
-            m_eEntityCatalogType CHARACTER
-           }
-          }
-          coords -11.026 3.961 -27.082
-         }
-         a0_CIVSlotAI_0309_13 {
-          components {
-           SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
-            m_sFactionKey "CIV"
-            m_bRandomizePerFaction 1
-            m_eEntityCatalogType CHARACTER
-           }
-          }
-          coords -22.88 7.409 -22.898
-         }
-         a0_CIVSlotAI_0309_14 {
-          components {
-           SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
-            m_sFactionKey "CIV"
-            m_bRandomizePerFaction 1
-            m_eEntityCatalogType CHARACTER
-           }
-          }
-          coords 3.397 0.509 -31.828
-         }
-         a0_CIVSlotAI_0309_15 {
-          components {
-           SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
-            m_sFactionKey "CIV"
-            m_bRandomizePerFaction 1
-            m_eEntityCatalogType CHARACTER
-           }
-          }
-          coords -15.152 -0.347 -18.476
-         }
-         a0_CIVSlotAI_0309_16 {
-          components {
-           SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
-            m_sFactionKey "CIV"
-            m_bRandomizePerFaction 1
-            m_eEntityCatalogType CHARACTER
-           }
-          }
-          coords -4.621 7.421 -35.058
-         }
-         a0_CIVSlotAI_0309_17 {
-          components {
-           SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
-            m_sFactionKey "CIV"
-            m_bRandomizePerFaction 1
-            m_eEntityCatalogType CHARACTER
-           }
-          }
-          coords -2.401 5.684 -27.444
-         }
-         a0_CIVSlotAI_0309_18 {
-          components {
-           SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
-            m_sFactionKey "CIV"
-            m_bRandomizePerFaction 1
-            m_eEntityCatalogType CHARACTER
-           }
-          }
-          coords 5.775 3.96 -28.843
-         }
-         a0_CIVSlotAI_0309_19 {
-          components {
-           SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
-            m_sFactionKey "CIV"
-            m_bRandomizePerFaction 1
-            m_eEntityCatalogType CHARACTER
-           }
-          }
-          coords -11.026 3.961 -27.082
-         }
-         a0_CIVSlotAI_0309_20 {
-          components {
-           SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
-            m_sFactionKey "CIV"
-            m_bRandomizePerFaction 1
-            m_eEntityCatalogType CHARACTER
-           }
-          }
-          coords -22.88 7.409 -22.898
-         }
-         a0_CIVSlotAI_0309_21 {
-          components {
-           SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
-            m_sFactionKey "CIV"
-            m_bRandomizePerFaction 1
-            m_eEntityCatalogType CHARACTER
-           }
-          }
-          coords 3.397 0.509 -31.828
-         }
-         a0_CIVSlotAI_0309_22 {
-          components {
-           SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
-            m_sFactionKey "CIV"
-            m_bRandomizePerFaction 1
-            m_eEntityCatalogType CHARACTER
-           }
-          }
-          coords -15.152 -0.347 -18.476
-         }
-        }
-       }
-      }
-     }
-    }
-   }
-   GenericEntity l9001_Patrol_V01_Slots2 : "{5F9FFF4BF027B3A3}Prefabs/Systems/ScenarioFramework/Components/Layer.et" {
-    coords 0 0 0
-    {
-     $grp GenericEntity : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
-      a0_USSRSlotAI_9001_1 {
-       components {
-        DXTR_SentryFlareLogicComponent "{6AD23994524ED570}" {
-         m_sTargetFactions "US,FIA"
-         m_fFlareHeight 60
-         m_bDebugMode 0
-        }
-        SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
-         m_sFactionKey "USSR"
-         m_bShowDebugShapesInWorkbench 0
-         m_aActivationActions {
-          SCR_ScenarioFrameworkActionAI "{6AD2399497C85997}" {
-           m_aAIActions {
-            SCR_ScenarioFrameworkAIActionDisableLOD "{6AD239949399AE9D}" {
-            }
-           }
-          }
-         }
-         m_bDynamicDespawn 1
-         m_sObjectToSpawn "{DCB41B3746FDD1BE}Prefabs/Characters/Factions/OPFOR/USSR_Army/Character_USSR_Rifleman.et"
-         m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{6AD2399E8DDD3342}" {
-         }
-         m_sWPToSpawn ""
-        }
-       }
-       coords -10.474 -0.695 13.192
-      }
-      a0_USSRSlotAI_9001_2 {
-       components {
-        DXTR_SentryFlareLogicComponent "{6AD23994524ED570}" {
-         m_sTargetFactions "US,FIA"
-         m_fFlareHeight 60
-         m_bDebugMode 0
-        }
-        SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
-         m_sFactionKey "USSR"
-         m_bShowDebugShapesInWorkbench 0
-         m_aActivationActions {
-          SCR_ScenarioFrameworkActionAI "{6AD2399497C85997}" {
-           m_aAIActions {
-            SCR_ScenarioFrameworkAIActionDisableLOD "{6AD239949399AE9D}" {
-            }
-           }
-          }
-         }
-         m_bDynamicDespawn 1
-         m_sObjectToSpawn "{DCB41B3746FDD1BE}Prefabs/Characters/Factions/OPFOR/USSR_Army/Character_USSR_Rifleman.et"
-         m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{6AD2399E8DDD3342}" {
-         }
-         m_sWPToSpawn ""
-        }
-       }
-       coords -12.632 -1.003 18.054
-      }
-     }
-     GenericEntity a0_USSRSlot_9001_1 : "{AA01691FDC4E9167}Prefabs/Systems/ScenarioFramework/Components/Slot.et" {
+     GenericEntity a0_USSRSlotAI_0302_5 : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
       components {
-       SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+       SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
         m_sFactionKey "USSR"
         m_bShowDebugShapesInWorkbench 0
         m_aActivationActions {
-         SCR_ScenarioFrameworkActionSetFuelConsumption "{6AD23997AA873980}" {
-          m_fFuelConsumption 0
-          m_fFuelConsumptionIdle 0
+         SCR_ScenarioFrameworkActionWaitAndExecute "{6ADE29E71D389B4A}" {
+          m_iDelayInSeconds 1
+          m_iDelayInSecondsMax 3
          }
         }
-        m_bDynamicDespawn 1
-        m_sObjectToSpawn "{0B4DEA8078B78A9B}Prefabs/Vehicles/Wheeled/UAZ469/UAZ469_PKM.et"
-        m_sID "a0_USSRSlot_9001_1"
-        m_sOverrideObjectDisplayName "a0_USSRSlot_9001_1"
+        m_iDynamicDespawnRange 500
+        m_bRandomizePerFaction 1
+        m_eEntityCatalogType GROUP
        }
       }
-      coords -6.998 -0.565 10.247
-      angles 2.174 140.138 -2.977
+      coords 0 0 0
+     }
+    }
+   }
+   $grp GenericEntity : "{5F9FFF4BF027B3A3}Prefabs/Systems/ScenarioFramework/Components/Layer.et" {
+    l9001_Patrol_V01_Slots2 {
+     coords 0 0 0
+     {
+      $grp GenericEntity : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
+       a0_USSRSlotAI_9001_1 {
+        components {
+         DXTR_SentryFlareLogicComponent "{6AD23994524ED570}" {
+          m_sTargetFactions "US,FIA"
+          m_fFlareHeight 60
+          m_bDebugMode 0
+         }
+         SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+          m_sFactionKey "USSR"
+          m_bShowDebugShapesInWorkbench 0
+          m_aActivationActions {
+           SCR_ScenarioFrameworkActionAI "{6AD2399497C85997}" {
+            m_aAIActions {
+             SCR_ScenarioFrameworkAIActionDisableLOD "{6AD239949399AE9D}" {
+             }
+            }
+           }
+          }
+          m_bDynamicDespawn 1
+          m_sObjectToSpawn "{DCB41B3746FDD1BE}Prefabs/Characters/Factions/OPFOR/USSR_Army/Character_USSR_Rifleman.et"
+          m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{6AD2399E8DDD3342}" {
+          }
+          m_sWPToSpawn ""
+         }
+        }
+        coords -10.474 -0.695 13.192
+       }
+       a0_USSRSlotAI_9001_2 {
+        components {
+         DXTR_SentryFlareLogicComponent "{6AD23994524ED570}" {
+          m_sTargetFactions "US,FIA"
+          m_fFlareHeight 60
+          m_bDebugMode 0
+         }
+         SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+          m_sFactionKey "USSR"
+          m_bShowDebugShapesInWorkbench 0
+          m_aActivationActions {
+           SCR_ScenarioFrameworkActionAI "{6AD2399497C85997}" {
+            m_aAIActions {
+             SCR_ScenarioFrameworkAIActionDisableLOD "{6AD239949399AE9D}" {
+             }
+            }
+           }
+          }
+          m_bDynamicDespawn 1
+          m_sObjectToSpawn "{DCB41B3746FDD1BE}Prefabs/Characters/Factions/OPFOR/USSR_Army/Character_USSR_Rifleman.et"
+          m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{6AD2399E8DDD3342}" {
+          }
+          m_sWPToSpawn ""
+         }
+        }
+        coords -12.632 -1.003 18.054
+       }
+      }
+      GenericEntity a0_USSRSlot_9001_1 : "{AA01691FDC4E9167}Prefabs/Systems/ScenarioFramework/Components/Slot.et" {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_sFactionKey "USSR"
+         m_bShowDebugShapesInWorkbench 0
+         m_aActivationActions {
+          SCR_ScenarioFrameworkActionSetFuelConsumption "{6AD23997AA873980}" {
+           m_fFuelConsumption 0
+           m_fFuelConsumptionIdle 0
+          }
+         }
+         m_bDynamicDespawn 1
+         m_sObjectToSpawn "{0B4DEA8078B78A9B}Prefabs/Vehicles/Wheeled/UAZ469/UAZ469_PKM.et"
+         m_sID "a0_USSRSlot_9001_1"
+         m_sOverrideObjectDisplayName "a0_USSRSlot_9001_1"
+        }
+       }
+       coords -6.998 -0.565 10.247
+       angles 2.174 140.138 -2.977
+      }
+     }
+    }
+    a0_l0304_Assets2 {
+     coords -7336.542 12.507 1609.604
+     {
+      $grp GenericEntity : "{AA01691FDC4E9167}Prefabs/Systems/ScenarioFramework/Components/Slot.et" {
+       a0_USSRSlot_0304_2 {
+        components {
+         SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+          m_sObjectToSpawn "{27F6A0815E6FF6EF}Prefabs/Compositions/Slotted/SlotRoadMedium/Barricade_M_USSR_01.et"
+         }
+        }
+        coords -1039.228 -79.876 118.566
+       }
+       a0_USSRSlot_0304_3 {
+        components {
+         SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+          m_sObjectToSpawn "{8828CD32EB83F737}Prefabs/Compositions/Misc/SubCompositions/Sandbag_Barricade_USSR_06.et"
+         }
+        }
+        coords -435.432 -78.74 -520.536
+        angles 1.766 9.293 0.289
+       }
+       a0_USSRSlot_0304_4 {
+        components {
+         SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+          m_sObjectToSpawn "{605A7848CB4D361A}Prefabs/Compositions/Misc/SubCompositions/Fortifications/Sandbag_Bunker_Camouflaged_USSR_01.et"
+         }
+        }
+        coords -555.472 -41.854 -156.122
+        angles -3.576 0.056 -0.897
+       }
+       a0_USSRSlot_0304_5 {
+        components {
+         SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+          m_sObjectToSpawn "{9F9924B626C5FA2C}Prefabs/Compositions/Slotted/SlotRoadLarge/Checkpoint_L_USSR_01.et"
+         }
+        }
+        coords -828.165 -53.228 271.05
+        angles -2.483 -56.098 0.487
+       }
+       a0_USSRSlot_0304_6 {
+        components {
+         SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+          m_sObjectToSpawn "{9F9924B626C5FA2C}Prefabs/Compositions/Slotted/SlotRoadLarge/Checkpoint_L_USSR_01.et"
+         }
+        }
+        coords -287.368 -55.376 -169.197
+        angles -4.553 170.428 -0.138
+       }
+       a0_USSRSlot_0304_7 {
+        components {
+         SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+          m_sObjectToSpawn "{084825E68F0FAF86}Prefabs/Compositions/Slotted/SlotFlatSmall/MachineGunNest_Scoped_S_USSR_01.et"
+         }
+        }
+        coords -454.483 -49.558 -66.532
+        angles -0.84 159.711 0.31
+       }
+      }
+     }
+    }
+    a0_l0305_QRF {
+     coords -6420.377 61.398 1205.51
+     {
+      $grp GenericEntity : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
+       a0_USSRSlotAI_0305_QRF_01 {
+        components {
+         SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+          m_sFactionKey "USSR"
+          m_bShowDebugShapesInWorkbench 0
+          m_eActivationType ON_TRIGGER_ACTIVATION
+          m_aActivationActions {
+           SCR_ScenarioFrameworkActionWaitAndExecute "{6ADE29E71D389B4A}" {
+            m_iDelayInSeconds 1
+            m_iDelayInSecondsMax 3
+           }
+          }
+          m_bDynamicDespawn 1
+          m_iDynamicDespawnRange 500
+          m_bRandomizePerFaction 1
+          m_eEntityCatalogType GROUP
+         }
+        }
+        coords -553.998 -41.699 -157.789
+        angles 0 -174.297 0
+       }
+       a0_USSRSlotAI_0305_QRF_02 {
+        components {
+         SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+          m_sFactionKey "USSR"
+          m_bShowDebugShapesInWorkbench 0
+          m_eActivationType ON_TRIGGER_ACTIVATION
+          m_aActivationActions {
+           SCR_ScenarioFrameworkActionWaitAndExecute "{6ADE29E71D389B4A}" {
+            m_iDelayInSeconds 1
+            m_iDelayInSecondsMax 3
+           }
+          }
+          m_bDynamicDespawn 1
+          m_iDynamicDespawnRange 500
+          m_bRandomizePerFaction 1
+          m_eEntityCatalogType GROUP
+         }
+        }
+        coords -434.651 -14.957 234.76
+        angles 0 -174.297 0
+       }
+       a0_USSRSlotAI_0305_QRF_03 {
+        components {
+         SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+          m_sFactionKey "USSR"
+          m_bShowDebugShapesInWorkbench 0
+          m_eActivationType ON_TRIGGER_ACTIVATION
+          m_aActivationActions {
+           SCR_ScenarioFrameworkActionWaitAndExecute "{6ADE29E71D389B4A}" {
+            m_iDelayInSeconds 1
+            m_iDelayInSecondsMax 3
+           }
+          }
+          m_bDynamicDespawn 1
+          m_iDynamicDespawnRange 500
+          m_bRandomizePerFaction 1
+          m_eEntityCatalogType GROUP
+         }
+        }
+        coords 215.976 -19.333 -93.252
+        angles 0 90.303 0
+       }
+      }
+     }
+    }
+    a0_l0305_QRF2 {
+     coords -7336.542 12.507 1609.604
+     {
+      $grp GenericEntity : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
+       a0_USSRSlotAI_0305_QRF_2 {
+        components {
+         SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+          m_sFactionKey "USSR"
+          m_bShowDebugShapesInWorkbench 0
+          m_eActivationType ON_TRIGGER_ACTIVATION
+          m_aActivationActions {
+           SCR_ScenarioFrameworkActionWaitAndExecute "{6ADE29E71D389B4A}" {
+            m_iDelayInSeconds 1
+            m_iDelayInSecondsMax 3
+           }
+          }
+          m_bDynamicDespawn 1
+          m_iDynamicDespawnRange 500
+          m_bRandomizePerFaction 1
+          m_eEntityCatalogType GROUP
+         }
+        }
+        coords -553.998 -41.699 -157.789
+        angles 0 -174.297 0
+       }
+       a0_USSRSlotAI_0305_QRF_3 {
+        components {
+         SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+          m_sFactionKey "USSR"
+          m_bShowDebugShapesInWorkbench 0
+          m_eActivationType ON_TRIGGER_ACTIVATION
+          m_aActivationActions {
+           SCR_ScenarioFrameworkActionWaitAndExecute "{6ADE29E71D389B4A}" {
+            m_iDelayInSeconds 1
+            m_iDelayInSecondsMax 3
+           }
+          }
+          m_bDynamicDespawn 1
+          m_iDynamicDespawnRange 500
+          m_bRandomizePerFaction 1
+          m_eEntityCatalogType GROUP
+         }
+        }
+        coords -434.651 -14.957 234.76
+        angles 0 -174.297 0
+       }
+       a0_USSRSlotAI_0305_QRF_4 {
+        components {
+         SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+          m_sFactionKey "USSR"
+          m_bShowDebugShapesInWorkbench 0
+          m_eActivationType ON_TRIGGER_ACTIVATION
+          m_aActivationActions {
+           SCR_ScenarioFrameworkActionWaitAndExecute "{6ADE29E71D389B4A}" {
+            m_iDelayInSeconds 1
+            m_iDelayInSecondsMax 3
+           }
+          }
+          m_bDynamicDespawn 1
+          m_iDynamicDespawnRange 500
+          m_bRandomizePerFaction 1
+          m_eEntityCatalogType GROUP
+         }
+        }
+        coords 215.976 -19.333 -93.252
+        angles 0 90.303 0
+       }
+      }
+     }
+    }
+    a0_l0309_CIV2 {
+     coords -7900.521 -36.587 1610.54
+     {
+      $grp GenericEntity : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
+       a0_CIVSlotAI_0309_2 {
+        components {
+         SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+          m_sFactionKey "CIV"
+          m_bRandomizePerFaction 1
+          m_eEntityCatalogType CHARACTER
+         }
+        }
+        coords -4.621 7.421 -35.058
+       }
+       a0_CIVSlotAI_0309_3 {
+        components {
+         SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+          m_sFactionKey "CIV"
+          m_bRandomizePerFaction 1
+          m_eEntityCatalogType CHARACTER
+         }
+        }
+        coords -2.401 5.684 -27.444
+       }
+       a0_CIVSlotAI_0309_4 {
+        components {
+         SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+          m_sFactionKey "CIV"
+          m_bRandomizePerFaction 1
+          m_eEntityCatalogType CHARACTER
+         }
+        }
+        coords 5.775 3.96 -28.843
+       }
+       a0_CIVSlotAI_0309_5 {
+        components {
+         SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+          m_sFactionKey "CIV"
+          m_bRandomizePerFaction 1
+          m_eEntityCatalogType CHARACTER
+         }
+        }
+        coords -11.026 3.961 -27.082
+       }
+       a0_CIVSlotAI_0309_6 {
+        components {
+         SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+          m_sFactionKey "CIV"
+          m_bRandomizePerFaction 1
+          m_eEntityCatalogType CHARACTER
+         }
+        }
+        coords -22.88 7.409 -22.898
+       }
+       a0_CIVSlotAI_0309_7 {
+        components {
+         SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+          m_sFactionKey "CIV"
+          m_bRandomizePerFaction 1
+          m_eEntityCatalogType CHARACTER
+         }
+        }
+        coords 3.397 0.509 -31.828
+       }
+       a0_CIVSlotAI_0309_8 {
+        components {
+         SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+          m_sFactionKey "CIV"
+          m_bRandomizePerFaction 1
+          m_eEntityCatalogType CHARACTER
+         }
+        }
+        coords -15.152 -0.347 -18.476
+       }
+      }
      }
     }
    }

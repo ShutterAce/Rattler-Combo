@@ -955,7 +955,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
          m_sWPToSpawn "{4ECD14650D82F5CA}Prefabs/AI/Waypoints/AIWaypoint_Loiter_CO.et"
         }
        }
-       coords -70.185 35.289 -462.073
+       coords -70.185 1.377 -462.073
        angles 0 -73.694 0
       }
       SlotAI90 {
