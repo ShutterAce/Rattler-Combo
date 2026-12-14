@@ -1,41 +1,11 @@
-class DXTR_KolguyevCampaignSaveData : JsonApiStruct
-{
-	bool m_bAct01_Skalisty;
-	bool m_bAct02_Udarnik;
-	bool m_bAct03_Ugoldar;
-	bool m_bAct04_Gorshkovo;
-	bool m_bAct05_Mineraly;
-	bool m_bAct06_Airfield;
-
-	void DXTR_KolguyevCampaignSaveData()
-	{
-		RegV("m_bAct01_Skalisty");
-		RegV("m_bAct02_Udarnik");
-		RegV("m_bAct03_Ugoldar");
-		RegV("m_bAct04_Gorshkovo");
-		RegV("m_bAct05_Mineraly");
-		RegV("m_bAct06_Airfield");
-	}
-
-	void ResetAll()
-	{
-		m_bAct01_Skalisty = false;
-		m_bAct02_Udarnik = false;
-		m_bAct03_Ugoldar = false;
-		m_bAct04_Gorshkovo = false;
-		m_bAct05_Mineraly = false;
-		m_bAct06_Airfield = false;
-	}
-}
-
-[ComponentEditorProps(category: "DXTR/GameMode", description: "Tracks multi-act campaign completion via JSON, enforces Act prerequisites, and activates additive a0_-a4_ threat layers.")]
+[ComponentEditorProps(category: "DXTR/GameMode", description: "In-session Dynamic Operations & Escalation Director. Chains Skalisty Island into dynamic mainland objectives, manages live Soviet Alert tiers (a0_-a4_), and unlocks forward LZ spawn points.")]
 class DXTR_CampaignProgressComponentClass : SCR_BaseGameModeComponentClass
 {
 }
 
 class DXTR_CampaignProgressComponent : SCR_BaseGameModeComponent
 {
-	[Attribute("Act01", UIWidgets.ComboBox, "Select which Act this Mission Header represents.", "", {
+	[Attribute("Act01", UIWidgets.ComboBox, "Initial Stage Area activated when the operation begins.", "", {
 		new ParamEnum("Act01 - Skalisty Island (FOB)", "Act01"),
 		new ParamEnum("Act02 - Udarnik", "Act02"),
 		new ParamEnum("Act03 - Ugoldar", "Act03"),
@@ -43,32 +13,22 @@ class DXTR_CampaignProgressComponent : SCR_BaseGameModeComponent
 		new ParamEnum("Act05 - Mineraly", "Act05"),
 		new ParamEnum("Act06 - Airfield Diversion", "Act06")
 	})]
-	protected string m_sCurrentActID;
+	protected string m_sInitialStageID;
 
-	[Attribute("$profile:DXTR_KolguyevCampaign.json", UIWidgets.EditBox, "Path to persistent campaign progress JSON file.")]
-	protected string m_sSaveFilePath;
+	[Attribute("Act02,Act03,Act04,Act05", UIWidgets.EditBox, "Comma-separated pool of mainland Stage IDs eligible for random Stage 2 selection.")]
+	protected string m_sMainlandStagePool;
 
-	[Attribute("true", UIWidgets.CheckBox, "Automatically record this Act as completed when the scenario ends in victory.")]
-	protected bool m_bAutoSaveOnVictory;
+	[Attribute("0", UIWidgets.Slider, "Starting Soviet Alert Level for mainland stages (0 = a0 Base, 4 = a4 Max Escalation).", "0 4 1")]
+	protected int m_iBaseAlertLevel;
 
-	[Attribute("false", UIWidgets.CheckBox, "Reset the entire campaign JSON back to fresh state once all main Acts are completed.")]
-	protected bool m_bResetCampaignAfterFinale;
-
-	[Attribute("-1", UIWidgets.EditBox, "Force Threat Tier for solo testing (-1 = Auto, 0 = a0 Base, 1 = +a1 Green, 2 = +a2 Yellow, 3 = +a3 Orange, 4 = +a4 Red)")]
+	[Attribute("-1", UIWidgets.EditBox, "Force Threat Tier override for solo testing (-1 = Dynamic, 0-4 = Forced Tier)")]
 	protected int m_iDebugForceThreatTier;
 
-	protected ref DXTR_KolguyevCampaignSaveData m_CampaignData;
+	protected string m_sActiveStageID;
+	protected int m_iCurrentAlertLevel;
+	protected ref array<string> m_aCompletedStages = {};
 
-	override void OnPostInit(IEntity owner)
-	{
-		super.OnPostInit(owner);
-
-		if (!Replication.IsServer())
-			return;
-
-		LoadCampaignData();
-	}
-
+	//------------------------------------------------------------------------------------------------
 	override void OnGameModeStart()
 	{
 		super.OnGameModeStart();
@@ -76,40 +36,146 @@ class DXTR_CampaignProgressComponent : SCR_BaseGameModeComponent
 		if (!Replication.IsServer())
 			return;
 
-		LoadCampaignData();
-		LogCampaignStatus();
+		m_iCurrentAlertLevel = Math.ClampInt(m_iBaseAlertLevel, 0, 4);
+		m_sActiveStageID = m_sInitialStageID;
 
-		if (!ArePrerequisitesMet(m_sCurrentActID))
-		{
-			Print(string.Format("[DXTR_Campaign] WARNING: Prerequisites for '%1' are NOT yet met!", m_sCurrentActID), LogLevel.WARNING);
-		}
-		else
-		{
-			Print(string.Format("[DXTR_Campaign] Prerequisites verified for '%1'. Act active.", m_sCurrentActID), LogLevel.NORMAL);
-		}
+		Print(string.Format("[DXTR_OpsDirector] Starting operation at Stage '%1' (Alert Level: %2).", m_sActiveStageID, m_iCurrentAlertLevel), LogLevel.NORMAL);
 
-		// Filter global spawn points so only DXTR_SpawnPoint_<CurrentActID>_* remain active on the deploy map
-		GetGame().GetCallqueue().CallLater(FilterSpawnPointsForCurrentAct, 500, false);
-
-		ConfigureActiveActAndThreatLayers();
-	}
-
-	override void OnGameModeEnd(SCR_GameModeEndData data)
-	{
-		super.OnGameModeEnd(data);
-
-		if (!Replication.IsServer() || !m_bAutoSaveOnVictory)
-			return;
-
-		if (data && data.GetEndReason() == EGameOverTypes.EDITOR_FACTION_VICTORY)
-		{
-			MarkActCompleted(m_sCurrentActID);
-		}
+		GetGame().GetCallqueue().CallLater(FilterSpawnPointsForStage, 500, false, m_sActiveStageID);
+		ActivateStage(m_sActiveStageID);
 	}
 
 	//------------------------------------------------------------------------------------------------
-	//! Disables any DXTR_SpawnPoint_Act* entities that do not belong to m_sCurrentActID
-	protected void FilterSpawnPointsForCurrentAct()
+	//! Activates a specific stage Area and updates spawn points to match
+	void ActivateStage(string stageID)
+	{
+		if (!Replication.IsServer())
+			return;
+
+		string targetAreaName = GetAreaNameForStage(stageID);
+		if (targetAreaName.IsEmpty())
+		{
+			Print(string.Format("[DXTR_OpsDirector] Unknown Stage ID '%1'.", stageID), LogLevel.WARNING);
+			return;
+		}
+
+		m_sActiveStageID = stageID;
+		int tier = ResolveThreatTierForStage(stageID);
+
+		FilterSpawnPointsForStage(stageID);
+		ApplyThreatLayersToArea(targetAreaName, tier);
+	}
+
+	//------------------------------------------------------------------------------------------------
+	//! Marks current stage complete and activates a specific next stage (e.g., "Act04")
+	void AdvanceToStage(string nextStageID)
+	{
+		if (!Replication.IsServer())
+			return;
+
+		if (!m_sActiveStageID.IsEmpty() && !m_aCompletedStages.Contains(m_sActiveStageID))
+			m_aCompletedStages.Insert(m_sActiveStageID);
+
+		Print(string.Format("[DXTR_OpsDirector] Stage '%1' complete -> Advancing to '%2' (Alert Level: %3).", m_sActiveStageID, nextStageID, m_iCurrentAlertLevel), LogLevel.NORMAL);
+		ActivateStage(nextStageID);
+	}
+
+	//------------------------------------------------------------------------------------------------
+	//! Picks an uncompleted mainland stage from m_sMainlandStagePool at random and activates it
+	void AdvanceToRandomMainlandStage()
+	{
+		if (!Replication.IsServer())
+			return;
+
+		if (!m_sActiveStageID.IsEmpty() && !m_aCompletedStages.Contains(m_sActiveStageID))
+			m_aCompletedStages.Insert(m_sActiveStageID);
+
+		array<string> rawPool = {};
+		m_sMainlandStagePool.Split(",", rawPool, true);
+
+		array<string> candidates = {};
+		foreach (string id : rawPool)
+		{
+			string cleanID = id.Trim();
+			if (!cleanID.IsEmpty() && !m_aCompletedStages.Contains(cleanID))
+				candidates.Insert(cleanID);
+		}
+
+		if (candidates.IsEmpty())
+		{
+			Print("[DXTR_OpsDirector] No uncompleted mainland stages left in pool!", LogLevel.WARNING);
+			return;
+		}
+
+		string chosenStage = candidates.GetRandomElement();
+		Print(string.Format("[DXTR_OpsDirector] Randomly selected mainland target: '%1' (Alert Level: %2).", chosenStage, m_iCurrentAlertLevel), LogLevel.NORMAL);
+		ActivateStage(chosenStage);
+	}
+
+	//------------------------------------------------------------------------------------------------
+	//! Increases live Soviet Alert Level (0-4) when flares, alarms, or QRF trigger
+	void EscalateAlertLevel(int delta = 1)
+	{
+		if (!Replication.IsServer())
+			return;
+
+		int oldLevel = m_iCurrentAlertLevel;
+		m_iCurrentAlertLevel = Math.ClampInt(m_iCurrentAlertLevel + delta, 0, 4);
+		Print(string.Format("[DXTR_OpsDirector] Soviet Alert Level escalated: %1 -> %2.", oldLevel, m_iCurrentAlertLevel), LogLevel.NORMAL);
+	}
+
+	//------------------------------------------------------------------------------------------------
+	//! Reduces live Soviet Alert Level (0-4), e.g. after completing the Airfield Diversion
+	void ReduceAlertLevel(int delta = 1)
+	{
+		if (!Replication.IsServer())
+			return;
+
+		int oldLevel = m_iCurrentAlertLevel;
+		m_iCurrentAlertLevel = Math.ClampInt(m_iCurrentAlertLevel - delta, 0, 4);
+		Print(string.Format("[DXTR_OpsDirector] Soviet Alert Level reduced: %1 -> %2.", oldLevel, m_iCurrentAlertLevel), LogLevel.NORMAL);
+	}
+
+	//------------------------------------------------------------------------------------------------
+	int GetCurrentAlertLevel()
+	{
+		return m_iCurrentAlertLevel;
+	}
+
+	//------------------------------------------------------------------------------------------------
+	string GetActiveStageID()
+	{
+		return m_sActiveStageID;
+	}
+
+	//------------------------------------------------------------------------------------------------
+	protected int ResolveThreatTierForStage(string stageID)
+	{
+		if (m_iDebugForceThreatTier >= 0)
+			return Math.ClampInt(m_iDebugForceThreatTier, 0, 4);
+
+		// Stage 1 (Skalisty Island): Scale a0_-a4_ by connected player count
+		if (stageID == "Act01")
+		{
+			int playerCount = 1;
+			PlayerManager pm = GetGame().GetPlayerManager();
+			if (pm)
+				playerCount = pm.GetPlayerCount();
+
+			if (playerCount <= 2) return 0;
+			if (playerCount <= 4) return 1;
+			if (playerCount <= 6) return 2;
+			if (playerCount <= 8) return 3;
+			return 4;
+		}
+
+		// Mainland Stages: Use live in-session Soviet Alert Level
+		return m_iCurrentAlertLevel;
+	}
+
+	//------------------------------------------------------------------------------------------------
+	//! Enables DXTR_SpawnPoint_<stageID>_* for the active stage and disables all other Act spawn points
+	void FilterSpawnPointsForStage(string stageID)
 	{
 		if (!Replication.IsServer())
 			return;
@@ -118,7 +184,8 @@ class DXTR_CampaignProgressComponent : SCR_BaseGameModeComponent
 		if (!spawnPoints)
 			return;
 
-		string activePrefix = "DXTR_SpawnPoint_" + m_sCurrentActID + "_";
+		string activePrefix = "DXTR_SpawnPoint_" + stageID + "_";
+		int enabledCount = 0;
 		int disabledCount = 0;
 
 		foreach (SCR_SpawnPoint sp : spawnPoints)
@@ -130,68 +197,28 @@ class DXTR_CampaignProgressComponent : SCR_BaseGameModeComponent
 			if (!spName.StartsWith("DXTR_SpawnPoint_Act"))
 				continue;
 
-			if (!spName.StartsWith(activePrefix))
+			if (spName.StartsWith(activePrefix))
+			{
+				sp.SetFactionKey("US");
+				enabledCount++;
+			}
+			else
 			{
 				sp.SetFactionKey("");
 				disabledCount++;
 			}
 		}
 
-		Print(string.Format("[DXTR_Campaign] Spawn filter active for '%1' (disabled %2 inactive Act spawn points).", m_sCurrentActID, disabledCount), LogLevel.NORMAL);
+		Print(string.Format("[DXTR_OpsDirector] Spawn points updated for '%1' (%2 active, %3 disabled).", stageID, enabledCount, disabledCount), LogLevel.NORMAL);
 	}
 
 	//------------------------------------------------------------------------------------------------
-	//! Determines active target Area and Threat Tier (0-4), then activates matching a0_-a4_ layers
-	void ConfigureActiveActAndThreatLayers()
-	{
-		if (!Replication.IsServer())
-			return;
-
-		string targetAreaName = GetAreaNameForAct(m_sCurrentActID);
-		if (targetAreaName.IsEmpty())
-			return;
-
-		int tier = m_iDebugForceThreatTier;
-
-		if (tier < 0)
-		{
-			if (m_sCurrentActID == "Act01")
-			{
-				// Act 01 (Skalisty Island): Scale a0_-a4_ by connected player count
-				int playerCount = 1;
-				PlayerManager pm = GetGame().GetPlayerManager();
-				if (pm)
-					playerCount = pm.GetPlayerCount();
-
-				if (playerCount <= 2)
-					tier = 0; // a0_ Base
-				else if (playerCount <= 4)
-					tier = 1; // + a1_ Green
-				else if (playerCount <= 6)
-					tier = 2; // + a2_ Yellow
-				else if (playerCount <= 8)
-					tier = 3; // + a3_ Orange
-				else
-					tier = 4; // + a4_ Red
-			}
-			else
-			{
-				// Acts 02-06 (Mainland): Scale a0_-a4_ by Soviet Alert Level (mines completed minus Airfield diversion)
-				tier = GetSovietAlertLevel(m_CampaignData.m_bAct06_Airfield);
-			}
-		}
-
-		ApplyThreatLayersToArea(targetAreaName, tier);
-	}
-
-	//------------------------------------------------------------------------------------------------
-	//! Iterates direct child layers of areaName and initializes any layer prefixed with a0_..a<maxTier>_
-	void ApplyThreatLayersToArea(string areaName, int maxTier)
+	protected void ApplyThreatLayersToArea(string areaName, int maxTier)
 	{
 		IEntity areaEnt = GetGame().GetWorld().FindEntityByName(areaName);
 		if (!areaEnt)
 		{
-			Print(string.Format("[DXTR_Campaign] Target Area '%1' not found in world.", areaName), LogLevel.WARNING);
+			Print(string.Format("[DXTR_OpsDirector] Target Area '%1' not found in world.", areaName), LogLevel.WARNING);
 			return;
 		}
 
@@ -202,7 +229,6 @@ class DXTR_CampaignProgressComponent : SCR_BaseGameModeComponent
 			string childName = child.GetName();
 			int layerTier = GetPrefixTier(childName);
 
-			// Activate if layer has no tier prefix (always-on) or if its tier <= maxTier
 			if (layerTier == -1 || layerTier <= maxTier)
 			{
 				SCR_ScenarioFrameworkLayerBase sfLayer = SCR_ScenarioFrameworkLayerBase.Cast(child.FindComponent(SCR_ScenarioFrameworkLayerBase));
@@ -216,7 +242,7 @@ class DXTR_CampaignProgressComponent : SCR_BaseGameModeComponent
 			child = child.GetSibling();
 		}
 
-		Print(string.Format("[DXTR_Campaign] Area '%1' initialized at Threat Tier %2 (%3 layers active).", areaName, maxTier, activatedCount), LogLevel.NORMAL);
+		Print(string.Format("[DXTR_OpsDirector] Area '%1' initialized at Threat Tier %2 (%3 layers active).", areaName, maxTier, activatedCount), LogLevel.NORMAL);
 	}
 
 	//------------------------------------------------------------------------------------------------
@@ -231,9 +257,9 @@ class DXTR_CampaignProgressComponent : SCR_BaseGameModeComponent
 	}
 
 	//------------------------------------------------------------------------------------------------
-	protected string GetAreaNameForAct(string actID)
+	protected string GetAreaNameForStage(string stageID)
 	{
-		switch (actID)
+		switch (stageID)
 		{
 			case "Act01": return "a1700_SkalistyIsland";
 			case "Act02": return "a0300_Udarnik";
@@ -244,143 +270,63 @@ class DXTR_CampaignProgressComponent : SCR_BaseGameModeComponent
 		}
 		return string.Empty;
 	}
+}
 
-	//------------------------------------------------------------------------------------------------
-	void MarkActCompleted(string actID)
+//------------------------------------------------------------------------------------------------
+//! Scenario Framework Action: Advances the operation to a specific Stage ID or picks a random mainland target
+[BaseContainerProps(), SCR_ContainerActionTitle()]
+class DXTR_ActionAdvanceStage : SCR_ScenarioFrameworkActionBase
+{
+	[Attribute("true", UIWidgets.CheckBox, "Pick an uncompleted mainland stage at random from m_sMainlandStagePool.")]
+	protected bool m_bPickRandomMainlandStage;
+
+	[Attribute("Act04", UIWidgets.EditBox, "Specific Stage ID to activate if Random is unchecked (e.g., Act02, Act03, Act04, Act05, Act06).")]
+	protected string m_sTargetStageID;
+
+	override void OnActivate(IEntity object)
 	{
 		if (!Replication.IsServer())
 			return;
 
-		if (!m_CampaignData)
-			LoadCampaignData();
-
-		switch (actID)
-		{
-			case "Act01": m_CampaignData.m_bAct01_Skalisty = true; break;
-			case "Act02": m_CampaignData.m_bAct02_Udarnik = true; break;
-			case "Act03": m_CampaignData.m_bAct03_Ugoldar = true; break;
-			case "Act04": m_CampaignData.m_bAct04_Gorshkovo = true; break;
-			case "Act05": m_CampaignData.m_bAct05_Mineraly = true; break;
-			case "Act06": m_CampaignData.m_bAct06_Airfield = true; break;
-		}
-
-		if (m_bResetCampaignAfterFinale && m_CampaignData.m_bAct01_Skalisty
-			&& m_CampaignData.m_bAct02_Udarnik && m_CampaignData.m_bAct03_Ugoldar
-			&& m_CampaignData.m_bAct04_Gorshkovo && m_CampaignData.m_bAct05_Mineraly)
-		{
-			Print("[DXTR_Campaign] All main objectives completed! Resetting campaign progression for next cycle.", LogLevel.NORMAL);
-			m_CampaignData.ResetAll();
-		}
-
-		SaveCampaignData();
-		Print(string.Format("[DXTR_Campaign] Progress saved: '%1' marked COMPLETE.", actID), LogLevel.NORMAL);
-	}
-
-	//------------------------------------------------------------------------------------------------
-	int GetCompletedMainlandActsCount()
-	{
-		if (!m_CampaignData)
-			LoadCampaignData();
-
-		int count = 0;
-		if (m_CampaignData.m_bAct02_Udarnik) count++;
-		if (m_CampaignData.m_bAct03_Ugoldar) count++;
-		if (m_CampaignData.m_bAct04_Gorshkovo) count++;
-		if (m_CampaignData.m_bAct05_Mineraly) count++;
-
-		return count;
-	}
-
-	//------------------------------------------------------------------------------------------------
-	int GetSovietAlertLevel(bool decoyCompleted = false)
-	{
-		int alertLevel = GetCompletedMainlandActsCount();
-		if (decoyCompleted && alertLevel > 0)
-			alertLevel--;
-
-		return alertLevel;
-	}
-
-	//------------------------------------------------------------------------------------------------
-	bool ArePrerequisitesMet(string actID)
-	{
-		if (!m_CampaignData)
-			LoadCampaignData();
-
-		if (actID == "Act01")
-			return true;
-
-		if (actID == "Act02" || actID == "Act03" || actID == "Act04" || actID == "Act05" || actID == "Act06")
-			return m_CampaignData.m_bAct01_Skalisty;
-
-		return false;
-	}
-
-	//------------------------------------------------------------------------------------------------
-	string GetNextEligibleActID()
-	{
-		if (!m_CampaignData)
-			LoadCampaignData();
-
-		if (!m_CampaignData.m_bAct01_Skalisty) return "Act01";
-		if (!m_CampaignData.m_bAct02_Udarnik) return "Act02";
-		if (!m_CampaignData.m_bAct03_Ugoldar) return "Act03";
-		if (!m_CampaignData.m_bAct04_Gorshkovo) return "Act04";
-		if (!m_CampaignData.m_bAct05_Mineraly) return "Act05";
-		if (!m_CampaignData.m_bAct06_Airfield) return "Act06";
-
-		return "Act01";
-	}
-
-	//------------------------------------------------------------------------------------------------
-	void ResetCampaignProgress()
-	{
-		if (!Replication.IsServer())
+		BaseGameMode gm = GetGame().GetGameMode();
+		if (!gm)
 			return;
 
-		if (!m_CampaignData)
-			m_CampaignData = new DXTR_KolguyevCampaignSaveData();
+		DXTR_CampaignProgressComponent director = DXTR_CampaignProgressComponent.Cast(gm.FindComponent(DXTR_CampaignProgressComponent));
+		if (!director)
+			return;
 
-		m_CampaignData.ResetAll();
-		SaveCampaignData();
-		Print("[DXTR_Campaign] Campaign progress manually reset.", LogLevel.NORMAL);
-	}
-
-	//------------------------------------------------------------------------------------------------
-	protected void LoadCampaignData()
-	{
-		m_CampaignData = new DXTR_KolguyevCampaignSaveData();
-
-		if (FileIO.FileExists(m_sSaveFilePath))
-			m_CampaignData.LoadFromFile(m_sSaveFilePath);
+		if (m_bPickRandomMainlandStage)
+			director.AdvanceToRandomMainlandStage();
 		else
-		{
-			m_CampaignData.ResetAll();
-			SaveCampaignData();
-		}
+			director.AdvanceToStage(m_sTargetStageID);
 	}
+}
 
-	//------------------------------------------------------------------------------------------------
-	protected void SaveCampaignData()
+//------------------------------------------------------------------------------------------------
+//! Scenario Framework Action: Adjusts live Soviet Alert Level (+1 escalate, -1 reduce)
+[BaseContainerProps(), SCR_ContainerActionTitle()]
+class DXTR_ActionModifyAlertLevel : SCR_ScenarioFrameworkActionBase
+{
+	[Attribute("1", UIWidgets.EditBox, "Alert level delta (+1 to escalate, -1 to reduce).")]
+	protected int m_iAlertDelta;
+
+	override void OnActivate(IEntity object)
 	{
-		if (!m_CampaignData)
+		if (!Replication.IsServer())
 			return;
 
-		m_CampaignData.SaveToFile(m_sSaveFilePath);
-	}
-
-	//------------------------------------------------------------------------------------------------
-	protected void LogCampaignStatus()
-	{
-		if (!m_CampaignData)
+		BaseGameMode gm = GetGame().GetGameMode();
+		if (!gm)
 			return;
 
-		Print(string.Format("[DXTR_Campaign_Status] Act01(Skalisty): %1 | Act02(Udarnik): %2 | Act03(Ugoldar): %3 | Act04(Gorshkovo): %4 | Act05(Mineraly): %5 | Act06(AirfieldDiversion): %6",
-			m_CampaignData.m_bAct01_Skalisty,
-			m_CampaignData.m_bAct02_Udarnik,
-			m_CampaignData.m_bAct03_Ugoldar,
-			m_CampaignData.m_bAct04_Gorshkovo,
-			m_CampaignData.m_bAct05_Mineraly,
-			m_CampaignData.m_bAct06_Airfield), LogLevel.NORMAL);
+		DXTR_CampaignProgressComponent director = DXTR_CampaignProgressComponent.Cast(gm.FindComponent(DXTR_CampaignProgressComponent));
+		if (!director)
+			return;
+
+		if (m_iAlertDelta >= 0)
+			director.EscalateAlertLevel(m_iAlertDelta);
+		else
+			director.ReduceAlertLevel(Math.AbsInt(m_iAlertDelta));
 	}
 }

@@ -5733,10 +5733,10 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
             SlotAI66 {
              components {
               SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
-               m_sFactionKey "CIV"
                m_sObjectToSpawn "{045DD7FE740EDBA1}Prefabs/Groups/Patriot/Group_Patriot_Duo.et"
               }
              }
+             coords 3.043 0.001 -2.02
             }
             SlotAI78 {
              components {
@@ -5744,6 +5744,7 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
                m_sObjectToSpawn "{6307F42403E9B8A4}Prefabs/Groups/INDFOR/Group_FIA_SharpshooterTeam.et"
               }
              }
+             coords 37.081 2.659 3.401
             }
            }
            GenericEntity SlotExtraction3 : "{9C47DECB98FDA4DA}Prefabs/Systems/ScenarioFramework/Components/SlotExtraction.et" {
@@ -5958,7 +5959,6 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
             SlotAI25 {
              components {
               SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
-               m_sFactionKey "CIV"
                m_sObjectToSpawn "{F417795BA54063B6}Prefabs/Groups/Patriot/Group_Patriot_Sniper.et"
               }
              }
@@ -5975,6 +5975,7 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
                }
               }
              }
+             coords 39.396 3.01 -324.117
             }
            }
            GenericEntity SlotExtraction1 : "{9C47DECB98FDA4DA}Prefabs/Systems/ScenarioFramework/Components/SlotExtraction.et" {
@@ -6121,7 +6122,6 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
             SlotAI31 {
              components {
               SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
-               m_sFactionKey "CIV"
                m_sObjectToSpawn "{F417795BA54063B6}Prefabs/Groups/Patriot/Group_Patriot_Sniper.et"
               }
              }
@@ -6432,7 +6432,6 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
             SlotAI14 {
              components {
               SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
-               m_sFactionKey "CIV"
                m_bShowDebugShapesInWorkbench 0
                m_bDynamicDespawn 1
                m_iDynamicDespawnRange 150

@@ -6063,6 +6063,8 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           }
           FIASlotAI42 {
            components {
+            DXTR_ScenarioRespawnerComponent "{6B0875B3E7AFBF93}" {
+            }
             SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
              m_SpawnChildren RANDOM_BASED_ON_PLAYERS_COUNT
              m_sFactionKey "FIA"
@@ -6084,7 +6086,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
              m_bExcludeFromDynamicDespawnOnVehicleEntered 0
             }
            }
-           coords -117.032 -11.913 31.582
+           coords -90.985 -10.99 69.898
            angles 0 131.278 0
           }
          }
@@ -7070,6 +7072,10 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
         {
          GenericEntity PatriotSlotAI_20 : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
           components {
+           DXTR_ScenarioRespawnerComponent "{6B0875B369A5ED67}" {
+            m_fRespawnDelay 60
+            m_iMaximumRespawns 1
+           }
            SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
             m_sFactionKey "Patriot"
             m_bShowDebugShapesInWorkbench 0
@@ -13512,6 +13518,9 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
            {
             GenericEntity USSRSlotAI31 : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
              components {
+              DXTR_ScenarioRespawnerComponent "{6B0875B27D82FB5C}" {
+               m_iMaximumRespawns 2
+              }
               SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
                m_sFactionKey "USSR"
                m_aActivationActions {
@@ -14040,6 +14049,9 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
               {
                GenericEntity USSRSlotAI66 : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
                 components {
+                 DXTR_ScenarioRespawnerComponent "{6B0875B26EACC92C}" {
+                  m_iMaximumRespawns 1
+                 }
                  SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
                   m_bShowDebugShapesInWorkbench 0
                   m_aActivationActions {
@@ -14077,6 +14089,9 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
               {
                GenericEntity USSRSlotAI68 : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
                 components {
+                 DXTR_ScenarioRespawnerComponent "{6B0875B2F336BEF7}" {
+                  m_iMaximumRespawns 1
+                 }
                  SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
                   m_sFactionKey "USSR"
                   m_bShowDebugShapesInWorkbench 0

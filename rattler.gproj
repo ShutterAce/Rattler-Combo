@@ -1,9 +1,9 @@
 GameProject {
  ID "ArlandOperationRattler"
  GUID "686F1CD01C02C6FD"
- TITLE "Task Force Rattler Mission Pack"
+ TITLE "SAR Task Force Rattler Mission Pack"
  Dependencies {
-  "58D0FB3206B6F859" "6A1CE4A787F29AB3"
+  "58D0FB3206B6F859" "6A1CE4A787F29AB3" "6AFD6DA691310E0E"
  }
  Configurations {
   GameProjectConfig PC {
