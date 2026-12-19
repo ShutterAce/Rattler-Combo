@@ -1,4 +1,4 @@
-[ComponentEditorProps(category: "DXTR/GameMode", description: "In-session Dynamic Operations & Escalation Director. Chains Skalisty Island into dynamic mainland objectives, manages live Soviet Alert tiers (a0_-a4_), and unlocks forward LZ spawn points.")]
+[ComponentEditorProps(category: "DXTR/GameMode", description: "In-session Dynamic Operations & Escalation Director. Chains Skalisty Island into dynamic mainland objectives, tracks stage flare counts, gates escalation on comms survival, and unlocks forward LZ spawn points.")]
 class DXTR_CampaignProgressComponentClass : SCR_BaseGameModeComponentClass
 {
 }
@@ -21,13 +21,19 @@ class DXTR_CampaignProgressComponent : SCR_BaseGameModeComponent
 	[Attribute("0", UIWidgets.Slider, "Starting Soviet Alert Level for mainland stages (0 = a0 Base, 4 = a4 Max Escalation).", "0 4 1")]
 	protected int m_iBaseAlertLevel;
 
+	[Attribute("3", UIWidgets.Slider, "Number of flare launches within a stage required to escalate Soviet Alert Level by +1.", "1 10 1")]
+	protected int m_iFlaresPerEscalation;
+
 	[Attribute("-1", UIWidgets.EditBox, "Force Threat Tier override for solo testing (-1 = Dynamic, 0-4 = Forced Tier)")]
 	protected int m_iDebugForceThreatTier;
 
 	protected string m_sActiveStageID;
 	protected int m_iCurrentAlertLevel;
+	protected int m_iStageFlareCount = 0;
+	protected bool m_bCommsDestroyed = false;
+	protected bool m_bFlareEscalationTriggered = false;
 	protected ref array<string> m_aCompletedStages = {};
-
+	
 	//------------------------------------------------------------------------------------------------
 	override void OnGameModeStart()
 	{
@@ -36,8 +42,11 @@ class DXTR_CampaignProgressComponent : SCR_BaseGameModeComponent
 		if (!Replication.IsServer())
 			return;
 
+		// Subscribe to Core's flare event without coupling Core to Rattler
+		DXTR_SentryFlareLogicComponent.GetOnFlareLaunched().Insert(OnSentryFlareLaunched);
+
 		m_iCurrentAlertLevel = Math.ClampInt(m_iBaseAlertLevel, 0, 4);
-		m_sActiveStageID = m_sInitialStageID;
+		m_sActiveStageID = NormalizeStageID(m_sInitialStageID);
 
 		Print(string.Format("[DXTR_OpsDirector] Starting operation at Stage '%1' (Alert Level: %2).", m_sActiveStageID, m_iCurrentAlertLevel), LogLevel.NORMAL);
 
@@ -46,11 +55,25 @@ class DXTR_CampaignProgressComponent : SCR_BaseGameModeComponent
 	}
 
 	//------------------------------------------------------------------------------------------------
-	//! Activates a specific stage Area and updates spawn points to match
+	void ~DXTR_CampaignProgressComponent()
+	{
+		DXTR_SentryFlareLogicComponent.GetOnFlareLaunched().Remove(OnSentryFlareLaunched);
+	}
+
+	//------------------------------------------------------------------------------------------------
+	protected void OnSentryFlareLaunched(int count)
+	{
+		RegisterFlareLaunch(count);
+	}
+	
+	//------------------------------------------------------------------------------------------------
+	//! Activates a specific stage Area, resets stage flare/comms state, and updates spawn points to match
 	void ActivateStage(string stageID)
 	{
 		if (!Replication.IsServer())
 			return;
+
+		stageID = NormalizeStageID(stageID);
 
 		string targetAreaName = GetAreaNameForStage(stageID);
 		if (targetAreaName.IsEmpty())
@@ -60,6 +83,10 @@ class DXTR_CampaignProgressComponent : SCR_BaseGameModeComponent
 		}
 
 		m_sActiveStageID = stageID;
+		m_iStageFlareCount = 0;
+		m_bCommsDestroyed = false;
+		m_bFlareEscalationTriggered = false;
+		
 		int tier = ResolveThreatTierForStage(stageID);
 
 		FilterSpawnPointsForStage(stageID);
@@ -96,7 +123,7 @@ class DXTR_CampaignProgressComponent : SCR_BaseGameModeComponent
 		array<string> candidates = {};
 		foreach (string id : rawPool)
 		{
-			string cleanID = id.Trim();
+			string cleanID = NormalizeStageID(id);
 			if (!cleanID.IsEmpty() && !m_aCompletedStages.Contains(cleanID))
 				candidates.Insert(cleanID);
 		}
@@ -110,6 +137,60 @@ class DXTR_CampaignProgressComponent : SCR_BaseGameModeComponent
 		string chosenStage = candidates.GetRandomElement();
 		Print(string.Format("[DXTR_OpsDirector] Randomly selected mainland target: '%1' (Alert Level: %2).", chosenStage, m_iCurrentAlertLevel), LogLevel.NORMAL);
 		ActivateStage(chosenStage);
+	}
+
+	//------------------------------------------------------------------------------------------------
+	//! Marks the active sector's comms/command vehicle as destroyed, preventing future flares from escalating alert
+	void SetCommsDestroyed(bool destroyed = true)
+	{
+		if (!Replication.IsServer())
+			return;
+
+		m_bCommsDestroyed = destroyed;
+		Print(string.Format("[DXTR_OpsDirector] Sector '%1' comms destroyed = %2 (Current Alert Level: %3).", m_sActiveStageID, m_bCommsDestroyed, m_iCurrentAlertLevel), LogLevel.NORMAL);
+	}
+
+	//------------------------------------------------------------------------------------------------
+	bool IsCommsDestroyed()
+	{
+		return m_bCommsDestroyed;
+	}
+
+//------------------------------------------------------------------------------------------------
+	//! Called by DXTR_SentryFlareLogicComponent whenever a flare is launched (escalates at most once per stage)
+	void RegisterFlareLaunch(int count = 1)
+	{
+		if (!Replication.IsServer())
+			return;
+
+		if (m_bFlareEscalationTriggered)
+		{
+			Print(string.Format("[DXTR_OpsDirector] Flare launch ignored for escalation in '%1' — flare escalation already applied this stage.", m_sActiveStageID), LogLevel.NORMAL);
+			return;
+		}
+
+		if (m_bCommsDestroyed)
+		{
+			Print(string.Format("[DXTR_OpsDirector] Flare launch ignored for escalation in '%1' — sector comms already destroyed!", m_sActiveStageID), LogLevel.NORMAL);
+			return;
+		}
+
+		m_iStageFlareCount += count;
+		int threshold = Math.Max(1, m_iFlaresPerEscalation);
+
+		Print(string.Format("[DXTR_OpsDirector] Flare launch recorded (%1/%2 toward alert escalation in '%3').", m_iStageFlareCount, threshold, m_sActiveStageID), LogLevel.NORMAL);
+
+		if (m_iStageFlareCount >= threshold)
+		{
+			m_bFlareEscalationTriggered = true;
+			EscalateAlertLevel(1);
+		}
+	}
+	
+	//------------------------------------------------------------------------------------------------
+	int GetStageFlareCount()
+	{
+		return m_iStageFlareCount;
 	}
 
 	//------------------------------------------------------------------------------------------------
@@ -179,6 +260,8 @@ class DXTR_CampaignProgressComponent : SCR_BaseGameModeComponent
 	{
 		if (!Replication.IsServer())
 			return;
+
+		stageID = NormalizeStageID(stageID);
 
 		array<SCR_SpawnPoint> spawnPoints = SCR_SpawnPoint.GetSpawnPoints();
 		if (!spawnPoints)
@@ -270,6 +353,17 @@ class DXTR_CampaignProgressComponent : SCR_BaseGameModeComponent
 		}
 		return string.Empty;
 	}
+
+	//------------------------------------------------------------------------------------------------
+	protected string NormalizeStageID(string rawID)
+	{
+		string clean = rawID.Trim();
+		int dashIdx = clean.IndexOf(" - ");
+		if (dashIdx > 0)
+			clean = clean.Substring(0, dashIdx).Trim();
+
+		return clean;
+	}
 }
 
 //------------------------------------------------------------------------------------------------
@@ -328,5 +422,28 @@ class DXTR_ActionModifyAlertLevel : SCR_ScenarioFrameworkActionBase
 			director.EscalateAlertLevel(m_iAlertDelta);
 		else
 			director.ReduceAlertLevel(Math.AbsInt(m_iAlertDelta));
+	}
+}
+
+//------------------------------------------------------------------------------------------------
+//! Scenario Framework Action: Marks the current stage's comms/command truck as destroyed
+[BaseContainerProps(), SCR_ContainerActionTitle()]
+class DXTR_ActionSetCommsDestroyed : SCR_ScenarioFrameworkActionBase
+{
+	[Attribute("true", UIWidgets.CheckBox, "Set to true when the sector command truck / comms asset is destroyed.")]
+	protected bool m_bCommsDestroyed;
+
+	override void OnActivate(IEntity object)
+	{
+		if (!Replication.IsServer())
+			return;
+
+		BaseGameMode gm = GetGame().GetGameMode();
+		if (!gm)
+			return;
+
+		DXTR_CampaignProgressComponent director = DXTR_CampaignProgressComponent.Cast(gm.FindComponent(DXTR_CampaignProgressComponent));
+		if (director)
+			director.SetCommsDestroyed(m_bCommsDestroyed);
 	}
 }

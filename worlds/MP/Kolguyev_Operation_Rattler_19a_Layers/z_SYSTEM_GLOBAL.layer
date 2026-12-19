@@ -40,20 +40,26 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
        DXTR_AutoRespawnComponent "{6AD31453220C8A96}" {
        }
        DXTR_CampaignProgressComponent "{6AF13A15020B7ED1}" {
-        m_sCurrentActID "Act04 - Gorshkovo"
+        m_sInitialStageID "Act01 - Skalisty Island (FOB)"
        }
        DXTR_DressCodeCheckComponent "{6AD31453E0103D0A}" {
         m_bRequireShirt 1
         m_iGracePeriodSeconds 60
         m_iCheckIntervalSeconds 10
        }
+       DXTR_ExplosionAlertComponent "{6B261E6082CDED35}" {
+        m_fAlertRadius 200
+       }
        DXTR_SentryFlareLogicComponent "{6ACF12648BCDD902}" {
-        m_sTargetFactions "USSR,US,FIA"
+        m_sTargetFactions "US,FIA"
         m_fFlareHeight 60
         m_bDebugMode 0
        }
        DXTR_WeatherProgressionComponent "{6ADD670B959753E7}" {
+        m_iStartHour 7
+        m_iStartMinute 30
         m_fWindSpeed 8
+        m_iFogStartHour 7
         m_iCloudyStartHour 9
         m_iRainyStartHour 11
         m_fTransitionBlendSeconds 1200
@@ -148,6 +154,9 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
        m_bDebug 1
        m_iCountTo 1000
       }
+      FlareCounterUSSR {
+       coords 0 0 0
+      }
      }
     }
    }
@@ -165,6 +174,7 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
        m_Info SCR_UIInfo "{56B4CC4ECACA2C37}" {
         Name "ALPHA"
        }
+       m_bSpawnPointEnabled 0
       }
       DXTR_SpawnPoint_Act04_02 {
        components {
@@ -176,6 +186,7 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
        m_Info SCR_UIInfo "{56B4CC4ECACA2C37}" {
         Name "DAVID"
        }
+       m_bSpawnPointEnabled 0
       }
       DXTR_SpawnPoint_Act04_03 {
        components {
@@ -187,6 +198,7 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
        m_Info SCR_UIInfo "{56B4CC4ECACA2C37}" {
         Name "IDA"
        }
+       m_bSpawnPointEnabled 0
       }
       DXTR_SpawnPoint_Act01_01 {
        components {
@@ -231,6 +243,7 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
        m_Info SCR_UIInfo "{56B4CC4ECACA2C37}" {
         Name "ALPHA"
        }
+       m_bSpawnPointEnabled 0
       }
       DXTR_SpawnPoint_Act02_02 {
        components {
@@ -242,6 +255,7 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
        m_Info SCR_UIInfo "{56B4CC4ECACA2C37}" {
         Name "DAVID"
        }
+       m_bSpawnPointEnabled 0
       }
       DXTR_SpawnPoint_Act02_03 {
        components {
@@ -253,6 +267,7 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
        m_Info SCR_UIInfo "{56B4CC4ECACA2C37}" {
         Name "IDA"
        }
+       m_bSpawnPointEnabled 0
       }
       DXTR_SpawnPoint_Act03_01 {
        components {
@@ -264,6 +279,7 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
        m_Info SCR_UIInfo "{56B4CC4ECACA2C37}" {
         Name "ALPHA"
        }
+       m_bSpawnPointEnabled 0
       }
       DXTR_SpawnPoint_Act03_02 {
        components {
@@ -275,6 +291,7 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
        m_Info SCR_UIInfo "{56B4CC4ECACA2C37}" {
         Name "DAVID"
        }
+       m_bSpawnPointEnabled 0
       }
       DXTR_SpawnPoint_Act03_03 {
        components {
@@ -286,6 +303,7 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
        m_Info SCR_UIInfo "{56B4CC4ECACA2C37}" {
         Name "IDA"
        }
+       m_bSpawnPointEnabled 0
       }
       DXTR_SpawnPoint_Act05_01 {
        components {
@@ -297,6 +315,7 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
        m_Info SCR_UIInfo "{56B4CC4ECACA2C37}" {
         Name "ALPHA"
        }
+       m_bSpawnPointEnabled 0
       }
       DXTR_SpawnPoint_Act05_02 {
        components {
@@ -308,6 +327,7 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
        m_Info SCR_UIInfo "{56B4CC4ECACA2C37}" {
         Name "DAVID"
        }
+       m_bSpawnPointEnabled 0
       }
       DXTR_SpawnPoint_Act05_03 {
        components {
@@ -319,6 +339,7 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
        m_Info SCR_UIInfo "{56B4CC4ECACA2C37}" {
         Name "IDA"
        }
+       m_bSpawnPointEnabled 0
       }
       DXTR_SpawnPoint_Act06_01 {
        components {
@@ -330,6 +351,7 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
        m_Info SCR_UIInfo "{56B4CC4ECACA2C37}" {
         Name "ALPHA"
        }
+       m_bSpawnPointEnabled 0
       }
       DXTR_SpawnPoint_Act06_02 {
        components {
@@ -341,6 +363,7 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
        m_Info SCR_UIInfo "{56B4CC4ECACA2C37}" {
         Name "DAVID"
        }
+       m_bSpawnPointEnabled 0
       }
       DXTR_SpawnPoint_Act06_03 {
        components {
@@ -352,12 +375,14 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
        m_Info SCR_UIInfo "{56B4CC4ECACA2C37}" {
         Name "IDA"
        }
+       m_bSpawnPointEnabled 0
       }
      }
      $grp GenericEntity : "{D183AFE8DAF9793D}Prefabs/Systems/ScenarioFramework/Components/SlotPlayerTrigger.et" {
       DXTR_SpawnPointTrigger_Act04_01 {
        components {
         SCR_ScenarioFrameworkSlotTrigger "{5A4B5098DE424991}" {
+         Enabled 0
          m_sFactionKey "US"
          m_bShowDebugShapesInWorkbench 0
          m_aPlugins {
@@ -396,6 +421,7 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
       DXTR_SpawnPointTrigger_Act04_02 {
        components {
         SCR_ScenarioFrameworkSlotTrigger "{5A4B5098DE424991}" {
+         Enabled 0
          m_sFactionKey "US"
          m_bShowDebugShapesInWorkbench 0
          m_aPlugins {
@@ -434,6 +460,7 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
       DXTR_SpawnPointTrigger_Act04_03 {
        components {
         SCR_ScenarioFrameworkSlotTrigger "{5A4B5098DE424991}" {
+         Enabled 0
          m_sFactionKey "US"
          m_bShowDebugShapesInWorkbench 0
          m_aPlugins {
@@ -586,6 +613,7 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
       DXTR_SpawnPointTrigger_Act02_01 {
        components {
         SCR_ScenarioFrameworkSlotTrigger "{5A4B5098DE424991}" {
+         Enabled 0
          m_sFactionKey "US"
          m_bShowDebugShapesInWorkbench 0
          m_aPlugins {
@@ -624,6 +652,7 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
       DXTR_SpawnPointTrigger_Act02_02 {
        components {
         SCR_ScenarioFrameworkSlotTrigger "{5A4B5098DE424991}" {
+         Enabled 0
          m_sFactionKey "US"
          m_bShowDebugShapesInWorkbench 0
          m_aPlugins {
@@ -662,6 +691,7 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
       DXTR_SpawnPointTrigger_Act02_03 {
        components {
         SCR_ScenarioFrameworkSlotTrigger "{5A4B5098DE424991}" {
+         Enabled 0
          m_sFactionKey "US"
          m_bShowDebugShapesInWorkbench 0
          m_aPlugins {
@@ -700,6 +730,7 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
       DXTR_SpawnPointTrigger_Act03_01 {
        components {
         SCR_ScenarioFrameworkSlotTrigger "{5A4B5098DE424991}" {
+         Enabled 0
          m_sFactionKey "US"
          m_bShowDebugShapesInWorkbench 0
          m_aPlugins {
@@ -738,6 +769,7 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
       DXTR_SpawnPointTrigger_Act03_02 {
        components {
         SCR_ScenarioFrameworkSlotTrigger "{5A4B5098DE424991}" {
+         Enabled 0
          m_sFactionKey "US"
          m_bShowDebugShapesInWorkbench 0
          m_aPlugins {
@@ -776,6 +808,7 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
       DXTR_SpawnPointTrigger_Act03_03 {
        components {
         SCR_ScenarioFrameworkSlotTrigger "{5A4B5098DE424991}" {
+         Enabled 0
          m_sFactionKey "US"
          m_bShowDebugShapesInWorkbench 0
          m_aPlugins {
@@ -814,6 +847,7 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
       DXTR_SpawnPointTrigger_Act05_01 {
        components {
         SCR_ScenarioFrameworkSlotTrigger "{5A4B5098DE424991}" {
+         Enabled 0
          m_sFactionKey "US"
          m_bShowDebugShapesInWorkbench 0
          m_aPlugins {
@@ -852,6 +886,7 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
       DXTR_SpawnPointTrigger_Act05_02 {
        components {
         SCR_ScenarioFrameworkSlotTrigger "{5A4B5098DE424991}" {
+         Enabled 0
          m_sFactionKey "US"
          m_bShowDebugShapesInWorkbench 0
          m_aPlugins {
@@ -890,6 +925,7 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
       DXTR_SpawnPointTrigger_Act05_03 {
        components {
         SCR_ScenarioFrameworkSlotTrigger "{5A4B5098DE424991}" {
+         Enabled 0
          m_sFactionKey "US"
          m_bShowDebugShapesInWorkbench 0
          m_aPlugins {
@@ -928,6 +964,7 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
       DXTR_SpawnPointTrigger_Act06_01 {
        components {
         SCR_ScenarioFrameworkSlotTrigger "{5A4B5098DE424991}" {
+         Enabled 0
          m_sFactionKey "US"
          m_bShowDebugShapesInWorkbench 0
          m_aPlugins {
@@ -966,6 +1003,7 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
       DXTR_SpawnPointTrigger_Act06_02 {
        components {
         SCR_ScenarioFrameworkSlotTrigger "{5A4B5098DE424991}" {
+         Enabled 0
          m_sFactionKey "US"
          m_bShowDebugShapesInWorkbench 0
          m_aPlugins {
@@ -1004,6 +1042,7 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
       DXTR_SpawnPointTrigger_Act06_03 {
        components {
         SCR_ScenarioFrameworkSlotTrigger "{5A4B5098DE424991}" {
+         Enabled 0
          m_sFactionKey "US"
          m_bShowDebugShapesInWorkbench 0
          m_aPlugins {

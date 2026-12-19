@@ -6546,7 +6546,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           m_eAISkill VETERAN
          }
         }
-        coords -9.936 0.159 -96.149
+        coords 54.313 0.086 -116.642
         angles 0 162.832 0
        }
        a0_USSRSlotAI_1702_01 {
@@ -7641,6 +7641,62 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
          }
         }
        }
+       a0_l1706_Patrol_P01_Slots_01 {
+        coords -49.444 -0.009 -85.849
+        {
+         GenericEntity a0_USSRSlotAI_1706_05 : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
+          components {
+           DXTR_SentryFlareLogicComponent "{6B1E14B61723CC58}" {
+            m_sTargetFactions "FIA,US"
+           }
+           SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+            m_sObjectToSpawn "{0931E70E253F9606}Prefabs/Groups/OPFOR/DXTR_Group_USSR_SentryTeam.et"
+           }
+          }
+          coords 0 0 0
+         }
+        }
+       }
+       a0_l1706_Patrol_P01_WPS {
+        coords -49.444 -0.009 -85.849
+        {
+         $grp GenericEntity : "{EBD91177954E8236}Prefabs/Systems/ScenarioFramework/Components/SlotWaypoint.et" {
+          a0_l1706_WP02_Cycle {
+           components {
+            SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+             m_Waypoint SCR_ScenarioFrameworkWaypointCycle "{6B1E14B509E1515D}" {
+              m_aLayersWithWaypointsToCycle {
+               "a0_l1706_Patrol_P01_WPS"
+              }
+             }
+            }
+           }
+           coords 0 0 0
+          }
+          a0_l1706_WP02_Patrol_01 {
+           coords -5.12 0.292 44.45
+          }
+          a0_l1706_WP02_Patrol_03 {
+           coords -57.655 0.167 -59.472
+          }
+          a0_l1706_WP02_Patrol_04 {
+           coords -0.942 -0.674 -50.228
+          }
+          a0_l1706_WP02_Patrol_05 {
+           coords 106.47 0.099 -29.955
+          }
+          a0_l1706_WP02_Patrol_06 {
+           coords 90.1 0.167 109.981
+          }
+          a0_l1706_WP02_Patrol_07 {
+           coords 3.568 0.27 49.285
+          }
+          a0_l1706_WP02_Patrol_02 {
+           coords -86.823 1.586 23.22
+          }
+         }
+        }
+       }
       }
      }
     }
@@ -8012,124 +8068,179 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
      }
     }
     a0_l1707_Tasks {
-     components {
-      SCR_ScenarioFrameworkLayerBase "{5A2283EA2A0B4B14}" {
-       m_eActivationType ON_TRIGGER_ACTIVATION
-      }
-     }
      coords -49.444 -0.009 -85.849
      {
-      $grp GenericEntity : "{CDC0845AD90BA073}Prefabs/Systems/ScenarioFramework/Components/LayerTaskClearArea.et" {
-       a0_LayerTaskClearArea_1707_01 {
-        components {
-         SCR_ScenarioFrameworkLayerTaskClearArea "{5A6513F46D132331}" {
-          m_sTaskTitle "PRIORITY 1: SEIZE OPFOR FACILITY"
-          m_sTaskDescription "ESTABLISH FOB"
-          m_bCalculateProgressBarOnCompletedTasks 0
-          m_iNumberOfRequieredTasksToFinish 2
-          m_sSubtasksDescription "CLEAR AO"
-          m_sParentLayerTask "a0_LayerTaskClearArea_1707_0"
-          m_aTriggerActionsOnFinish {
-           SCR_ScenarioFrameworkActionWaitAndExecute "{6AF4104AF1FC55FD}" {
-            m_iDelayInSeconds 2
-            m_aActions {
-             SCR_ScenarioFrameworkActionShowPopupNotification "{6AF4104AF9374473}" {
-              m_sTitle "PRIORITY 1 OBJECTIVE COMPLETE"
-              m_sText "SECURE AND ESTABLISH FOB"
-              m_sFactionKey "US"
-             }
-             SCR_ScenarioFrameworkActionWaitAndExecute "{6AF410483525447C}" {
-              m_iDelayInSeconds 1
-              m_aActions {
-               SCR_ScenarioFrameworkActionSpawnObjects "{6AF4105200610B5D}" {
-                m_aNameOfObjectsToSpawnOnActivation {
-                 "a0_LayerTaskClearArea_1707_02"
-                 "a0_USSRSlotAI_1702_14"
-                }
-               }
-              }
-             }
-            }
-           }
+      GenericEntity a0_LayerTaskClearArea_1707 : "{5AF3BFDA2EAE56EA}Prefabs/Systems/ScenarioFramework/Components/LayerTask.et" {
+       components {
+        SCR_ScenarioFrameworkLayerTask "{5A2283E9F84958A1}" {
+         m_sTaskTitle "ESTABLISH FOB"
+         m_sTaskDescription "ESTABLISH FOB ON SKALISTY ISLAND"
+         m_eTypeOfTask CLEAR_AREA
+         m_eTaskUIVisibility LIST_ONLY
+         m_bTaskFunctionsOnItsOwn 0
+         m_bProgressBar 1
+         m_aTriggerActionsOnFinish {
+          DXTR_ActionAdvanceStage "{6B254E7D3FA78953}" {
           }
          }
         }
-        coords 0 0 0
-        {
-         GenericEntity a0_USSlotClearArea_1707_01 : "{E53456990A756229}Prefabs/Systems/ScenarioFramework/Components/SlotClearArea.et" {
+       }
+       coords 0 0 0
+       {
+        GenericEntity a0_DummySlot_1707 : "{AA01691FDC4E9167}Prefabs/Systems/ScenarioFramework/Components/Slot.et" {
+         components {
+          SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+           m_bShowDebugShapesInWorkbench 0
+           m_sObjectToSpawn "{C8A5C92E74ABB5EA}Prefabs/Props/Civilian/PicnicTable/PicnicTable_01.et"
+          }
+         }
+         coords 23.729 0.168 6.665
+         angles 0 -4.031 0
+        }
+        $grp GenericEntity : "{CDC0845AD90BA073}Prefabs/Systems/ScenarioFramework/Components/LayerTaskClearArea.et" {
+         a0_LayerTaskClearArea_1707_01 {
           components {
-           SCR_ScenarioFrameworkSlotClearArea "{5A633AF525D5B972}" {
-            m_sFactionKey "US"
-            m_bShowDebugShapesInWorkbench 0
-            m_aPlugins {
-             SCR_ScenarioFrameworkPluginTrigger "{5A633AF5368D26A3}" {
-              m_fAreaRadius 200
-              m_sActivatedByThisFaction "US"
-              m_fMinimumPlayersNeededPercentage 1
+           SCR_ScenarioFrameworkLayerTaskClearArea "{5A6513F46D132331}" {
+            m_aActivationActions {
+             SCR_ScenarioFrameworkActionWaitAndExecute "{6B2456C4D258B98F}" {
+              m_iDelayInSeconds 3
+              m_iDelayInSecondsMax 6
              }
             }
-            m_sTaskTitle "PRIORITY 1: CLEAR AO"
+            m_sTaskTitle "PRIORITY 1: CLEAR OPFOR FROM AO"
             m_sTaskDescription "SEIZE AO AND ESTABLISH FOB"
+            m_sOverrideObjectDisplayName "SEIZE AO AND ESTABLISH FOB"
+            m_bCalculateProgressBarOnCompletedTasks 0
+            m_bPlaceMarkerOnSubjectSlot 1
+            m_EntityToAttachGetter SCR_ScenarioFrameworkGetEntityByName "{6B220C9711F00336}" {
+             m_sEntityName "a0_USSlotClearArea_1707_01"
+            }
+            m_eTaskNotificationSettings 29
+            m_sSubtasksDescription "PRIORITY 1: CLEAR OPFOR FROM AO"
+            m_bIsSubtask 1
+            m_sParentLayerTask "a0_LayerTaskClearArea_1707"
            }
           }
-         }
-        }
-       }
-       a0_LayerTaskClearArea_1707_02 {
-        components {
-         SCR_ScenarioFrameworkLayerTaskClearArea "{5A6513F46D132331}" {
-          m_eActivationType ON_TRIGGER_ACTIVATION
-          m_sTaskTitle "PRIORITY 2: CLEAR AO"
-          m_sTaskDescription "CLEAR AO"
-          m_bCalculateProgressBarOnCompletedTasks 0
-          m_iNumberOfRequieredTasksToFinish 2
-          m_sSubtasksDescription "CLEAR AO"
-          m_sParentLayerTask "a0_LayerTaskClearArea_1707_0"
-          m_aTriggerActionsOnFinish {
-           SCR_ScenarioFrameworkActionWaitAndExecute "{6AF4104AF1FC55FD}" {
-            m_iDelayInSeconds 2
-            m_aActions {
-             SCR_ScenarioFrameworkActionShowPopupNotification "{6AF4104AF9374473}" {
-              m_sTitle "PRIORITY 1 OBJECTIVE COMPLETE"
-              m_sText "SECURE AND ESTABLISH FOB"
-              m_sFactionKey "US"
-             }
-             SCR_ScenarioFrameworkActionWaitAndExecute "{6AF410483525447C}" {
-              m_iDelayInSeconds 1
-              m_aActions {
-               SCR_ScenarioFrameworkActionEndMission "{6AF410521B4D57DF}" {
-                m_bOverrideGameOverType 1
-                m_eOverriddenGameOverType EDITOR_FACTION_VICTORY
+          coords 0 0 0
+          {
+           GenericEntity a0_USSlotClearArea_1707_01 : "{E53456990A756229}Prefabs/Systems/ScenarioFramework/Components/SlotClearArea.et" {
+            components {
+             SCR_ScenarioFrameworkSlotClearArea "{5A633AF525D5B972}" {
+              m_sFactionKey "USSR"
+              m_bShowDebugShapesInWorkbench 0
+              m_aPlugins {
+               SCR_ScenarioFrameworkPluginTrigger "{5A633AF5368D26A3}" {
+                m_fAreaRadius 200
+                m_sActivatedByThisFaction "US"
+                m_fUpdateRate 5
                }
               }
              }
             }
+            coords 23.217 0.167 0
+           }
+          }
+         }
+         a0_LayerTaskClearArea_1707_02 {
+          components {
+           SCR_ScenarioFrameworkLayerTaskClearArea "{5A6513F46D132331}" {
+            m_aActivationActions {
+             SCR_ScenarioFrameworkActionWaitAndExecute "{6B2456C407A852C2}" {
+              m_iDelayInSeconds 3
+              m_iDelayInSecondsMax 6
+             }
+            }
+            m_sTaskTitle "PRIORITY 1: CLEAR OPFOR FROM AO"
+            m_sTaskDescription "CLEAR OPFOR FROM AO"
+            m_sOverrideObjectDisplayName "CLEAR OPFOR FROM AO"
+            m_bCalculateProgressBarOnCompletedTasks 0
+            m_bPlaceMarkerOnSubjectSlot 1
+            m_EntityToAttachGetter SCR_ScenarioFrameworkGetEntityByName "{6B220C9705823641}" {
+             m_sEntityName "a0_USSlotClearArea_1707_02"
+            }
+            m_eTaskNotificationSettings 29
+            m_sSubtasksDescription "PRIORITY 2: CLEAR OPFOR FROM AO"
+            m_bIsSubtask 1
+            m_sParentLayerTask "a0_LayerTaskClearArea_1707"
+           }
+          }
+          coords 379.368 -20.65 862.396
+          {
+           GenericEntity a0_USSlotClearArea_1707_02 : "{E53456990A756229}Prefabs/Systems/ScenarioFramework/Components/SlotClearArea.et" {
+            components {
+             SCR_ScenarioFrameworkSlotClearArea "{5A633AF525D5B972}" {
+              m_sFactionKey "USSR"
+              m_bShowDebugShapesInWorkbench 0
+              m_aPlugins {
+               SCR_ScenarioFrameworkPluginTrigger "{5A633AF5368D26A3}" {
+                m_fAreaRadius 200
+                m_sActivatedByThisFaction "US"
+                m_bActivateOnEmpty 1
+                m_fUpdateRate 5
+               }
+              }
+             }
+            }
+            coords 0 -10.615 0
            }
           }
          }
         }
-        coords 379.368 -20.65 862.396
-        {
-         GenericEntity a0_USSlotClearArea_1707_02 : "{E53456990A756229}Prefabs/Systems/ScenarioFramework/Components/SlotClearArea.et" {
-          components {
-           SCR_ScenarioFrameworkSlotClearArea "{5A633AF525D5B972}" {
-            m_sFactionKey "US"
-            m_bShowDebugShapesInWorkbench 0
-            m_aPlugins {
-             SCR_ScenarioFrameworkPluginTrigger "{5A633AF5368D26A3}" {
-              m_fAreaRadius 150
-              m_sActivatedByThisFaction "US"
-              m_fMinimumPlayersNeededPercentage 1
-             }
-            }
-            m_sTaskTitle "PRIORITY 2: CLEAR AO"
-            m_sTaskDescription "CLEAR OPFOR FROM AO"
-           }
+        GenericEntity a0_DummySlotTask_1707 : "{D5F479FD905C73C1}Prefabs/Systems/ScenarioFramework/Components/SlotTask.et" {
+         components {
+          SCR_ScenarioFrameworkSlotTask "{609CCA8A5D36FACD}" {
+           m_sObjectToSpawn "{C8A5C92E74ABB5EA}Prefabs/Props/Civilian/PicnicTable/PicnicTable_01.et"
           }
-          coords 0 -10.615 0
+         }
+         coords 12.011 0.165 5.993
+         angles 0 -3.461 0
+        }
+       }
+      }
+      GenericEntity a0_LayerTaskDestroy_1707_03 : "{5EDF39860639027D}Prefabs/Systems/ScenarioFramework/Components/LayerTaskDestroy.et" {
+       components {
+        SCR_ScenarioFrameworkLayerTaskDestroy "{5A6513F41BA457C8}" {
+         m_sTaskTitle "PRIORITY 1: DESTROY THE COMMS TRUCK"
+         m_sTaskDescription "DESTROY THE COMMS TRUCK"
+         m_sOverrideObjectDisplayName "DESTROY THE COMMS TRUCK"
+         m_bCalculateProgressBarOnCompletedTasks 0
+         m_bPlaceMarkerOnSubjectSlot 1
+         m_EntityToAttachGetter SCR_ScenarioFrameworkGetEntityByName "{6B1E149C8CA0F1DF}" {
+          m_sEntityName "a0_USSlotDestroy_1707_03"
+         }
+         m_eTaskNotificationSettings 29
+         m_aTriggerActionsOnFinish {
+          DXTR_ActionSetCommsDestroyed "{6B261E62931E659F}" {
+          }
          }
         }
        }
+       coords 106.72 0.112 -29.599
+       {
+        GenericEntity a0_USSlotDestroy_1707_03 : "{7586595959BA2D99}Prefabs/Systems/ScenarioFramework/Components/SlotDestroy.et" {
+         components {
+          SCR_ScenarioFrameworkSlotDestroy "{5A22E1D6276BD209}" {
+           m_bShowDebugShapesInWorkbench 0
+           m_sObjectToSpawn "{1BABF6B33DA0AEB6}Prefabs/Vehicles/Wheeled/Ural4320/Ural4320_command.et"
+           m_bCanBeGarbageCollected 0
+          }
+         }
+         coords 2.664 0.051 4.052
+        }
+       }
+      }
+     }
+    }
+    a0_l1704_Assets {
+     coords 0 0 0
+     {
+      GenericEntity a0_USSRSlot_l1704_01 : "{AA01691FDC4E9167}Prefabs/Systems/ScenarioFramework/Components/Slot.et" {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_sObjectToSpawn "{68FA4E56264168B7}PrefabLibrary/DefaultLibrary/Infrastructure/Towers/TransmitterTower_01_small.et"
+        }
+       }
+       coords 60.433 -0.102 -117.948
       }
      }
     }
