@@ -306,6 +306,10 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
          $grp GenericEntity : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
           FIASlotAI34 {
            components {
+            DXTR_SentryFlareLogicComponent "{6B28243A7FCC2C25}" {
+             m_sTargetFactions "USSR,US"
+             m_sFlarePrefab "{6E982CD7D3A4B837}Prefabs/Weapons/Ammo/FlareEffect_30mm_RSP30_Green.et"
+            }
             SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
              m_SpawnChildren RANDOM_BASED_ON_PLAYERS_COUNT
              m_sFactionKey "FIA"
@@ -332,6 +336,10 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           }
           FIASlotAI161 {
            components {
+            DXTR_SentryFlareLogicComponent "{6B28243A605F3A3A}" {
+             m_sTargetFactions "USSR,US"
+             m_sFlarePrefab "{6E982CD7D3A4B837}Prefabs/Weapons/Ammo/FlareEffect_30mm_RSP30_Green.et"
+            }
             SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
              m_SpawnChildren RANDOM_BASED_ON_PLAYERS_COUNT
              m_aActivationActions {
@@ -364,6 +372,10 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
          $grp GenericEntity : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
           FIASlotAI2 {
            components {
+            DXTR_SentryFlareLogicComponent "{6B28243A4BE72A1C}" {
+             m_sTargetFactions "USSR,US"
+             m_sFlarePrefab "{6E982CD7D3A4B837}Prefabs/Weapons/Ammo/FlareEffect_30mm_RSP30_Green.et"
+            }
             SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
              m_SpawnChildren RANDOM_BASED_ON_PLAYERS_COUNT
              m_sFactionKey "FIA"
@@ -408,6 +420,10 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           }
           FIASlotAI47 {
            components {
+            DXTR_SentryFlareLogicComponent "{6B28243A5B669002}" {
+             m_sTargetFactions "USSR,US"
+             m_sFlarePrefab "{6E982CD7D3A4B837}Prefabs/Weapons/Ammo/FlareEffect_30mm_RSP30_Green.et"
+            }
             SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
              m_SpawnChildren RANDOM_BASED_ON_PLAYERS_COUNT
              m_sFactionKey "FIA"
@@ -441,6 +457,10 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           }
           FIASlotAI48 {
            components {
+            DXTR_SentryFlareLogicComponent "{6B28243BB8B9C249}" {
+             m_sTargetFactions "USSR,US"
+             m_sFlarePrefab "{6E982CD7D3A4B837}Prefabs/Weapons/Ammo/FlareEffect_30mm_RSP30_Green.et"
+            }
             SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
              m_SpawnChildren RANDOM_BASED_ON_PLAYERS_COUNT
              m_sFactionKey "FIA"
@@ -2924,6 +2944,10 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
       $grp GenericEntity : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
        FIASlotAI_13 {
         components {
+         DXTR_SentryFlareLogicComponent "{6B28243B05D7C5C7}" {
+          m_sTargetFactions "USSR,US"
+          m_sFlarePrefab "{6E982CD7D3A4B837}Prefabs/Weapons/Ammo/FlareEffect_30mm_RSP30_Green.et"
+         }
          SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
           m_SpawnChildren RANDOM_BASED_ON_PLAYERS_COUNT
           m_sFactionKey "FIA"
@@ -2945,6 +2969,10 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
        }
        FIASlotAI_15 {
         components {
+         DXTR_SentryFlareLogicComponent "{6B28243B0912A466}" {
+          m_sTargetFactions "USSR,US"
+          m_sFlarePrefab "{6E982CD7D3A4B837}Prefabs/Weapons/Ammo/FlareEffect_30mm_RSP30_Green.et"
+         }
          SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
           m_SpawnChildren RANDOM_BASED_ON_PLAYERS_COUNT
           m_sFactionKey "FIA"
@@ -3115,6 +3143,10 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
       }
       GenericEntity FIASlotAI16 : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
        components {
+        DXTR_SentryFlareLogicComponent "{6B28243B624B8BE7}" {
+         m_sTargetFactions "USSR,US"
+         m_sFlarePrefab "{6E982CD7D3A4B837}Prefabs/Weapons/Ammo/FlareEffect_30mm_RSP30_Green.et"
+        }
         SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
          m_sFactionKey "FIA"
          m_bShowDebugShapesInWorkbench 0
@@ -3375,6 +3407,10 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
          $grp GenericEntity : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
           FIASlotAI52 {
            components {
+            DXTR_SentryFlareLogicComponent "{6B28243CAD6C3AB5}" {
+             m_sTargetFactions "USSR,US"
+             m_sFlarePrefab "{6E982CD7D3A4B837}Prefabs/Weapons/Ammo/FlareEffect_30mm_RSP30_Green.et"
+            }
             SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
              m_SpawnChildren RANDOM_BASED_ON_PLAYERS_COUNT
              m_sFactionKey "FIA"
@@ -3396,6 +3432,10 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           }
           FIASlotAI50 {
            components {
+            DXTR_SentryFlareLogicComponent "{6B28243CA07ABBBF}" {
+             m_sTargetFactions "USSR,US"
+             m_sFlarePrefab "{6E982CD7D3A4B837}Prefabs/Weapons/Ammo/FlareEffect_30mm_RSP30_Green.et"
+            }
             SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
              m_SpawnChildren RANDOM_BASED_ON_PLAYERS_COUNT
              m_sFactionKey "FIA"
@@ -3415,6 +3455,10 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           }
           FIASlotAI41 {
            components {
+            DXTR_SentryFlareLogicComponent "{6B28243B5BA5EBBD}" {
+             m_sTargetFactions "USSR,US"
+             m_sFlarePrefab "{6E982CD7D3A4B837}Prefabs/Weapons/Ammo/FlareEffect_30mm_RSP30_Green.et"
+            }
             SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
              m_SpawnChildren RANDOM_BASED_ON_PLAYERS_COUNT
              m_sFactionKey "FIA"
@@ -3441,6 +3485,10 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           }
           FIASlotAI40 {
            components {
+            DXTR_SentryFlareLogicComponent "{6B28243B5C2FDCD4}" {
+             m_sTargetFactions "USSR,US"
+             m_sFlarePrefab "{6E982CD7D3A4B837}Prefabs/Weapons/Ammo/FlareEffect_30mm_RSP30_Green.et"
+            }
             SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
              m_SpawnChildren RANDOM_BASED_ON_PLAYERS_COUNT
              m_sFactionKey "FIA"
@@ -3462,6 +3510,10 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           }
           FIASlotAI35 {
            components {
+            DXTR_SentryFlareLogicComponent "{6B28243B50098C86}" {
+             m_sTargetFactions "USSR,US"
+             m_sFlarePrefab "{6E982CD7D3A4B837}Prefabs/Weapons/Ammo/FlareEffect_30mm_RSP30_Green.et"
+            }
             SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
              m_SpawnChildren RANDOM_BASED_ON_PLAYERS_COUNT
              m_sFactionKey "FIA"
@@ -3483,6 +3535,10 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           }
           FIASlotAI300 {
            components {
+            DXTR_SentryFlareLogicComponent "{6B28243B4A508ED0}" {
+             m_sTargetFactions "USSR,US"
+             m_sFlarePrefab "{6E982CD7D3A4B837}Prefabs/Weapons/Ammo/FlareEffect_30mm_RSP30_Green.et"
+            }
             SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
              m_SpawnChildren RANDOM_BASED_ON_PLAYERS_COUNT
              m_sFactionKey "FIA"
@@ -6217,6 +6273,10 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
          $grp GenericEntity : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
           FIASlotAI38 {
            components {
+            DXTR_SentryFlareLogicComponent "{6B28243BC87B3C8B}" {
+             m_sTargetFactions "USSR,US"
+             m_sFlarePrefab "{6E982CD7D3A4B837}Prefabs/Weapons/Ammo/FlareEffect_30mm_RSP30_Green.et"
+            }
             SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
              m_sFactionKey "FIA"
              m_bShowDebugShapesInWorkbench 0
@@ -6245,6 +6305,10 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           }
           FIASlotAI66 {
            components {
+            DXTR_SentryFlareLogicComponent "{6B28243BF0DC1B53}" {
+             m_sTargetFactions "USSR,US"
+             m_sFlarePrefab "{6E982CD7D3A4B837}Prefabs/Weapons/Ammo/FlareEffect_30mm_RSP30_Green.et"
+            }
             SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
              m_sFactionKey "FIA"
              m_bShowDebugShapesInWorkbench 0
@@ -6398,6 +6462,10 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
          $grp GenericEntity : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
           FIASlotAI51 {
            components {
+            DXTR_SentryFlareLogicComponent "{6B28243B2643EE8B}" {
+             m_sTargetFactions "USSR,US"
+             m_sFlarePrefab "{6E982CD7D3A4B837}Prefabs/Weapons/Ammo/FlareEffect_30mm_RSP30_Green.et"
+            }
             SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
              m_sFactionKey "FIA"
              m_bShowDebugShapesInWorkbench 0
@@ -6426,6 +6494,10 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           }
           FIASlotAI53 {
            components {
+            DXTR_SentryFlareLogicComponent "{6B28243BD3DBBF3E}" {
+             m_sTargetFactions "USSR,US"
+             m_sFlarePrefab "{6E982CD7D3A4B837}Prefabs/Weapons/Ammo/FlareEffect_30mm_RSP30_Green.et"
+            }
             SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
              m_sFactionKey "FIA"
              m_bShowDebugShapesInWorkbench 0

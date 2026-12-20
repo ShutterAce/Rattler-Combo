@@ -48,24 +48,19 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
         m_iCheckIntervalSeconds 10
        }
        DXTR_ExplosionAlertComponent "{6B261E6082CDED35}" {
-        m_fAlertRadius 200
+        m_fAlertRadius 150
+       }
+       DXTR_LimitedRespawnComponent "{6B28918CFCAA9395}" {
+        Enabled 0
        }
        DXTR_SentryFlareLogicComponent "{6ACF12648BCDD902}" {
         m_sTargetFactions "US,FIA"
         m_fFlareHeight 60
         m_bDebugMode 0
        }
-       DXTR_WeatherProgressionComponent "{6ADD670B959753E7}" {
-        m_iStartHour 7
-        m_iStartMinute 30
-        m_fWindSpeed 8
-        m_iFogStartHour 7
-        m_iCloudyStartHour 9
-        m_iRainyStartHour 11
-        m_fTransitionBlendSeconds 1200
-       }
        SCR_GameModeHealthSettings "{5A22E11F9ACBB1DF}" {
         m_bKillIndefinitelyUnconsciousPlayers 1
+        m_bPermitUnconsciousVON 0
        }
        SCR_GameModeSFManager "{5A96783ABCA252AE}" {
         m_bDynamicDespawn 1

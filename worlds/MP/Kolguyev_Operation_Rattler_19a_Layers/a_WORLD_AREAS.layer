@@ -6768,7 +6768,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
          DXTR_SentryFlareLogicComponent "{6ACF12659FEA9171}" {
           m_sTargetFactions "US,FIA"
           m_fFlareHeight 60
-          m_bDebugMode 0
+          m_bDebugMode 1
          }
          SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
           m_sFactionKey "USSR"
