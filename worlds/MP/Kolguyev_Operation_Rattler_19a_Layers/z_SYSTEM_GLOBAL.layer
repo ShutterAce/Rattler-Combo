@@ -39,6 +39,8 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
       components {
        DXTR_AutoRespawnComponent "{6AD31453220C8A96}" {
        }
+       DXTR_AutoRestartOnEmptyComponent "{6B29716392F16036}" {
+       }
        DXTR_CampaignProgressComponent "{6AF13A15020B7ED1}" {
         m_sInitialStageID "Act01 - Skalisty Island (FOB)"
        }
@@ -51,7 +53,6 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
         m_fAlertRadius 150
        }
        DXTR_LimitedRespawnComponent "{6B28918CFCAA9395}" {
-        Enabled 0
        }
        DXTR_SentryFlareLogicComponent "{6ACF12648BCDD902}" {
         m_sTargetFactions "US,FIA"
