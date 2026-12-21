@@ -59,6 +59,9 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
         m_fFlareHeight 60
         m_bDebugMode 0
        }
+       GarbageSystemConfigComponent "{6B2A7A03C74922FF}" {
+        Config "{E816D052D17DFA9F}Configs/Systems/GarbageSystem/DXTR_GarbageSystem.conf"
+       }
        SCR_GameModeHealthSettings "{5A22E11F9ACBB1DF}" {
         m_bKillIndefinitelyUnconsciousPlayers 1
         m_bPermitUnconsciousVON 0
