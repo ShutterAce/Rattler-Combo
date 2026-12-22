@@ -37,3 +37,9 @@ A major update introducing deeper tactical mechanics, reduced hand-holding, and 
 ## Disclosure
 
 * **AI Disclosure:** This package contains both AI-assisted and non-AI-assisted content.
+
+## License
+
+Copyright (c) 2026 ShutterAce66
+
+This project is licensed under the **Arma Public License Share Alike (APL-SA)**. See the [LICENSE](LICENSE) file or [Bohemia Interactive's License Page](https://www.bohemia.net/community/licenses/arma-public-license-share-alike) for details.
