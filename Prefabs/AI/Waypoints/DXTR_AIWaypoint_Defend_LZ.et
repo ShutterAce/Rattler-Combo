@@ -1,0 +1,15 @@
+SCR_DefendWaypoint : "{93291E72AC23930F}Prefabs/AI/Waypoints/AIWaypoint_Defend.et" {
+ ID "663CBEF736DEBDE0"
+ CompletionRadius 100
+ m_aSettings {
+  SCR_AIGroupCharactersMovementSpeedSetting "{6B2C50002ECB69DC}" {
+   m_eSpeed RUN
+  }
+  SCR_AIGroupCombatModeSetting "{6B2C500032632844}" {
+  }
+  SCR_AICharacterStanceSetting "{6B2C500006FDF1F2}" {
+   m_eCause DANGER_HIGH
+   m_eStance CROUCH
+  }
+ }
+}

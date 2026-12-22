@@ -1400,6 +1400,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           m_sFactionKey "CIV"
           m_bRandomizePerFaction 1
           m_eEntityCatalogType CHARACTER
+          m_sWPToSpawn "{FFB2813D2571B6B8}Prefabs/AI/Waypoints/AIWaypoint_AtEase.et"
          }
         }
         coords -4.621 7.421 -35.058
@@ -1410,6 +1411,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           m_sFactionKey "CIV"
           m_bRandomizePerFaction 1
           m_eEntityCatalogType CHARACTER
+          m_sWPToSpawn "{FFB2813D2571B6B8}Prefabs/AI/Waypoints/AIWaypoint_AtEase.et"
          }
         }
         coords -2.401 5.684 -27.444
@@ -1420,6 +1422,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           m_sFactionKey "CIV"
           m_bRandomizePerFaction 1
           m_eEntityCatalogType CHARACTER
+          m_sWPToSpawn "{FFB2813D2571B6B8}Prefabs/AI/Waypoints/AIWaypoint_AtEase.et"
          }
         }
         coords 5.775 3.96 -28.843
@@ -1430,6 +1433,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           m_sFactionKey "CIV"
           m_bRandomizePerFaction 1
           m_eEntityCatalogType CHARACTER
+          m_sWPToSpawn "{FFB2813D2571B6B8}Prefabs/AI/Waypoints/AIWaypoint_AtEase.et"
          }
         }
         coords -11.026 3.961 -27.082
@@ -1440,6 +1444,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           m_sFactionKey "CIV"
           m_bRandomizePerFaction 1
           m_eEntityCatalogType CHARACTER
+          m_sWPToSpawn "{FFB2813D2571B6B8}Prefabs/AI/Waypoints/AIWaypoint_AtEase.et"
          }
         }
         coords -22.88 7.409 -22.898
@@ -1450,6 +1455,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           m_sFactionKey "CIV"
           m_bRandomizePerFaction 1
           m_eEntityCatalogType CHARACTER
+          m_sWPToSpawn "{FFB2813D2571B6B8}Prefabs/AI/Waypoints/AIWaypoint_AtEase.et"
          }
         }
         coords 3.397 0.509 -31.828
@@ -1460,6 +1466,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           m_sFactionKey "CIV"
           m_bRandomizePerFaction 1
           m_eEntityCatalogType CHARACTER
+          m_sWPToSpawn "{FFB2813D2571B6B8}Prefabs/AI/Waypoints/AIWaypoint_AtEase.et"
          }
         }
         coords -15.152 -0.347 -18.476
@@ -1760,6 +1767,64 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
          }
         }
         coords -132.229 -48.79 -109.773
+       }
+      }
+     }
+    }
+    a0_l0307_Tasks {
+     coords 0 0 0
+     {
+      GenericEntity a0_LayerTaskMove_0307 : "{246BEC080F393398}Prefabs/Systems/ScenarioFramework/Components/LayerTaskMove.et" {
+       coords -651.844 -50.605 -44.104
+       {
+        GenericEntity a0_CIVSlotMoveTo_0307_01 : "{A44004A770A5D8BE}Prefabs/Systems/ScenarioFramework/Components/SlotMoveTo.et" {
+         components {
+          SCR_ScenarioFrameworkSlotExtraction "{5A1EEEC837EEA27B}" {
+           m_aPlugins {
+            SCR_ScenarioFrameworkPluginTrigger "{5A6C6D099D49E4BA}" {
+            }
+           }
+          }
+         }
+         coords 0 0 0
+        }
+       }
+      }
+      GenericEntity a0_LayerTaskDefend_0307 : "{775C493CE872C3A5}Prefabs/Systems/ScenarioFramework/Components/LayerTaskDefend.et" {
+       coords -651.844 -50.605 -44.104
+       {
+        GenericEntity a0_USSlotDefend_0307_01 : "{E123BAC59A9B3D5F}Prefabs/Systems/ScenarioFramework/Components/SlotDefend.et" {
+         components {
+          SCR_ScenarioFrameworkSlotDefend "{5C52E161597D867A}" {
+           m_bShowDebugShapesDuringRuntime 1
+           m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{6B2C5000914B6B09}" {
+            m_aLayerName {
+             "a0_LayerTaskDefend_0307"
+            }
+           }
+           m_sWPToSpawn "{A10D752D4910417D}Prefabs/AI/Waypoints/DXTR_AIWaypoint_Defend_LZ.et"
+          }
+         }
+         coords 0 0 0
+        }
+       }
+      }
+      GenericEntity a0_LayerTaskClearArea_0307 : "{CDC0845AD90BA073}Prefabs/Systems/ScenarioFramework/Components/LayerTaskClearArea.et" {
+       coords -563.842 -49.407 -13.854
+       {
+        GenericEntity a0_USSlotClearArea_0307_01 : "{E53456990A756229}Prefabs/Systems/ScenarioFramework/Components/SlotClearArea.et" {
+         components {
+          SCR_ScenarioFrameworkSlotClearArea "{5A633AF525D5B972}" {
+           m_bShowDebugShapesDuringRuntime 1
+           m_aPlugins {
+            SCR_ScenarioFrameworkPluginTrigger "{5A633AF5368D26A3}" {
+             m_fAreaRadius 250
+            }
+           }
+          }
+         }
+         coords 0 0 0
+        }
        }
       }
      }
@@ -7044,7 +7109,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           m_sObjectToSpawn "{DF5CCB7C0FF049F4}Prefabs/Vehicles/Helicopters/Mi8MT/Mi8MT_unarmed_transport.et"
          }
         }
-        coords -26.991 -4.83 -111.697
+        coords -26.993 -4.83 -111.697
         angles -4.584 -109.866 -2.145
        }
        a0_USSRSlot_1703_06 {
@@ -7096,7 +7161,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           m_sObjectToSpawn "{1FBB492E86002BF5}Prefabs/Vehicles/Wheeled/UAZ452/UAZ452_transport.et"
          }
         }
-        coords -1084.102 -56.069 60.193
+        coords -1084.103 -56.069 60.193
         angles -0.831 -128.794 1.818
        }
        a0_USSRSlot_1703_05_02 {
@@ -7110,7 +7175,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           m_sObjectToSpawn "{0DAC01167163C052}PrefabLibrary/CainLibrary/Props/Military/Mi8MT_wreck_static.et"
          }
         }
-        coords -121.402 -8.179 -84.699
+        coords -121.401 -8.179 -84.699
         angles 1.077 -14.149 -3.039
        }
        a0_USSRSlot_1703_08 {
@@ -7123,7 +7188,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           m_sObjectToSpawn "{01F65EFB8D767A91}Prefabs/Vehicles/Wheeled/UAZ452/UAZ452_cargo.et"
          }
         }
-        coords 21.035 -22.547 -439.602
+        coords 21.034 -22.547 -439.602
         angles -4.47 -128.78 0.152
        }
        a0_USSRSlot_1703_07_01 {
@@ -7161,8 +7226,8 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           m_sObjectToSpawn "{DF5CCB7C0FF049F4}Prefabs/Vehicles/Helicopters/Mi8MT/Mi8MT_unarmed_transport.et"
          }
         }
-        coords 277.998 5.903 815.846
-        angles -1.919 -171.819 2.585
+        coords 277.994 5.976 815.844
+        angles -2.151 -171.829 2.402
        }
       }
      }
