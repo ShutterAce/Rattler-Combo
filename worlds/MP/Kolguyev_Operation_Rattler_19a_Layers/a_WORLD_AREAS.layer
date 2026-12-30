@@ -1,31 +1,3 @@
-GenericEntity {
- coords 11188.889 843.42 1244.678
- {
-  GenericEntity US_WP_1707_2 : "{5F9FFF4BF027B3A3}Prefabs/Systems/ScenarioFramework/Components/Layer.et" {
-   components {
-    SCR_ScenarioFrameworkLayerBase "{5A2283EA2A0B4B14}" {
-     m_eActivationType ON_TRIGGER_ACTIVATION
-     m_aActivationActions {
-      SCR_ScenarioFrameworkActionWaitAndExecute "{6B392399696E098E}" {
-       m_iDelayInSeconds 3
-       m_iDelayInSecondsMax 6
-       m_aActions {
-        SCR_ScenarioFrameworkActionSpawnObjects "{6B39239973669D3A}" {
-         m_aNameOfObjectsToSpawnOnActivation {
-          "US_AI_1707_01"
-         }
-        }
-       }
-      }
-      SCR_ScenarioFrameworkActionShowPopupNotification "{6B39239E3A40A548}" {
-      }
-     }
-    }
-   }
-   coords 0 -806.263 0
-  }
- }
-}
 $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Components/Area.et" {
  a0100_Airfield {
   components {
@@ -8597,7 +8569,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
               m_aActionsOnFinished {
                SCR_ScenarioFrameworkActionSpawnObjects "{6B3923991174322A}" {
                 m_aNameOfObjectsToSpawnOnActivation {
-                 "US_WP01_1707"
+                 "US_WP_1707_01"
                 }
                }
                SCR_ScenarioFrameworkActionWaitAndExecute "{6B3D54322BB7A4F9}" {
