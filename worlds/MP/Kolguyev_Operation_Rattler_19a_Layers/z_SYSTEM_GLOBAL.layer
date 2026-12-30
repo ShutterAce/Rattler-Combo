@@ -88,19 +88,12 @@ GenericEntity a000_Global : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework
         }
        }
        SCR_TimeAndWeatherHandlerComponent "{6ADC109F815C2265}" {
-        m_iStartingHours 5
+        m_iStartingHours 6
         m_iStartingMinutes 15
-        m_bUsePredefineStartingTimeAndWeather 1
-        m_aStartingWeatherAndTime {
-         SCR_TimeAndWeatherState "{6B2C086593EB07BF}" {
-          m_sWeatherPresetName "RAIN"
-          m_iStartingHour 5
-         }
-        }
+        m_bRandomStartingWeather 1
         m_bRandomWeatherChanges 1
         m_fWindSpeed 8.5
         m_fWindDirection 0.75
-        m_bFogOverride 1
         m_fFogAmount 0.85
         m_fFogHeightDensity 0.6
         m_bDateOverride 1

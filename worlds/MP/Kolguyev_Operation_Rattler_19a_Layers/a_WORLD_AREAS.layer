@@ -1393,84 +1393,15 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
     a0_l0309_CIV {
      coords -563.98 -49.094 0.936
      {
-      $grp GenericEntity : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
-       a0_CIVSlotAI_0309_01 {
-        components {
-         SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
-          m_sFactionKey "CIV"
-          m_bRandomizePerFaction 1
-          m_eEntityCatalogType CHARACTER
-          m_sWPToSpawn "{FFB2813D2571B6B8}Prefabs/AI/Waypoints/AIWaypoint_AtEase.et"
-         }
+      GenericEntity a0_CIVSlotAI_0309_01 : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
+       components {
+        SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+         m_sFactionKey "CIV"
+         m_sObjectToSpawn "{CAE4731FA1799241}Prefabs/Groups/CIV/DXTR_Group_CIV_Mine.et"
+         m_sWPToSpawn ""
         }
-        coords -4.621 7.421 -35.058
        }
-       a0_CIVSlotAI_0309_02 {
-        components {
-         SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
-          m_sFactionKey "CIV"
-          m_bRandomizePerFaction 1
-          m_eEntityCatalogType CHARACTER
-          m_sWPToSpawn "{FFB2813D2571B6B8}Prefabs/AI/Waypoints/AIWaypoint_AtEase.et"
-         }
-        }
-        coords -2.401 5.684 -27.444
-       }
-       a0_CIVSlotAI_0309_03 {
-        components {
-         SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
-          m_sFactionKey "CIV"
-          m_bRandomizePerFaction 1
-          m_eEntityCatalogType CHARACTER
-          m_sWPToSpawn "{FFB2813D2571B6B8}Prefabs/AI/Waypoints/AIWaypoint_AtEase.et"
-         }
-        }
-        coords 5.775 3.96 -28.843
-       }
-       a0_CIVSlotAI_0309_04 {
-        components {
-         SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
-          m_sFactionKey "CIV"
-          m_bRandomizePerFaction 1
-          m_eEntityCatalogType CHARACTER
-          m_sWPToSpawn "{FFB2813D2571B6B8}Prefabs/AI/Waypoints/AIWaypoint_AtEase.et"
-         }
-        }
-        coords -11.026 3.961 -27.082
-       }
-       a0_CIVSlotAI_0309_05 {
-        components {
-         SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
-          m_sFactionKey "CIV"
-          m_bRandomizePerFaction 1
-          m_eEntityCatalogType CHARACTER
-          m_sWPToSpawn "{FFB2813D2571B6B8}Prefabs/AI/Waypoints/AIWaypoint_AtEase.et"
-         }
-        }
-        coords -22.88 7.409 -22.898
-       }
-       a0_CIVSlotAI_0309_06 {
-        components {
-         SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
-          m_sFactionKey "CIV"
-          m_bRandomizePerFaction 1
-          m_eEntityCatalogType CHARACTER
-          m_sWPToSpawn "{FFB2813D2571B6B8}Prefabs/AI/Waypoints/AIWaypoint_AtEase.et"
-         }
-        }
-        coords 3.397 0.509 -31.828
-       }
-       a0_CIVSlotAI_0309_07 {
-        components {
-         SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
-          m_sFactionKey "CIV"
-          m_bRandomizePerFaction 1
-          m_eEntityCatalogType CHARACTER
-          m_sWPToSpawn "{FFB2813D2571B6B8}Prefabs/AI/Waypoints/AIWaypoint_AtEase.et"
-         }
-        }
-        coords -15.152 -0.347 -18.476
-       }
+       coords -4.621 7.421 -28.239
       }
      }
     }
@@ -1774,48 +1705,161 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
     a0_l0307_Tasks {
      coords 0 0 0
      {
-      GenericEntity a0_LayerTaskMove_0307 : "{246BEC080F393398}Prefabs/Systems/ScenarioFramework/Components/LayerTaskMove.et" {
-       coords -651.844 -50.605 -44.104
-       {
-        GenericEntity a0_CIVSlotMoveTo_0307_01 : "{A44004A770A5D8BE}Prefabs/Systems/ScenarioFramework/Components/SlotMoveTo.et" {
-         components {
-          SCR_ScenarioFrameworkSlotExtraction "{5A1EEEC837EEA27B}" {
-           m_aPlugins {
-            SCR_ScenarioFrameworkPluginTrigger "{5A6C6D099D49E4BA}" {
-            }
-           }
+      GenericEntity a0_USLayerTaskMove_0307_01 : "{246BEC080F393398}Prefabs/Systems/ScenarioFramework/Components/LayerTaskMove.et" {
+       components {
+        SCR_ScenarioFrameworkLayerTaskMove "{5A2283E9F84958A1}" {
+         m_eActivationType ON_TRIGGER_ACTIVATION
+         m_sTaskTitle "MOVE TO PZ MAPLE"
+         m_aTriggerActionsOnFinish {
+          DXTR_ActionAdvanceStage "{6B2F093968C6BC78}" {
           }
          }
+        }
+       }
+       coords -651.844 -50.605 -44.104
+       {
+        GenericEntity a0_USSlotExtraction_0307_01 : "{9C47DECB98FDA4DA}Prefabs/Systems/ScenarioFramework/Components/SlotExtraction.et" {
          coords 0 0 0
         }
        }
       }
-      GenericEntity a0_LayerTaskDefend_0307 : "{775C493CE872C3A5}Prefabs/Systems/ScenarioFramework/Components/LayerTaskDefend.et" {
-       coords -651.844 -50.605 -44.104
-       {
-        GenericEntity a0_USSlotDefend_0307_01 : "{E123BAC59A9B3D5F}Prefabs/Systems/ScenarioFramework/Components/SlotDefend.et" {
-         components {
-          SCR_ScenarioFrameworkSlotDefend "{5C52E161597D867A}" {
-           m_bShowDebugShapesDuringRuntime 1
-           m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{6B2C5000914B6B09}" {
-            m_aLayerName {
-             "a0_LayerTaskDefend_0307"
+      $grp GenericEntity : "{5F9FFF4BF027B3A3}Prefabs/Systems/ScenarioFramework/Components/Layer.et" {
+       a0_CIV_WPS_0307_01 {
+        components {
+         SCR_ScenarioFrameworkLayerBase "{5A2283EA2A0B4B14}" {
+          m_eActivationType ON_TRIGGER_ACTIVATION
+          m_aActivationActions {
+           SCR_ScenarioFrameworkActionAI "{6B2F0926430307CC}" {
+            m_Getter SCR_ScenarioFrameworkGetEntityByName "{6B2F092650C2E38B}" {
+             m_sEntityName "a0_CIVSlotAI_0309_01"
+            }
+            m_aAIActions {
+             SCR_ScenarioFrameworkAIAddWaypoint "{6B2F09264A83B9AC}" {
+              m_Getter SCR_ScenarioFrameworkGetEntityByName "{6B2F0927B330D11C}" {
+               m_sEntityName "a0_CIVAIWaypoint_Move_0307_01"
+              }
+              m_bAddOnTopOfQueue 1
+              m_bClearPreviousWaypoints 1
+             }
             }
            }
-           m_sWPToSpawn "{A10D752D4910417D}Prefabs/AI/Waypoints/DXTR_AIWaypoint_Defend_LZ.et"
           }
          }
-         coords 0 0 0
+        }
+        coords -651.844 -50.605 -44.104
+        {
+         SCR_AIWaypoint a0_CIVAIWaypoint_Move_0307_01 : "{750A8D1695BD6998}Prefabs/AI/Waypoints/AIWaypoint_Move.et" {
+          Title "Simple move waypoint"
+          CompletionType All
+          m_fPriorityLevel 1
+          m_aSettings {
+           SCR_AICharacterMovementSpeedSetting "{6B2F093A6EEBD12D}" {
+            m_eCause DANGER_HIGH
+            m_eSpeed RUN
+           }
+          }
+         }
+        }
+       }
+       a0_US_WPS_0307_01 {
+        components {
+         SCR_ScenarioFrameworkLayerBase "{5A2283EA2A0B4B14}" {
+          m_eActivationType ON_TRIGGER_ACTIVATION
+          m_aActivationActions {
+           SCR_ScenarioFrameworkActionAI "{6B2F09279086274C}" {
+            m_Getter SCR_ScenarioFrameworkGetEntityByName "{6B2F0927E2489A21}" {
+             m_sEntityName "a0_USSlotAI_0307_01"
+            }
+            m_aAIActions {
+             SCR_ScenarioFrameworkAIAddWaypoint "{6B2F0927FA5F14A3}" {
+              m_Getter SCR_ScenarioFrameworkGetEntityByName "{6B2F0927CE757462}" {
+               m_sEntityName "DXTR_AIWaypoint_Defend_LZ_01"
+              }
+              m_bAddOnTopOfQueue 1
+              m_bClearPreviousWaypoints 1
+             }
+            }
+           }
+           SCR_ScenarioFrameworkActionAI "{6B2F0927E5C72BDD}" {
+            m_Getter SCR_ScenarioFrameworkGetEntityByName "{6B2F0927F2DA8E99}" {
+             m_sEntityName "a0_USSlotAI_0307_02"
+            }
+            m_aAIActions {
+             SCR_ScenarioFrameworkAIAddWaypoint "{6B2F0927C7610C58}" {
+              m_Getter SCR_ScenarioFrameworkGetEntityByName "{6B2F0927CB6E6146}" {
+               m_sEntityName "DXTR_AIWaypoint_Defend_LZ_02"
+              }
+              m_bAddOnTopOfQueue 1
+              m_bClearPreviousWaypoints 1
+             }
+            }
+           }
+          }
+         }
+        }
+        coords -651.844 -50.605 -44.104
+        {
+         $grp SCR_DefendWaypoint : "{A10D752D4910417D}Prefabs/AI/Waypoints/DXTR_AIWaypoint_Defend_LZ.et" {
+          DXTR_AIWaypoint_Defend_LZ_01 {
+           CompletionRadius 75
+          }
+          DXTR_AIWaypoint_Defend_LZ_02 {
+           CompletionRadius 25
+          }
+         }
         }
        }
       }
       GenericEntity a0_LayerTaskClearArea_0307 : "{CDC0845AD90BA073}Prefabs/Systems/ScenarioFramework/Components/LayerTaskClearArea.et" {
+       components {
+        SCR_ScenarioFrameworkLayerTaskClearArea "{5A6513F46D132331}" {
+         m_aTriggerActionsOnFinish {
+          SCR_ScenarioFrameworkActionSpawnObjects "{6B2F093D584A09DD}" {
+           m_aNameOfObjectsToSpawnOnActivation {
+            "a0_US_WPS_0307_01"
+           }
+          }
+          SCR_ScenarioFrameworkActionWaitAndExecute "{6B2F0926DC217106}" {
+           m_iDelayInSeconds 20
+           m_iDelayInSecondsMax 40
+           m_aActions {
+            SCR_ScenarioFrameworkActionSpawnObjects "{6B2F0926311D4DCA}" {
+             m_aNameOfObjectsToSpawnOnActivation {
+              "a0_CIV_WPS_0307_01"
+              "a0_USLayerTaskMove_0307_01"
+             }
+            }
+           }
+          }
+         }
+        }
+       }
        coords -563.842 -49.407 -13.854
        {
+        $grp GenericEntity : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
+         a0_USSlotAI_0307_01 {
+          components {
+           SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+            m_sObjectToSpawn "{D0886786634E55AE}Prefabs/Groups/BLUFOR/GreenBerets/Group_US_GreenBeret_Squad.et"
+            m_sWPToSpawn "{531EC45063C1F57B}Prefabs/AI/Waypoints/AIWaypoint_Wait.et"
+           }
+          }
+          coords -207.819 -1.414 -203.713
+         }
+         a0_USSlotAI_0307_02 {
+          components {
+           SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+            m_sObjectToSpawn "{D0886786634E55AE}Prefabs/Groups/BLUFOR/GreenBerets/Group_US_GreenBeret_Squad.et"
+            m_sWPToSpawn "{531EC45063C1F57B}Prefabs/AI/Waypoints/AIWaypoint_Wait.et"
+           }
+          }
+          coords -210.43 -0.403 -230.101
+         }
+        }
         GenericEntity a0_USSlotClearArea_0307_01 : "{E53456990A756229}Prefabs/Systems/ScenarioFramework/Components/SlotClearArea.et" {
          components {
           SCR_ScenarioFrameworkSlotClearArea "{5A633AF525D5B972}" {
-           m_bShowDebugShapesDuringRuntime 1
+           m_bShowDebugShapesInWorkbench 0
            m_aPlugins {
             SCR_ScenarioFrameworkPluginTrigger "{5A633AF5368D26A3}" {
              m_fAreaRadius 250
@@ -8188,6 +8232,181 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           }
           coords 0 0 0
           {
+           $grp GenericEntity : "{5F9FFF4BF027B3A3}Prefabs/Systems/ScenarioFramework/Components/Layer.et" {
+            US_WP_1707_01 {
+             components {
+              SCR_ScenarioFrameworkLayerBase "{5A2283EA2A0B4B14}" {
+               m_eActivationType ON_TRIGGER_ACTIVATION
+               m_aActivationActions {
+                SCR_ScenarioFrameworkActionWaitAndExecute "{6B392399696E098E}" {
+                 m_iDelayInSeconds 3
+                 m_iDelayInSecondsMax 6
+                 m_aActions {
+                  SCR_ScenarioFrameworkActionSpawnObjects "{6B39239973669D3A}" {
+                   m_aNameOfObjectsToSpawnOnActivation {
+                    "US_AI_1707_01"
+                   }
+                  }
+                 }
+                }
+                SCR_ScenarioFrameworkActionShowPopupNotification "{6B39239E3A40A548}" {
+                 m_sTitle "Waypoints Spawned"
+                }
+               }
+              }
+             }
+             coords 0 0 0
+             {
+              $grp GenericEntity : "{EBD91177954E8236}Prefabs/Systems/ScenarioFramework/Components/SlotWaypoint.et" {
+               l1707_WP01_Move_01_01 {
+                components {
+                 SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+                  m_Waypoint SCR_ScenarioFrameworkWaypointMove "{6B39239C256AB0E0}" {
+                  }
+                 }
+                }
+                coords 0 -0 0
+               }
+               US_WP01_1707_Defend_01 {
+                components {
+                 SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+                  m_Waypoint SCR_ScenarioFrameworkWaypointDefend "{6B39239CD8399E64}" {
+                  }
+                 }
+                }
+                coords 72.007 0.167 4.386
+               }
+               US_WP01_1707_Defend_03 {
+                components {
+                 SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+                  m_Waypoint SCR_ScenarioFrameworkWaypointDefend "{6B39239CD8399E64}" {
+                  }
+                 }
+                }
+                coords 89.097 0.211 119.099
+               }
+               US_WP01_1707_Defend_04 {
+                components {
+                 SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+                  m_Waypoint SCR_ScenarioFrameworkWaypointDefend "{6B39239CD8399E64}" {
+                  }
+                 }
+                }
+                coords -4.342 -0.98 -58.022
+               }
+               US_WP01_1707_Defend_02 {
+                components {
+                 SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+                  m_Waypoint SCR_ScenarioFrameworkWaypointDefend "{6B39239CD8399E64}" {
+                  }
+                 }
+                }
+                coords -7.317 0.323 51.105
+               }
+              }
+             }
+            }
+            US_AI_1707_01 {
+             components {
+              SCR_ScenarioFrameworkLayerBase "{5A2283EA2A0B4B14}" {
+               m_eActivationType ON_TRIGGER_ACTIVATION
+              }
+             }
+             coords 0 0 0
+             {
+              $grp GenericEntity : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
+               USSlotAI_1707_01_01 {
+                components {
+                 SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+                  m_aActivationActions {
+                   SCR_ScenarioFrameworkActionAI "{6B39239D7F324740}" {
+                    m_aAIActions {
+                     SCR_ScenarioFrameworkAIActionDisableLOD "{6B39239D47C7E7B0}" {
+                     }
+                    }
+                   }
+                  }
+                  m_sObjectToSpawn "{D0886786634E55AE}Prefabs/Groups/BLUFOR/GreenBerets/Group_US_GreenBeret_Squad.et"
+                  m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{6B39239F39D25C4C}" {
+                   m_aLayerName {
+                    "l1707_WP01_Move_01_01"
+                    "US_WP01_1707_Defend_01"
+                   }
+                  }
+                 }
+                }
+                coords 7.535 -34.885 -513.987
+               }
+               USSlotAI_1707_01_02 {
+                components {
+                 SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+                  m_aActivationActions {
+                   SCR_ScenarioFrameworkActionAI "{6B39239D7F324740}" {
+                    m_aAIActions {
+                     SCR_ScenarioFrameworkAIActionDisableLOD "{6B39239D47C7E7B0}" {
+                     }
+                    }
+                   }
+                  }
+                  m_sObjectToSpawn "{D0886786634E55AE}Prefabs/Groups/BLUFOR/GreenBerets/Group_US_GreenBeret_Squad.et"
+                  m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{6B39239F39D25C4C}" {
+                   m_aLayerName {
+                    "l1707_WP01_Move_01_01"
+                    "US_WP01_1707_Defend_02"
+                   }
+                  }
+                 }
+                }
+                coords 49.181 -33.924 -542.63
+               }
+               USSlotAI_1707_01_03 {
+                components {
+                 SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+                  m_aActivationActions {
+                   SCR_ScenarioFrameworkActionAI "{6B39239D7F324740}" {
+                    m_aAIActions {
+                     SCR_ScenarioFrameworkAIActionDisableLOD "{6B39239D47C7E7B0}" {
+                     }
+                    }
+                   }
+                  }
+                  m_sObjectToSpawn "{D0886786634E55AE}Prefabs/Groups/BLUFOR/GreenBerets/Group_US_GreenBeret_Squad.et"
+                  m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{6B39239F39D25C4C}" {
+                   m_aLayerName {
+                    "l1707_WP01_Move_01_01"
+                    "US_WP01_1707_Defend_03"
+                   }
+                  }
+                 }
+                }
+                coords 82.261 -34.074 -551.209
+               }
+               USSlotAI_1707_01_04 {
+                components {
+                 SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+                  m_aActivationActions {
+                   SCR_ScenarioFrameworkActionAI "{6B39239D7F324740}" {
+                    m_aAIActions {
+                     SCR_ScenarioFrameworkAIActionDisableLOD "{6B39239D47C7E7B0}" {
+                     }
+                    }
+                   }
+                  }
+                  m_sObjectToSpawn "{D0886786634E55AE}Prefabs/Groups/BLUFOR/GreenBerets/Group_US_GreenBeret_Squad.et"
+                  m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{6B39239F39D25C4C}" {
+                   m_aLayerName {
+                    "l1707_WP01_Move_01_01"
+                    "US_WP01_1707_Defend_04"
+                   }
+                  }
+                 }
+                }
+                coords 105.878 -34.462 -567.624
+               }
+              }
+             }
+            }
+           }
            GenericEntity a0_USSlotClearArea_1707_01 : "{E53456990A756229}Prefabs/Systems/ScenarioFramework/Components/SlotClearArea.et" {
             components {
              SCR_ScenarioFrameworkSlotClearArea "{5A633AF525D5B972}" {
@@ -8198,6 +8417,13 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
                 m_fAreaRadius 200
                 m_sActivatedByThisFaction "US"
                 m_fUpdateRate 5
+               }
+              }
+              m_aActionsOnFinished {
+               SCR_ScenarioFrameworkActionSpawnObjects "{6B3923991174322A}" {
+                m_aNameOfObjectsToSpawnOnActivation {
+                 "US_WP01_1707"
+                }
                }
               }
              }
@@ -8229,8 +8455,78 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
             m_sParentLayerTask "a0_LayerTaskClearArea_1707"
            }
           }
-          coords 379.368 -20.65 862.396
+          coords 379.368 -31.265 862.396
           {
+           $grp GenericEntity : "{5F9FFF4BF027B3A3}Prefabs/Systems/ScenarioFramework/Components/Layer.et" {
+            US_WP_1707_02 {
+             components {
+              SCR_ScenarioFrameworkLayerBase "{5A2283EA2A0B4B14}" {
+               m_eActivationType ON_TRIGGER_ACTIVATION
+               m_aActivationActions {
+                SCR_ScenarioFrameworkActionWaitAndExecute "{6B392399AC8DC4B3}" {
+                 m_iDelayInSeconds 3
+                 m_iDelayInSecondsMax 5
+                 m_aActions {
+                  SCR_ScenarioFrameworkActionSpawnObjects "{6B392399B780BE29}" {
+                   m_aNameOfObjectsToSpawnOnActivation {
+                    "US_AI_1707_02"
+                   }
+                  }
+                 }
+                }
+               }
+              }
+             }
+             coords 0 0 0
+             {
+              $grp GenericEntity : "{EBD91177954E8236}Prefabs/Systems/ScenarioFramework/Components/SlotWaypoint.et" {
+               US_WP02_1707_Defend_01 {
+                components {
+                 SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+                  m_Waypoint SCR_ScenarioFrameworkWaypointDefendLarge "{6B386888AE0015F0}" {
+                  }
+                 }
+                }
+                coords 27.647 -1.475 22.798
+               }
+               US_WP02_1707_Move_01 {
+                components {
+                 SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+                  m_Waypoint SCR_ScenarioFrameworkWaypointMove "{6B386886F804863D}" {
+                  }
+                 }
+                }
+                coords 39.442 -1.475 43.185
+               }
+              }
+             }
+            }
+            US_AI_1707_02 {
+             components {
+              SCR_ScenarioFrameworkLayerBase "{5A2283EA2A0B4B14}" {
+               m_eActivationType ON_TRIGGER_ACTIVATION
+              }
+             }
+             coords 0 0 0
+             {
+              GenericEntity USSlotAI_1707_02_01 : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
+               components {
+                SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+                 m_eActivationType ON_TRIGGER_ACTIVATION
+                 m_sObjectToSpawn "{D0886786634E55AE}Prefabs/Groups/BLUFOR/GreenBerets/Group_US_GreenBeret_Squad.et"
+                 m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{6B38688AC54D21B8}" {
+                  m_aLayerName {
+                   "US_WP_1707_02"
+                  }
+                 }
+                }
+               }
+               coords 272.605 8.256 -39.805
+               angles 0 -87.688 0
+              }
+             }
+            }
+           }
            GenericEntity a0_USSlotClearArea_1707_02 : "{E53456990A756229}Prefabs/Systems/ScenarioFramework/Components/SlotClearArea.et" {
             components {
              SCR_ScenarioFrameworkSlotClearArea "{5A633AF525D5B972}" {
@@ -8244,9 +8540,16 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
                 m_fUpdateRate 5
                }
               }
+              m_aActionsOnFinished {
+               SCR_ScenarioFrameworkActionSpawnObjects "{6B39239A62500A8B}" {
+                m_aNameOfObjectsToSpawnOnActivation {
+                 "US_WP_1707_02"
+                }
+               }
+              }
              }
             }
-            coords 0 -10.615 0
+            coords 0 -0.001 0
            }
           }
          }
@@ -8297,6 +8600,11 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
      }
     }
     a0_l1704_Assets {
+     components {
+      SCR_ScenarioFrameworkLayerBase "{5A2283EA2A0B4B14}" {
+       m_eActivationType ON_TRIGGER_ACTIVATION
+      }
+     }
      coords 0 0 0
      {
       GenericEntity a0_USSRSlot_l1704_01 : "{AA01691FDC4E9167}Prefabs/Systems/ScenarioFramework/Components/Slot.et" {
